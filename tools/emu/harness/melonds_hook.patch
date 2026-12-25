@@ -1,0 +1,30 @@
+diff --git a/src/ARM.cpp b/src/ARM.cpp
+index 3937a99..ab0458a 100644
+--- a/src/ARM.cpp
++++ b/src/ARM.cpp
+@@ -589,6 +589,9 @@ void ARM::CheckGdbIncoming()
+     GdbCheckA();
+ }
+ 
++u32 HookAddr9 = 0xFFFFFFFF;
++void (*HookFn9)(ARM*) = nullptr;
++
+ template <CPUExecuteMode mode>
+ void ARMv5::Execute()
+ {
+@@ -669,6 +672,7 @@ void ARMv5::Execute()
+                 if (R[15] & 0x2) { NextInstr[1] >>= 16; CodeCycles = 0; }
+                 else             NextInstr[1] = CodeRead32(R[15], false);
+ 
++                if (HookFn9 && R[15] - 4 == HookAddr9) HookFn9(this);
+                 // actually execute
+                 u32 icode = (CurInstr >> 6) & 0x3FF;
+                 ARMInterpreter::THUMBInstrTable[icode](this);
+@@ -684,6 +688,7 @@ void ARMv5::Execute()
+                 NextInstr[0] = NextInstr[1];
+                 NextInstr[1] = CodeRead32(R[15], false);
+ 
++                if (HookFn9 && R[15] - 8 == HookAddr9) HookFn9(this);
+                 // actually execute
+                 if (CheckCondition(CurInstr >> 28))
+                 {

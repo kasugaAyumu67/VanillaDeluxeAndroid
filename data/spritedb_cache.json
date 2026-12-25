@@ -1,0 +1,780 @@
+{
+ "20": {
+  "name": "Defunct Actor 22"
+ },
+ "21": {
+  "name": "Mega Goomba"
+ },
+ "22": {
+  "name": "Hammer Bro. from map"
+ },
+ "23": {
+  "name": "Pipe Piranha Plant (facing up)"
+ },
+ "24": {
+  "name": "Pipe Piranha Plant (facing down)"
+ },
+ "25": {
+  "name": "Pipe Piranha Plant (facing right)"
+ },
+ "26": {
+  "name": "Pipe Piranha Plant (facing left)"
+ },
+ "27": {
+  "name": "Bill Blaster (Bullet Bill launcher)"
+ },
+ "28": {
+  "name": "Bob-omb"
+ },
+ "29": {
+  "name": "Princess Peach"
+ },
+ "30": {
+  "name": "Monty Tank"
+ },
+ "31": {
+  "name": "Cheep Cheep"
+ },
+ "32": {
+  "name": "Goal Pole's flag"
+ },
+ "33": {
+  "name": "Trampoline (portable springboard)"
+ },
+ "34": {
+  "name": "Red Coin Ring"
+ },
+ "35": {
+  "name": "Final Bowser controller"
+ },
+ "36": {
+  "name": "Thwomp"
+ },
+ "37": {
+  "name": "Spiny"
+ },
+ "38": {
+  "name": "Boo"
+ },
+ "39": {
+  "name": "Castle boss controller"
+ },
+ "40": {
+  "name": "Lakitu (unused sprite)"
+ },
+ "41": {
+  "name": "Bowser bridge switch (skull switch)"
+ },
+ "42": {
+  "name": "Chain Chomp/Log"
+ },
+ "43": {
+  "name": "Chain Chomp (unused sprite)"
+ },
+ "44": {
+  "name": "Fire Snake (unused Actor 46)"
+ },
+ "45": {
+  "name": "Respawnable Hidden Block"
+ },
+ "46": {
+  "name": "Event controller - activates Spiked Ball when touched by Snake Block"
+ },
+ "47": {
+  "name": "Lakithunder"
+ },
+ "48": {
+  "name": "Aquatic bubble current (up)"
+ },
+ "49": {
+  "name": "Aquatic bubble current (down)"
+ },
+ "50": {
+  "name": "Aquatic bubble current (right)"
+ },
+ "51": {
+  "name": "Aquatic bubble current (left)"
+ },
+ "52": {
+  "name": "Buzzy Beetle"
+ },
+ "53": {
+  "name": "Dry Bones"
+ },
+ "54": {
+  "name": "Podoboo (Lava Bubble)"
+ },
+ "55": {
+  "name": "Bullet Bill spawner"
+ },
+ "56": {
+  "name": "Fire Bar"
+ },
+ "57": {
+  "name": "Coin"
+ },
+ "58": {
+  "name": "Bowser"
+ },
+ "59": {
+  "name": "Hammer Bro."
+ },
+ "62": {
+  "name": "Big Bowser (unused sprite)"
+ },
+ "63": {
+  "name": "Dry Bowser"
+ },
+ "64": {
+  "name": "Whomp"
+ },
+ "65": {
+  "name": "Cheepskipper"
+ },
+ "66": {
+  "name": "P Switch"
+ },
+ "67": {
+  "name": "Sushi (shark)"
+ },
+ "68": {
+  "name": "Lift moving up and down"
+ },
+ "69": {
+  "name": "Lift moving left and right"
+ },
+ "70": {
+  "name": "Rotating log lift (unused actor)"
+ },
+ "71": {
+  "name": "Stone wall moving up and down"
+ },
+ "72": {
+  "name": "Stone wall moving left and right (actor 166)"
+ },
+ "73": {
+  "name": "Wobbly metal lift"
+ },
+ "74": {
+  "name": "Wobble Rock"
+ },
+ "75": {
+  "name": "Seesaw lift"
+ },
+ "76": {
+  "name": "Scale lift"
+ },
+ "77": {
+  "name": "Flimsy Lift (falls once touched)"
+ },
+ "78": {
+  "name": "Lift moving one way once stood on"
+ },
+ "79": {
+  "name": "Three platform rickshaw lift (rotates in place by self)"
+ },
+ "80": {
+  "name": "Lift spawner"
+ },
+ "82": {
+  "name": "Rotating rectangle lift"
+ },
+ "83": {
+  "name": "Self-activating block"
+ },
+ "84": {
+  "name": "Zoom"
+ },
+ "85": {
+  "name": "Flip fence (duplicate sprite)"
+ },
+ "86": {
+  "name": "Rotating triangle lift"
+ },
+ "88": {
+  "name": "Brick Block containing P Switch"
+ },
+ "89": {
+  "name": "Snailicorn"
+ },
+ "90": {
+  "name": "Wiggler"
+ },
+ "91": {
+  "name": "Track-controlled lift"
+ },
+ "92": {
+  "name": "Unagi (eel)"
+ },
+ "93": {
+  "name": "Arrow signboard"
+ },
+ "94": {
+  "name": "Swooper"
+ },
+ "95": {
+  "name": "Spin Block"
+ },
+ "96": {
+  "name": "Seaweed"
+ },
+ "98": {
+  "name": "Camera vertical scrolling (unused actor)"
+ },
+ "99": {
+  "name": "Four platform rickshaw lift"
+ },
+ "100": {
+  "name": "Vertical camera offset (unused actor)"
+ },
+ "101": {
+  "name": "Event controller - view enter"
+ },
+ "102": {
+  "name": "Spiked Ball"
+ },
+ "103": {
+  "name": "Dorrie"
+ },
+ "104": {
+  "name": "Tweester (Tornado)"
+ },
+ "105": {
+  "name": "Whirlpool"
+ },
+ "106": {
+  "name": "Red Coin"
+ },
+ "107": {
+  "name": "? Switch"
+ },
+ "108": {
+  "name": "! Switch"
+ },
+ "109": {
+  "name": "Amp"
+ },
+ "110": {
+  "name": "Brick Block containing ! Switch (unused actor)"
+ },
+ "111": {
+  "name": "Floating log"
+ },
+ "113": {
+  "name": "Cheep Chomp"
+ },
+ "114": {
+  "name": "Burner (Small)"
+ },
+ "115": {
+  "name": "Giant Spiked Ball"
+ },
+ "116": {
+  "name": "Skeeter (Water Bug)"
+ },
+ "117": {
+  "name": "Map Flying ? Block"
+ },
+ "118": {
+  "name": "Burner"
+ },
+ "119": {
+  "name": "Swinging Lift (Pendulum-like)"
+ },
+ "120": {
+  "name": "Grounded Piranha Plant"
+ },
+ "122": {
+  "name": "Big Grounded Piranha Plant"
+ },
+ "123": {
+  "name": "Venus Fire Trap (Grounded)"
+ },
+ "124": {
+  "name": "Big Venus Fire Trap (Grounded) (Unused)"
+ },
+ "125": {
+  "name": "Defunct Actor 229"
+ },
+ "126": {
+  "name": "Drawbridge lift"
+ },
+ "127": {
+  "name": "Big four platform rickshaw lift (rotates on spot by self)"
+ },
+ "128": {
+  "name": "Warp Cannon"
+ },
+ "129": {
+  "name": "Boss Key Location"
+ },
+ "130": {
+  "name": "Jumping Cheep Cheep"
+ },
+ "131": {
+  "name": "Checkpoint - vertical"
+ },
+ "132": {
+  "name": "Checkpoint"
+ },
+ "136": {
+  "name": "Pokey"
+ },
+ "140": {
+  "name": "Boss Key"
+ },
+ "141": {
+  "name": "Swelling ground"
+ },
+ "142": {
+  "name": "Tightrope"
+ },
+ "143": {
+  "name": "Spiked ? Block (unused actor 251)"
+ },
+ "144": {
+  "name": "Spiked ? Block"
+ },
+ "145": {
+  "name": "Spiked ? Block (unused actor 253)"
+ },
+ "146": {
+  "name": "Ground-pound panel"
+ },
+ "147": {
+  "name": "Bump from below platform (Mario Bros. style platform)"
+ },
+ "148": {
+  "name": "Goomba"
+ },
+ "149": {
+  "name": "Koopa Troopa"
+ },
+ "150": {
+  "name": "Koopa Paratroopa"
+ },
+ "152": {
+  "name": "Event trigger block"
+ },
+ "155": {
+  "name": "Special exit controller (warp entrance)"
+ },
+ "157": {
+  "name": "Fire Bro."
+ },
+ "158": {
+  "name": "Boomerang Bro."
+ },
+ "162": {
+  "name": "Mushroom Platform lift (tilting and bobbing)"
+ },
+ "164": {
+  "name": "Event controller - AND"
+ },
+ "165": {
+  "name": "Event controller - OR"
+ },
+ "166": {
+  "name": "Event controller - RANDOM"
+ },
+ "167": {
+  "name": "Event controller - chainer"
+ },
+ "168": {
+  "name": "Event controller - IF (uses zones)"
+ },
+ "169": {
+  "name": "Spin Block (unused Actor 255)"
+ },
+ "171": {
+  "name": "Spin Block (unused Actor 256)"
+ },
+ "173": {
+  "name": "Swinging/able rope"
+ },
+ "174": {
+  "name": "Mushroom Platform lift (Moving, tilting & bobbing)"
+ },
+ "175": {
+  "name": "Bouncy bricks (Unused)"
+ },
+ "180": {
+  "name": "Climbing Koopa"
+ },
+ "183": {
+  "name": "Lakitu spawner"
+ },
+ "185": {
+  "name": "Cheep Cheep random spawner"
+ },
+ "186": {
+  "name": "Paragoomba"
+ },
+ "187": {
+  "name": "Balance lift"
+ },
+ "189": {
+  "name": "Pipe Cannon"
+ },
+ "191": {
+  "name": "Hanging Bouncing ? Block"
+ },
+ "192": {
+  "name": "Coin Spawner (unused actor)"
+ },
+ "193": {
+  "name": "Super Dry Bones"
+ },
+ "194": {
+  "name": "Super Thwomp"
+ },
+ "195": {
+  "name": "Stick to bottom length activator left"
+ },
+ "196": {
+  "name": "Stick to bottom length activator right"
+ },
+ "197": {
+  "name": "Tile Creator/Destroyer (Tile God)"
+ },
+ "198": {
+  "name": "In air vertical scroll stop left"
+ },
+ "199": {
+  "name": "In air vertical scroll stop right"
+ },
+ "203": {
+  "name": "Unused Purple Mushroom Platform Lift"
+ },
+ "204": {
+  "name": "Fire Snake"
+ },
+ "205": {
+  "name": "Flame Chomp spawner"
+ },
+ "206": {
+  "name": "Ghost house goo"
+ },
+ "207": {
+  "name": "Mega Cheep Cheep"
+ },
+ "209": {
+  "name": "Sledge Bro."
+ },
+ "210": {
+  "name": "MvsL Battle Star (Big Star)"
+ },
+ "211": {
+  "name": "Blooper"
+ },
+ "212": {
+  "name": "Blooper Nanny (unused actor 144)"
+ },
+ "213": {
+  "name": "Blooper Nanny that shoots out Baby Bloopers"
+ },
+ "218": {
+  "name": "Auto-scrolling controller"
+ },
+ "219": {
+  "name": "Spike Top"
+ },
+ "220": {
+  "name": "Bowser Jr."
+ },
+ "222": {
+  "name": "Micro Goomba"
+ },
+ "223": {
+  "name": "Flip fence"
+ },
+ "224": {
+  "name": "Big flip fence"
+ },
+ "226": {
+  "name": "Scuttlebug"
+ },
+ "227": {
+  "name": "Moneybag"
+ },
+ "228": {
+  "name": "Roulette Block"
+ },
+ "229": {
+  "name": "Petey Piranha"
+ },
+ "231": {
+  "name": "Water"
+ },
+ "232": {
+  "name": "Hanging ? Block"
+ },
+ "233": {
+  "name": "Swinging/able pole"
+ },
+ "234": {
+  "name": "Lava"
+ },
+ "235": {
+  "name": "Star Coin"
+ },
+ "236": {
+  "name": "Rotating square lift"
+ },
+ "237": {
+  "name": "Broozer"
+ },
+ "238": {
+  "name": "Purple Mushroom Platform lift (tilt while stepped on)"
+ },
+ "239": {
+  "name": "Yellow/Orange Mushroom Platform lift (Rising/descending)"
+ },
+ "241": {
+  "name": "Bill Blaster Turret (Direction changing)"
+ },
+ "242": {
+  "name": "Blue Mushroom Platform (Expanding/contracting)"
+ },
+ "243": {
+  "name": "Roof Spiny"
+ },
+ "244": {
+  "name": "Bouncy Mushroom Platform"
+ },
+ "245": {
+  "name": "Corked Pipe + foot pump"
+ },
+ "246": {
+  "name": "Floating barrel"
+ },
+ "247": {
+  "name": "Sushi spawner (shark spawner)"
+ },
+ "248": {
+  "name": "Balloon Boo"
+ },
+ "249": {
+  "name": "Track-controlled wall-jump lift"
+ },
+ "250": {
+  "name": "Crowber"
+ },
+ "251": {
+  "name": "Mega Unagi"
+ },
+ "252": {
+  "name": "Banzai Bill Blaster"
+ },
+ "254": {
+  "name": "Kab-omb"
+ },
+ "255": {
+  "name": "Jungle FG Effect (Unused Actor)"
+ },
+ "256": {
+  "name": "Rotating carry-through-wall turntable-like lift"
+ },
+ "257": {
+  "name": "Coin trail Cheep Cheep"
+ },
+ "258": {
+  "name": "Spike Bass (unused sprite)"
+ },
+ "259": {
+  "name": "Poisoned Water"
+ },
+ "260": {
+  "name": "Fast Spike Pillar - Down"
+ },
+ "261": {
+  "name": "Fast Spike Pillar - Up"
+ },
+ "262": {
+  "name": "Fast Spike Pillar - Left"
+ },
+ "263": {
+  "name": "Fast Spike Pillar - Right"
+ },
+ "264": {
+  "name": "Mega Ground Pound's sky drops improver"
+ },
+ "265": {
+  "name": "Phantom Hand (Pointing hand)"
+ },
+ "266": {
+  "name": "Invisible Podoboo (unused actor)"
+ },
+ "268": {
+  "name": "Underwater bounce bubble"
+ },
+ "269": {
+  "name": "Giant Wiggler"
+ },
+ "270": {
+  "name": "Smashed pipe sprite"
+ },
+ "271": {
+  "name": "Crowber spawner"
+ },
+ "272": {
+  "name": "Snowy branch"
+ },
+ "273": {
+  "name": "Snow Spike"
+ },
+ "274": {
+  "name": "Sinking-snow pile"
+ },
+ "275": {
+  "name": "Blockhopper"
+ },
+ "276": {
+  "name": "Scroll and Mario stop sideways"
+ },
+ "277": {
+  "name": "Arrow sign"
+ },
+ "278": {
+  "name": "Groundpound-able ghost house goo"
+ },
+ "279": {
+  "name": "Flipper (one-way gate)"
+ },
+ "280": {
+  "name": "Horizontal camera offset"
+ },
+ "281": {
+  "name": "Squiggler"
+ },
+ "282": {
+  "name": "Swinging/able vine"
+ },
+ "283": {
+  "name": "Spike Bass spawner"
+ },
+ "284": {
+  "name": "Splunkin (pumpkin)"
+ },
+ "285": {
+  "name": "Scuttlebug spawner"
+ },
+ "286": {
+  "name": "Event controller - multi-chainer"
+ },
+ "287": {
+  "name": "Enemy-in-Pipe Generator"
+ },
+ "289": {
+  "name": "Platform Block (expandable block)"
+ },
+ "290": {
+  "name": "Flying ? Block"
+ },
+ "291": {
+  "name": "Brick Block containing ? Switch"
+ },
+ "292": {
+  "name": "Event Activated Door"
+ },
+ "293": {
+  "name": "Touching ground vertical scroll stop left"
+ },
+ "294": {
+  "name": "Touching ground vertical scroll stop right"
+ },
+ "295": {
+  "name": "Mummipokey"
+ },
+ "296": {
+  "name": "Lift moving left and right (unused actor 163)"
+ },
+ "297": {
+  "name": "Stone wall moving left and right (actor 167)"
+ },
+ "298": {
+  "name": "Stone wall moving left & right or up & down"
+ },
+ "299": {
+  "name": "Snake Block"
+ },
+ "300": {
+  "name": "Haunted lift"
+ },
+ "301": {
+  "name": "Toadsworth"
+ },
+ "302": {
+  "name": "Toad House block"
+ },
+ "303": {
+  "name": "Ball 'n' Chain"
+ },
+ "304": {
+  "name": "Spike Pillar - down"
+ },
+ "305": {
+  "name": "Final Castle Create Loop"
+ },
+ "306": {
+  "name": "Final Castle Wrong Path"
+ },
+ "307": {
+  "name": "Spike Pillar - up"
+ },
+ "308": {
+  "name": "Spike Pillar - left"
+ },
+ "309": {
+  "name": "Spike Pillar - right"
+ },
+ "310": {
+  "name": "Fog FG effect"
+ },
+ "311": {
+  "name": "Snow FG effect 1"
+ },
+ "312": {
+  "name": "Rise or lower while/once on Mushroom Platform lift - mechanical"
+ },
+ "313": {
+  "name": "Snow FG effect 2"
+ },
+ "314": {
+  "name": "Snow FG effect 3"
+ },
+ "315": {
+  "name": "Cloud FG effect"
+ },
+ "316": {
+  "name": "Water FG effect 1"
+ },
+ "317": {
+  "name": "Water FG effect 2"
+ },
+ "318": {
+  "name": "Fire FG effect 1"
+ },
+ "319": {
+  "name": "Fire FG effect 2"
+ },
+ "320": {
+  "name": "Fire FG effect 3"
+ },
+ "321": {
+  "name": "Light FG Effect 1"
+ },
+ "322": {
+  "name": "Light FG Effect 2"
+ },
+ "323": {
+  "name": "Squishy cloud platform"
+ },
+ "324": {
+  "name": "Grassland Clouds FG effect"
+ },
+ "325": {
+  "name": "Small Grassland Clouds FG effect"
+ },
+ "_fuente": "nsmbhd.net/spritedb (lista completa, 2026-12-07). Añadir aquí 'nyb' con la descripción de cada nybble al consultarla, para no volver a buscarla."
+}

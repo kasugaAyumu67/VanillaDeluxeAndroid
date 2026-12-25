@@ -1,0 +1,2855 @@
+{
+ "formas": {
+  "pequeño": {
+   "malla": "mmim_small.json",
+   "textura": "mmim_small_mat_mario_small_body_0.png",
+   "animator": "MMIM"
+  },
+  "grande": {
+   "malla": "mmim_large.json",
+   "textura": "mmim_body_0.png",
+   "animator": "MMIM"
+  },
+  "fuego": {
+   "malla": "mmim_large.json",
+   "textura": "mmim_body_1.png",
+   "animator": "MMIM"
+  },
+  "hielo": {
+   "malla": "mmim_large.json",
+   "textura": "mvl_all_iceflower.png",
+   "animator": "MMIM",
+   "nota": "textura de MvL (el MMIM no tiene flor de hielo)"
+  },
+  "hoja": {
+   "malla": "tanooki.json",
+   "textura": "mmim_tanooki.png",
+   "animator": "MMIM",
+   "piezas": [
+    "tail.json",
+    "handA_l.json",
+    "handA_r.json"
+   ]
+  },
+  "caparazón": {
+   "malla": "mmim_large.json",
+   "textura": "mmim_body_0.png",
+   "animator": "MMIM",
+   "piezas": [
+    "mmim_blue_shell.json"
+   ]
+  },
+  "martillo": {
+   "malla": "mmim_large.json",
+   "textura": "mmim_body_6.png",
+   "animator": "MMIM",
+   "piezas": [
+    "mmim_hammer_helmet.json",
+    "mmim_hammer_shell.json"
+   ]
+  },
+  "hélice": {
+   "malla": "mmim_large.json",
+   "textura": "mmim_body_2.png",
+   "animator": "MMIM",
+   "piezas": [
+    "mmim_polygon0_001.json",
+    "mmim_polygon3_001.json"
+   ]
+  },
+  "mini": {
+   "malla": "mmim_small.json",
+   "textura": "mmim_small_mat_mario_small_body_0.png",
+   "animator": "MMIM"
+  }
+ },
+ "clips": {
+  "mmim:mario_model_mg|wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 154,
+   "deforma": 1.0,
+   "mvl": "wait",
+   "dif_mvl_grados": 0.3
+  },
+  "mmim:mario_model_mg|dead_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 23,
+   "deforma": 1.32,
+   "mvl": "dead_pose",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|dead_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 159,
+   "deforma": 1.0,
+   "mvl": "dead",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|pipe_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "pipe_pose",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|fire_at_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 11,
+   "deforma": 1.0,
+   "mvl": "fire_at",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|spin_jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "spin_jump",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|spin_jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "spin_jump2",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:inshell_centerfix": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 2.77
+  },
+  "mmim:propeller_up": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 1,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg|firejmp.001_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mmim:3dLand-tail_attack": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 26,
+   "deforma": 1.05
+  },
+  "mmim:mario_model_mg|penguin_slide": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 33,
+   "deforma": 1.0
+  },
+  "mmim:propellerflail": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg|spin_attack": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 31,
+   "deforma": 1.01,
+   "mvl": "spin_attack",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|penguin_slide_jump": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 25,
+   "deforma": 1.12
+  },
+  "mmim:mario_model_mg|penguin_slide_fall": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 3,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg|run_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 59,
+   "deforma": 1.0,
+   "mvl": "run",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|b_dash_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 59,
+   "deforma": 1.0,
+   "mvl": "b_dash",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|trned_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 23,
+   "deforma": 1.0,
+   "mvl": "trned",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|stoop_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.25,
+   "mvl": "stoop",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|b_dash2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 59,
+   "deforma": 1.0,
+   "mvl": "b_dash2",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|shell_run_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "shell_run",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:squat": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg|carry_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 74,
+   "deforma": 1.0,
+   "mvl": "carry_wait",
+   "dif_mvl_grados": 0.3
+  },
+  "mmim:mario_model_mg|carry_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "carry_pose",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|carry_walk_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "carry_walk",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|carry_throw_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 26,
+   "deforma": 1.0,
+   "mvl": "carry_throw",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|head_carry_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 81,
+   "deforma": 1.0,
+   "mvl": "head_carry_wait",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|head_carry_walk_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 59,
+   "deforma": 1.0,
+   "mvl": "head_carry_walk",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|ice_pickup_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 44,
+   "deforma": 1.25,
+   "mvl": "ice_pickup",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 11,
+   "deforma": 1.0,
+   "mvl": "jump",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 6,
+   "deforma": 1.04,
+   "mvl": "jump2",
+   "dif_mvl_grados": 2.8
+  },
+  "mmim:mario_model_mg|star_roll_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 9,
+   "deforma": 1.0,
+   "mvl": "star_roll",
+   "dif_mvl_grados": 19.6
+  },
+  "mmim:mario_model_mg|roll_jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 34,
+   "deforma": 1.0,
+   "mvl": "roll_jump",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|2jmp_c_1_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 16,
+   "deforma": 1.0,
+   "mvl": "2jmp_c_1",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|2jmp_c_2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 16,
+   "deforma": 1.0,
+   "mvl": "2jmp_c_2",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|wsld_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 2,
+   "deforma": 1.0,
+   "mvl": "wsld",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|jumped_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 6,
+   "deforma": 1.0,
+   "mvl": "jumped",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|2jumped_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 34,
+   "deforma": 1.0,
+   "mvl": "2jumped",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|zero_g_jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "zero_g_jump2",
+   "dif_mvl_grados": 0.2
+  },
+  "mmim:mario_model_mg|tanookifly": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 29,
+   "deforma": 1.03,
+   "mvl": "tanookifly",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|shfdn_knockdown": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 14,
+   "deforma": 1.0,
+   "mvl": "shfdn_knockdown",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|shfdn_getup": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 14,
+   "deforma": 1.0,
+   "mvl": "shfdn_getup",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|sffdn_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 21,
+   "deforma": 1.0,
+   "mvl": "sffdn",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|sfbdn.001_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 21,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg_sdown_getup_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mmim:mario_model_mg|hipat_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "hipat",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|hipsr_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 9,
+   "deforma": 1.0,
+   "mvl": "hipsr",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|slip_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "slip",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 176,
+   "deforma": 1.0,
+   "mvl": "big_wait",
+   "dif_mvl_grados": 0.2
+  },
+  "mmim:mario_model_mg|big_jump_st_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 26,
+   "deforma": 1.0,
+   "mvl": "big_jump_st",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_jmp_2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 19,
+   "deforma": 1.0,
+   "mvl": "big_jmp_2",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_walk_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 41,
+   "deforma": 1.0,
+   "mvl": "big_walk",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_jump_ed_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "big_jump_ed",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|scale_up_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 94,
+   "deforma": 2.91,
+   "mvl": "scale_up",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_hip_at_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "big_hip_at",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|big_hip_ed_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 31,
+   "deforma": 1.0,
+   "mvl": "big_hip_ed",
+   "dif_mvl_grados": 0.1
+  },
+  "mmim:mario_model_mg|paddle_1_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 19,
+   "deforma": 1.0,
+   "mvl": "paddle_1",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|swim_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 11,
+   "deforma": 1.0,
+   "mvl": "swim",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|swim_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 26,
+   "deforma": 1.0,
+   "mvl": "swim_wait",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:mario_model_mg|swim_standing_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "swim_standing",
+   "dif_mvl_grados": 0.3
+  },
+  "mmim:mario_model_mg|pea_plant_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 46,
+   "deforma": 1.1
+  },
+  "mmim:mario_model_mg|pea_plant_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim",
+   "fotogramas": 36,
+   "deforma": 2.3
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|hipat_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.04,
+   "mvl": "hipat",
+   "dif_mvl_grados": 2.3
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|pea_plant_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 39,
+   "deforma": 2.29
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|pipe_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "pipe_pose",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 156,
+   "deforma": 1.0,
+   "mvl": "wait",
+   "dif_mvl_grados": 0.8
+  },
+  "mmim:small_model|shfdn_getup": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 14,
+   "deforma": 1.0,
+   "mvl": "shfdn_getup",
+   "dif_mvl_grados": 34.7
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|jumped_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 6,
+   "deforma": 1.16,
+   "mvl": "jumped",
+   "dif_mvl_grados": 0.7
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|swim_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 11,
+   "deforma": 1.02,
+   "mvl": "swim",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|2jmp_c_2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 16,
+   "deforma": 1.04,
+   "mvl": "2jmp_c_2",
+   "dif_mvl_grados": 1.1
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|paddle_1_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 19,
+   "deforma": 1.73,
+   "mvl": "paddle_1",
+   "dif_mvl_grados": 3.4
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|sffdn_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 21,
+   "deforma": 1.08,
+   "mvl": "sffdn",
+   "dif_mvl_grados": 0.4
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|carry_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "carry_pose",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|2jumped_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 34,
+   "deforma": 1.04,
+   "mvl": "2jumped",
+   "dif_mvl_grados": 0.3
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|zero_g_jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 56,
+   "deforma": 1.03,
+   "mvl": "zero_g_jump2",
+   "dif_mvl_grados": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|swim_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 26,
+   "deforma": 1.02,
+   "mvl": "swim_wait",
+   "dif_mvl_grados": 0.5
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|pea_plant_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 46,
+   "deforma": 1.1
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|head_carry_walk_mario_model_m": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 59,
+   "deforma": 1.01
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|carry_wait_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 74,
+   "deforma": 1.0,
+   "mvl": "carry_wait",
+   "dif_mvl_grados": 0.3
+  },
+  "mmim:small_model|shfdn_knockdown": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 14,
+   "deforma": 1.0,
+   "mvl": "shfdn_knockdown",
+   "dif_mvl_grados": 52.1
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 6,
+   "deforma": 1.04,
+   "mvl": "jump2",
+   "dif_mvl_grados": 2.8
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|hipsr_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 11,
+   "deforma": 1.28,
+   "mvl": "hipsr",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|run_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 59,
+   "deforma": 1.03,
+   "mvl": "run",
+   "dif_mvl_grados": 0.9
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|spin_jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "spin_jump",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|ice_pickup_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 44,
+   "deforma": 1.27
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|squat_start_mario_model_mg.001": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|sfbdn.001_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 21,
+   "deforma": 1.07
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|wsld_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 6,
+   "deforma": 1.0,
+   "mvl": "wsld",
+   "dif_mvl_grados": 0.4
+  },
+  "mmim:small_model_sdown_getup_small_model": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|2jmp_c_1_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 16,
+   "deforma": 1.11,
+   "mvl": "2jmp_c_1",
+   "dif_mvl_grados": 7.5
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|carry_walk_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 56,
+   "deforma": 1.02,
+   "mvl": "carry_walk",
+   "dif_mvl_grados": 0.5
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|trned_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 23,
+   "deforma": 1.29,
+   "mvl": "trned",
+   "dif_mvl_grados": 1.8
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|spin_jump2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "spin_jump2",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|swim_standing_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 56,
+   "deforma": 1.0,
+   "mvl": "swim_standing",
+   "dif_mvl_grados": 0.6
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|dead_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 159,
+   "deforma": 1.23,
+   "mvl": "dead",
+   "dif_mvl_grados": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|roll_jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 34,
+   "deforma": 1.35,
+   "mvl": "roll_jump",
+   "dif_mvl_grados": 7.5
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|b_dash2_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 59,
+   "deforma": 1.32,
+   "mvl": "b_dash2",
+   "dif_mvl_grados": 0.4
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|jump_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 11,
+   "deforma": 1.48,
+   "mvl": "jump",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|carry_throw_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 26,
+   "deforma": 1.52,
+   "mvl": "carry_throw",
+   "dif_mvl_grados": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|stoop_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.25,
+   "mvl": "stoop",
+   "dif_mvl_grados": 0.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|dead_pose_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 23,
+   "deforma": 1.36,
+   "mvl": "dead_pose",
+   "dif_mvl_grados": 2.6
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|b_dash_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 59,
+   "deforma": 1.08,
+   "mvl": "b_dash",
+   "dif_mvl_grados": 0.6
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|head_carry_wait_mario_model_m": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 81,
+   "deforma": 1.0
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|firejmp.001_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 9,
+   "deforma": 1.1
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|star_roll_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 9,
+   "deforma": 1.13,
+   "mvl": "star_roll",
+   "dif_mvl_grados": 19.6
+  },
+  "mmim:small_model|mario_model_mg|mario_model_mg|slip_mario_model_mg": {
+   "fuente": "MMIM",
+   "grupo": "mmim_small",
+   "fotogramas": 4,
+   "deforma": 1.0,
+   "mvl": "slip",
+   "dif_mvl_grados": 0.0
+  },
+  "mvl:large:wait": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 154,
+   "deforma": 1.0
+  },
+  "mvl:large:pipe_pose": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:fire_at": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:large:spin_jump": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:spin_jump2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:inshell_centerfix": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 2.77
+  },
+  "mvl:large:propeller_up": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 1,
+   "deforma": 1.0
+  },
+  "mvl:large:jump2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:propeller_flail": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 61,
+   "deforma": 1.03
+  },
+  "mvl:large:goal_puton_cap": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 126,
+   "deforma": 1.0
+  },
+  "mvl:large:run": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:large:b_dash": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:large:trned": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 23,
+   "deforma": 1.0
+  },
+  "mvl:large:stoop": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.25
+  },
+  "mvl:large:b_dash2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:large:push": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:large:shell_run": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:squat_start": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mvl:large:carry_wait": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 74,
+   "deforma": 1.0
+  },
+  "mvl:large:carry_pose": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:carry_walk": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:carry_throw": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:large:head_carry_wait": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 76,
+   "deforma": 1.0
+  },
+  "mvl:large:head_carry_walk": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:large:ice_pickup": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 44,
+   "deforma": 1.25
+  },
+  "mvl:large:carry_start": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:large:jump": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:large:star_roll": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:large:roll_jump": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:large:2jmp_c_1": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:large:2jmp_c_2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:large:wsld": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 2,
+   "deforma": 1.0
+  },
+  "mvl:large:jumped": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 6,
+   "deforma": 1.0
+  },
+  "mvl:large:2jumped": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:large:zero_g_jump2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:shfdn_knockdown": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:large:shfdn_getup": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:large:sffdn": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 21,
+   "deforma": 1.0
+  },
+  "mvl:large:sfbdn": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 21,
+   "deforma": 1.0
+  },
+  "mvl:large:sdown": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mvl:large:sdown_getup": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:large:sliped": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:large:hipat": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:hipsr": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mvl:large:slip": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:big_wait": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 173,
+   "deforma": 1.0
+  },
+  "mvl:large:big_jump_st": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:large:big_jmp_2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:large:big_walk": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 41,
+   "deforma": 1.0
+  },
+  "mvl:large:big_jump_ed": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:scale_up": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 94,
+   "deforma": 2.91
+  },
+  "mvl:large:big_hip_at": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:large:big_hip_ed": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 31,
+   "deforma": 1.0
+  },
+  "mvl:large:dead_pose": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 23,
+   "deforma": 1.32
+  },
+  "mvl:large:dead": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 159,
+   "deforma": 1.0
+  },
+  "mvl:large:firejmp": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_wait": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:large:paddle_1": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:large:swim": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:large:paddle_2": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_damage_mario_model_mg": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 101,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_standing": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_walk": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_dead": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 159,
+   "deforma": 1.11
+  },
+  "mvl:large:paddle_carry": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:large:swim_throw": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:large:taunt_cap_timings": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 126,
+   "deforma": 1.28
+  },
+  "mvl:large:crouch_hammersuit_timings": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 2,
+   "deforma": 1.28
+  },
+  "mvl:large:spin_attack": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 31,
+   "deforma": 1.01
+  },
+  "mvl:large:tanookifly": {
+   "fuente": "MvL",
+   "grupo": "large",
+   "fotogramas": 29,
+   "deforma": 1.03
+  },
+  "mvl:small:wait": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 154,
+   "deforma": 1.0
+  },
+  "mvl:small:pipe_pose": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:fire_at": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:small:spin_jump": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:spin_jump2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:inshell_centerfix": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:propeller_up": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 1,
+   "deforma": 1.0
+  },
+  "mvl:small:jump2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:propeller_flail": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 61,
+   "deforma": 1.0
+  },
+  "mvl:small:goal_puton_cap": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 126,
+   "deforma": 1.0
+  },
+  "mvl:small:run": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:small:b_dash": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:small:trned": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 23,
+   "deforma": 1.0
+  },
+  "mvl:small:stoop": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.25
+  },
+  "mvl:small:b_dash2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 59,
+   "deforma": 1.0
+  },
+  "mvl:small:push": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:small:shell_run": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:small:small_squat_start": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:carry_wait": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 74,
+   "deforma": 1.0
+  },
+  "mvl:small:carry_pose": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:carry_walk": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:small:carry_throw": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:small:head_carry_wait": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 74,
+   "deforma": 1.0
+  },
+  "mvl:small:head_carry_walk": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:small:small_ice-pickup": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 44,
+   "deforma": 1.27
+  },
+  "mvl:small:carry_start": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:small:jump": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:small:star_roll": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:small:roll_jump": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:small:2jmp_c_1": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:small:2jmp_c_2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:small:wsld": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:jumped": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 6,
+   "deforma": 1.0
+  },
+  "mvl:small:2jumped": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:small:zero_g_jump2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 53,
+   "deforma": 1.0
+  },
+  "mvl:small:shfdn_knockdown": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:small:shfdn_getup": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:small:sffdn": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 21,
+   "deforma": 1.0
+  },
+  "mvl:small:sfbdn": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 21,
+   "deforma": 1.0
+  },
+  "mvl:small:sdown": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 9,
+   "deforma": 1.0
+  },
+  "mvl:small:sdown_getup": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:small:sliped": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:small:hipat": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:hipsr": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:small:slip": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:big_wait": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 173,
+   "deforma": 1.0
+  },
+  "mvl:small:big_jump_st": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:small:big_jmp_2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:small:big_walk": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 41,
+   "deforma": 1.0
+  },
+  "mvl:small:big_jump_ed": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:small:scale_up": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 94,
+   "deforma": 1.0
+  },
+  "mvl:small:big_hip_at": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 4,
+   "deforma": 1.0
+  },
+  "mvl:small:big_hip_ed": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 31,
+   "deforma": 1.0
+  },
+  "mvl:small:dead_pose": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 23,
+   "deforma": 1.32
+  },
+  "mvl:small:dead": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 156,
+   "deforma": 1.0
+  },
+  "mvl:small:firejmp": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 6,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_wait": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 26,
+   "deforma": 1.0
+  },
+  "mvl:small:paddle_1": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 19,
+   "deforma": 1.0
+  },
+  "mvl:small:swim": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 11,
+   "deforma": 1.0
+  },
+  "mvl:small:paddle_2": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 14,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_damage_mario_model_mg": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 101,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_standing": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 53,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_walk": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 56,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_dead": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 159,
+   "deforma": 1.11
+  },
+  "mvl:small:paddle_carry": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 16,
+   "deforma": 1.0
+  },
+  "mvl:small:swim_throw": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 34,
+   "deforma": 1.0
+  },
+  "mvl:small:taunt_cap_timings_small": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 126,
+   "deforma": 1.0
+  },
+  "mvl:small:crouch_hammersuit_timings": {
+   "fuente": "MvL",
+   "grupo": "small",
+   "fotogramas": 2,
+   "deforma": 1.0
+  }
+ },
+ "estados_animator": {
+  "0:idle": {
+   "clip": "mario_model_mg|wait_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:deadstart": {
+   "clip": "mario_model_mg|dead_pose_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:deadtwist": {
+   "clip": "mario_model_mg|dead_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:pipe": {
+   "clip": "mario_model_mg|pipe_pose_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:fireball": {
+   "clip": "mario_model_mg|fire_at_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:flying": {
+   "clip": "mario_model_mg|spin_jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:drill": {
+   "clip": "mario_model_mg|spin_jump2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:in-shell": {
+   "clip": "inshell_centerfix",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:propeller_up": {
+   "clip": "propeller_up",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:deadfire": {
+   "clip": "mario_model_mg|firejmp.001_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.44999998807907104
+  },
+  "0:tail": {
+   "clip": "3dLand-tail_attack",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.5
+  },
+  "0:bellyslide": {
+   "clip": "mario_model_mg|penguin_slide",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.25
+  },
+  "0:propeller_flail": {
+   "clip": "propellerflail",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 2.5
+  },
+  "0:spinattack": {
+   "clip": "mario_model_mg|spin_attack",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.2999999523162842
+  },
+  "0:bellyslide_jump": {
+   "clip": "mario_model_mg|penguin_slide_jump",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:bellyslide_fall": {
+   "clip": "mario_model_mg|penguin_slide_fall",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:walking": {
+   "clip": "mario_model_mg|run_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:running": {
+   "clip": "mario_model_mg|b_dash_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.800000011920929
+  },
+  "0:skidding": {
+   "clip": "mario_model_mg|trned_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.0
+  },
+  "0:turnaround": {
+   "clip": "mario_model_mg|trned_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:crouch": {
+   "clip": "mario_model_mg|stoop_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:runfast": {
+   "clip": "mario_model_mg|b_dash2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.800000011920929
+  },
+  "0:shellwalking": {
+   "clip": "mario_model_mg|shell_run_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 0.949999988079071
+  },
+  "0:shellrunning": {
+   "clip": "mario_model_mg|shell_run_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 0.800000011920929
+  },
+  "0:crouch start": {
+   "clip": "squat",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:carry-idle": {
+   "clip": "mario_model_mg|carry_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5
+  },
+  "0:carry-jump": {
+   "clip": "mario_model_mg|carry_pose_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:carry-walk": {
+   "clip": "mario_model_mg|carry_walk_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.699999988079071
+  },
+  "0:carry-throw": {
+   "clip": "mario_model_mg|carry_throw_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:head-carry-idle": {
+   "clip": "mario_model_mg|head_carry_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 0.5
+  },
+  "0:head-carry-jump": {
+   "clip": "mario_model_mg|head_carry_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 0.0
+  },
+  "0:head-carry-walk": {
+   "clip": "mario_model_mg|head_carry_walk_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 0.699999988079071
+  },
+  "0:head-pickup": {
+   "clip": "mario_model_mg|ice_pickup_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.5
+  },
+  "0:jump": {
+   "clip": "mario_model_mg|jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5199999809265137
+  },
+  "0:falling": {
+   "clip": "mario_model_mg|jump2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.20000000298023224
+  },
+  "0:jump-invincible": {
+   "clip": "mario_model_mg|star_roll_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:triplejump": {
+   "clip": "mario_model_mg|roll_jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.6000000238418579
+  },
+  "0:doublejump-rising": {
+   "clip": "mario_model_mg|2jmp_c_1_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.6000000238418579
+  },
+  "0:doublejump-falling": {
+   "clip": "mario_model_mg|2jmp_c_2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.6000000238418579
+  },
+  "0:walljump": {
+   "clip": "mario_model_mg|jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:wallslide": {
+   "clip": "mario_model_mg|wsld_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:jumplanding": {
+   "clip": "mario_model_mg|jumped_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:jumplanding-edge": {
+   "clip": "mario_model_mg|2jumped_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:mini-falling": {
+   "clip": "mario_model_mg|zero_g_jump2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:hovering": {
+   "clip": "mario_model_mg|tanookifly",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.2999999523162842
+  },
+  "0:knockback-start": {
+   "clip": "mario_model_mg|shfdn_knockdown",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5
+  },
+  "0:knockback-getup": {
+   "clip": "mario_model_mg|shfdn_getup",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5
+  },
+  "0:knockback-fireball-forwards": {
+   "clip": "mario_model_mg|sffdn_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5
+  },
+  "0:knockback-fireball-backwards": {
+   "clip": "mario_model_mg|sfbdn.001_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.5
+  },
+  "0:groundpound-getup": {
+   "clip": "mario_model_mg|big_hip_ed_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:groundpound": {
+   "clip": "mario_model_mg|big_hip_at_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:groundpound-start": {
+   "clip": "mario_model_mg|hipsr_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:sliding": {
+   "clip": "mario_model_mg|slip_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:mega-idle": {
+   "clip": "mario_model_mg|big_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-jump": {
+   "clip": "mario_model_mg|big_jump_st_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-fall": {
+   "clip": "mario_model_mg|big_jmp_2_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-walk": {
+   "clip": "mario_model_mg|big_walk_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-land": {
+   "clip": "mario_model_mg|big_jump_ed_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-scale": {
+   "clip": "mario_model_mg|scale_up_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.0
+  },
+  "0:mega-cancel": {
+   "clip": "mario_model_mg|scale_up_mario_model_mg",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": -1.0
+  },
+  "0:Paddle": {
+   "clip": "mario_model_mg|paddle_1_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:HoldPaddle": {
+   "clip": "mario_model_mg|swim_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.800000011920929
+  },
+  "0:Underwater": {
+   "clip": "mario_model_mg|swim_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:SwimWait": {
+   "clip": "mario_model_mg|swim_standing_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "0:vine-climbing-wait": {
+   "clip": "mario_model_mg|pea_plant_wait_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.699999988079071
+  },
+  "0:vine-climbing": {
+   "clip": "mario_model_mg|pea_plant_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.399999976158142
+  },
+  "1:jumping": {
+   "clip": "mario_model_mg|jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "1:falling": {
+   "clip": "mario_model_mg|jump2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.20000000298023224
+  },
+  "1:tanookifloat": {
+   "clip": "mario_model_mg|tanookifly",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.2999999523162842
+  },
+  "2:jumping": {
+   "clip": "mario_model_mg|jump_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 1.0
+  },
+  "2:falling": {
+   "clip": "mario_model_mg|jump2_mario_model_mg",
+   "grande": true,
+   "pequeño": true,
+   "velocidad": 0.20000000298023224
+  },
+  "2:tanookifloat": {
+   "clip": "mario_model_mg|tanookifly",
+   "grande": true,
+   "pequeño": false,
+   "velocidad": 1.2999999523162842
+  }
+ },
+ "mallas": {
+  "mmim_large.json": {
+   "vertices": 716,
+   "alto": 18.82,
+   "huesos": [
+    "mario_all_root",
+    "skl_root",
+    "spin",
+    "face_1",
+    "arm_l1",
+    "arm_l2",
+    "wrist_l1",
+    "arm_r1",
+    "arm_r2",
+    "wrist_r1",
+    "leg_r1",
+    "leg_r2",
+    "ankle_r1",
+    "leg_l1",
+    "leg_l2",
+    "ankle_l1"
+   ],
+   "materiales": [
+    [
+     "mat_mario_eyes",
+     "mario_eyes"
+    ],
+    [
+     "mat_mario_big",
+     "mario_big"
+    ]
+   ]
+  },
+  "mmim_small.json": {
+   "vertices": 536,
+   "alto": 20.72,
+   "huesos": [
+    "mario_all_root",
+    "skl_root",
+    "leg_l1",
+    "leg_l2",
+    "ankle_l1",
+    "leg_r1",
+    "leg_r2",
+    "ankle_r1",
+    "spin",
+    "arm_l1",
+    "arm_l2",
+    "wrist_l1",
+    "arm_r1",
+    "arm_r2",
+    "wrist_r1",
+    "face_1"
+   ],
+   "materiales": [
+    [
+     "mat_mario_small_body",
+     "mario_small_body"
+    ],
+    [
+     "mat_mario_eyes",
+     "mario_eyes"
+    ],
+    [
+     "mat_mario_small_head",
+     "mario_small_head"
+    ]
+   ]
+  },
+  "mvl:large": {
+   "vertices": 411,
+   "alto": 12.23,
+   "huesos": [
+    "mario_all_root",
+    "skl_root",
+    "spin",
+    "face_1",
+    "arm_l1",
+    "arm_l2",
+    "wrist_l1",
+    "arm_r1",
+    "arm_r2",
+    "wrist_r1",
+    "leg_r1",
+    "leg_r2",
+    "ankle_r1",
+    "leg_l1",
+    "leg_l2",
+    "ankle_l1"
+   ]
+  },
+  "mvl:small": {
+   "vertices": 267,
+   "alto": 12.01,
+   "huesos": [
+    "mario_all_root",
+    "skl_root",
+    "leg_l1",
+    "leg_l2",
+    "ankle_l1",
+    "leg_r1",
+    "leg_r2",
+    "ankle_r1",
+    "spin",
+    "arm_l1",
+    "arm_l2",
+    "wrist_l1",
+    "arm_r1",
+    "arm_r2",
+    "wrist_r1",
+    "face_1"
+   ]
+  }
+ },
+ "texturas": {
+  "blue_shell.png": [
+   128,
+   64
+  ],
+  "blue_shell_item.png": [
+   16,
+   16
+  ],
+  "frozencube.png": [
+   22,
+   22
+  ],
+  "hammer_helmet.png": [
+   25,
+   16
+  ],
+  "hammer_shell.png": [
+   32,
+   32
+  ],
+  "hammer_suit.png": [
+   16,
+   16
+  ],
+  "hammer_tex.png": [
+   64,
+   32
+  ],
+  "handA_l.png": [
+   128,
+   64
+  ],
+  "handA_r.png": [
+   128,
+   64
+  ],
+  "handB_l.png": [
+   128,
+   64
+  ],
+  "handB_r.png": [
+   128,
+   64
+  ],
+  "ice_break.png": [
+   10,
+   10
+  ],
+  "ice_flower.png": [
+   16,
+   16
+  ],
+  "iceball_0.png": [
+   11,
+   11
+  ],
+  "iceball_1.png": [
+   11,
+   11
+  ],
+  "iceball_2.png": [
+   11,
+   11
+  ],
+  "iceball_3.png": [
+   11,
+   11
+  ],
+  "iceball_bit_4.png": [
+   5,
+   5
+  ],
+  "iceball_bit_5.png": [
+   6,
+   6
+  ],
+  "iceball_bit_6.png": [
+   4,
+   4
+  ],
+  "leaf_0.png": [
+   16,
+   18
+  ],
+  "leaf_1.png": [
+   16,
+   18
+  ],
+  "leaffall_0.png": [
+   14,
+   18
+  ],
+  "leaffall_1.png": [
+   16,
+   18
+  ],
+  "leaffall_2.png": [
+   14,
+   18
+  ],
+  "mini_mushroom.png": [
+   11,
+   10
+  ],
+  "mmim_beewings.png": [
+   128,
+   128
+  ],
+  "mmim_blue_shell.png": [
+   128,
+   64
+  ],
+  "mmim_body_0.png": [
+   128,
+   64
+  ],
+  "mmim_body_1.png": [
+   128,
+   64
+  ],
+  "mmim_body_2.png": [
+   128,
+   64
+  ],
+  "mmim_body_3.png": [
+   128,
+   64
+  ],
+  "mmim_body_4.png": [
+   128,
+   64
+  ],
+  "mmim_body_5.png": [
+   128,
+   64
+  ],
+  "mmim_body_6.png": [
+   128,
+   64
+  ],
+  "mmim_body_7.png": [
+   128,
+   64
+  ],
+  "mmim_body_8.png": [
+   128,
+   64
+  ],
+  "mmim_body_9.png": [
+   128,
+   64
+  ],
+  "mmim_boomerang_helmet.png": [
+   128,
+   128
+  ],
+  "mmim_builderbeltnohammer.png": [
+   256,
+   256
+  ],
+  "mmim_builderhat.png": [
+   256,
+   256
+  ],
+  "mmim_chestplate.png": [
+   128,
+   128
+  ],
+  "mmim_cloudhat.png": [
+   128,
+   64
+  ],
+  "mmim_cloudscarf.png": [
+   128,
+   64
+  ],
+  "mmim_hammer_helmet.png": [
+   128,
+   128
+  ],
+  "mmim_hammer_shell.png": [
+   128,
+   128
+  ],
+  "mmim_hammer_tex.png": [
+   64,
+   32
+  ],
+  "mmim_large_mat_mario_big_0.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_1.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_2.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_3.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_4.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_5.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_6.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_big_7.png": [
+   128,
+   64
+  ],
+  "mmim_large_mat_mario_eyes_0.png": [
+   16,
+   32
+  ],
+  "mmim_large_mat_mario_eyes_1.png": [
+   16,
+   32
+  ],
+  "mmim_large_mat_mario_eyes_2.png": [
+   16,
+   32
+  ],
+  "mmim_large_mat_mario_eyes_3.png": [
+   16,
+   32
+  ],
+  "mmim_large_mat_mario_eyes_4.png": [
+   16,
+   32
+  ],
+  "mmim_mario_big.png": [
+   128,
+   64
+  ],
+  "mmim_penguin_mat_mario_eyes_0.png": [
+   16,
+   32
+  ],
+  "mmim_penguin_mat_mario_eyes_1.png": [
+   16,
+   32
+  ],
+  "mmim_penguin_mat_mario_eyes_2.png": [
+   16,
+   32
+  ],
+  "mmim_penguin_mat_mario_eyes_3.png": [
+   16,
+   32
+  ],
+  "mmim_penguin_mat_mario_eyes_4.png": [
+   16,
+   32
+  ],
+  "mmim_penguin_mat_mario_penguin_0.png": [
+   256,
+   64
+  ],
+  "mmim_penguin_mat_mario_penguin_1.png": [
+   256,
+   64
+  ],
+  "mmim_penguin_mat_mario_penguin_2.png": [
+   256,
+   64
+  ],
+  "mmim_penguin_mat_mario_penguin_3.png": [
+   256,
+   64
+  ],
+  "mmim_polygon0_001.png": [
+   128,
+   64
+  ],
+  "mmim_polygon3_001.png": [
+   128,
+   64
+  ],
+  "mmim_shell.png": [
+   128,
+   128
+  ],
+  "mmim_small_mat_mario_eyes_0.png": [
+   16,
+   32
+  ],
+  "mmim_small_mat_mario_eyes_1.png": [
+   16,
+   32
+  ],
+  "mmim_small_mat_mario_eyes_2.png": [
+   16,
+   32
+  ],
+  "mmim_small_mat_mario_eyes_3.png": [
+   16,
+   32
+  ],
+  "mmim_small_mat_mario_eyes_4.png": [
+   16,
+   32
+  ],
+  "mmim_small_mat_mario_small_body_0.png": [
+   64,
+   64
+  ],
+  "mmim_small_mat_mario_small_body_1.png": [
+   64,
+   64
+  ],
+  "mmim_small_mat_mario_small_body_2.png": [
+   64,
+   64
+  ],
+  "mmim_small_mat_mario_small_body_3.png": [
+   64,
+   64
+  ],
+  "mmim_small_mat_mario_small_head_0.png": [
+   32,
+   64
+  ],
+  "mmim_small_mat_mario_small_head_1.png": [
+   32,
+   64
+  ],
+  "mmim_small_mat_mario_small_head_2.png": [
+   32,
+   64
+  ],
+  "mmim_small_mat_mario_small_head_3.png": [
+   32,
+   64
+  ],
+  "mmim_superhammer.png": [
+   256,
+   256
+  ],
+  "mmim_tanooki.png": [
+   128,
+   64
+  ],
+  "mvl_all.png": [
+   128,
+   64
+  ],
+  "mvl_all_fireflower.png": [
+   128,
+   64
+  ],
+  "mvl_all_hammersuit.png": [
+   128,
+   64
+  ],
+  "mvl_all_iceflower.png": [
+   128,
+   64
+  ],
+  "mvl_all_propellersuit.png": [
+   128,
+   64
+  ],
+  "mvl_cap.png": [
+   32,
+   32
+  ],
+  "mvl_cap_fireflower.png": [
+   32,
+   32
+  ],
+  "mvl_cap_iceflower.png": [
+   32,
+   32
+  ],
+  "mvl_eyes.png": [
+   16,
+   128
+  ],
+  "mvl_eyes_nocap.png": [
+   16,
+   128
+  ],
+  "mvl_head.png": [
+   32,
+   64
+  ],
+  "propeller_0.png": [
+   18,
+   19
+  ],
+  "propeller_1.png": [
+   18,
+   20
+  ],
+  "propeller_2.png": [
+   18,
+   20
+  ],
+  "propeller_3.png": [
+   18,
+   20
+  ],
+  "propeller_4.png": [
+   18,
+   19
+  ],
+  "propeller_5.png": [
+   18,
+   20
+  ],
+  "propeller_6.png": [
+   18,
+   20
+  ],
+  "propeller_7.png": [
+   18,
+   20
+  ],
+  "propeller_hat.png": [
+   256,
+   128
+  ],
+  "reserve_hammer.png": [
+   44,
+   52
+  ],
+  "reserve_ice.png": [
+   46,
+   51
+  ],
+  "reserve_leaf.png": [
+   43,
+   53
+  ],
+  "reserve_mini.png": [
+   36,
+   36
+  ],
+  "reserve_propeller.png": [
+   52,
+   47
+  ],
+  "scarf.png": [
+   64,
+   128
+  ],
+  "tail.png": [
+   16,
+   16
+  ],
+  "tailslash.png": [
+   64,
+   64
+  ]
+ },
+ "sonidos": {
+  "coger_poder": {
+   "mmim": "penguincollect",
+   "rom": "SE_PLY_CHANGE_BIG"
+  },
+  "reserva_usar": {
+   "mmim": "powerup_reserve_use",
+   "rom": "SE_SYS_STOCK_ITEM_USE"
+  },
+  "reserva_guardar": {
+   "mmim": "powerup_reserve_store",
+   "rom": "SE_SYS_STOCK_ITEM"
+  },
+  "mini_salto": {
+   "mmim": "minimushroom_jump",
+   "rom": "SE_PLY_JUMP"
+  },
+  "hoja_planeo": {
+   "mmim": "tanookifloat"
+  },
+  "hoja_coletazo": {
+   "mmim": "tanookiswipe",
+   "rom": "SE_PLY_SPIN_JUMP_M"
+  },
+  "caparazon_patada": {
+   "mmim": "shell_kick",
+   "rom": "SE_EMY_KAME_HIT_1"
+  },
+  "caparazon_azul_entrar": {
+   "mmim": "blueshell_enter",
+   "rom": "SE_PLY_CHANGE_SMALL"
+  },
+  "helice_inicio": {
+   "mmim": "propellermushroom_start",
+   "rom": "SE_PLY_SPIN_JUMP_M"
+  },
+  "helice_giro": {
+   "mmim": "propellermushroom_spin"
+  },
+  "lanzar_fuego": {
+   "mmim": "fireball_shoot",
+   "rom": "SE_PLY_THROW_FIRE"
+  },
+  "lanzar_hielo": {
+   "mmim": "iceball_shoot",
+   "rom": "SE_PLY_THROW_FIRE"
+  },
+  "bola_hielo_romper": {
+   "mmim": "iceball_break",
+   "rom": "SE_OBJ_FIREBALL_DISAPP"
+  },
+  "congelar": {
+   "mmim": "freeze",
+   "rom": "SE_PLY_ICE_SLIP"
+  },
+  "hielo_romper": {
+   "mmim": "freeze_shatter",
+   "rom": "SE_OBJ_BLOCK_BREAK"
+  },
+  "hielo_derretir": {
+   "mmim": "freeze_melt"
+  },
+  "nadar_brazada": {
+   "rom": "SE_PLY_SWIM"
+  },
+  "agua_entrar_salir": {
+   "rom": "SE_PLY_LAND_WATER"
+  },
+  "agua_entrar_salir_mini": {
+   "rom": "SE_PLY_LAND_WATER_M"
+  },
+  "estrella_musica": {
+   "bgm": "BGM_MUTEKI"
+  },
+  "giro_aire": {
+   "wii": "SE_PLY_SPIN_ONCE",
+   "rom": "SE_PLY_SPIN_JUMP_M"
+  }
+ },
+ "sustituciones": {
+  "mmim:mario_model_mg|jump2_mario_model_mg": {
+   "por": "large:jump2",
+   "si_fotogramas_mayor_que": 20
+  }
+ },
+ "sfx_mmim": [
+  "beefly",
+  "block_powerup",
+  "blueshell_enter",
+  "drill",
+  "fireball_shoot",
+  "freeze",
+  "freeze_melt",
+  "freeze_shatter",
+  "galaxyspin",
+  "goldballhit",
+  "goldcollect",
+  "goldfireball",
+  "gummyball_shoot",
+  "hammer_throw",
+  "hammersuit_bounce",
+  "ice_skidding",
+  "iceball_break",
+  "iceball_shoot",
+  "lightningball_break",
+  "lightningball_charge",
+  "lightningball_shoot",
+  "minimushroom_collect",
+  "minimushroom_groundpound",
+  "minimushroom_jump",
+  "minimushroom_waterwalk",
+  "penguincollect",
+  "powerup",
+  "powerup_reserve_store",
+  "powerup_reserve_use",
+  "powerupcollectwii",
+  "propellercollect",
+  "propellermushroom_drill",
+  "propellermushroom_kick",
+  "propellermushroom_spin",
+  "propellermushroom_start",
+  "shell_kick",
+  "tanookichange",
+  "tanookifloat",
+  "tanookiswipe",
+  "thunder_struck",
+  "twirl"
+ ],
+ "problemas": [],
+ "avisos": [],
+ "notas": [
+  "alto MMIM grande (con cabeza) / cuerpo MvL grande (sin cabeza) = 1.54"
+ ]
+}

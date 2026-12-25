@@ -1,0 +1,1012 @@
+{
+ "_doc": "Actores del port por número de sprite original. status: pendiente | importado | jugable | verificado. Lo leen tools/inventory.py y el modo desarrollador.",
+ "148": {
+  "name": "Goomba",
+  "family": "enemigo terrestre",
+  "status": "verificado",
+  "kind": "walker",
+  "params": {
+   "species": "goomba"
+  }
+ },
+ "149": {
+  "name": "Koopa Troopa",
+  "family": "enemigo terrestre",
+  "status": "verificado",
+  "kind": "walker",
+  "params": {
+   "species": "koopa",
+   "ledge_byte": 2,
+   "ledge_value": 1
+  }
+ },
+ "32": {
+  "name": "Bandera de meta",
+  "family": "meta",
+  "status": "verificado",
+  "kind": "goal"
+ },
+ "235": {
+  "name": "Moneda estrella",
+  "family": "coleccionable",
+  "status": "verificado",
+  "kind": "star_coin"
+ },
+ "132": {
+  "name": "Punto intermedio",
+  "family": "controlador invisible",
+  "status": "verificado",
+  "kind": "midway"
+ },
+ "_zones_doc": "Estado por zona que no se deduce de los actores (p. ej. comprobada contra melonDS).",
+ "_zones": {
+  "A01_1": "verificado",
+  "A01_3": "verificado",
+  "A01_2": "no usada"
+ },
+ "117": {
+  "name": "Bloque ? volador (del mapa)",
+  "family": "bloque",
+  "status": "jugable",
+  "kind": "flying_block",
+  "note": "enemy/pata_block.nsbmd. Solo con la meta map_flying_block del mundo (o PORT_FLYING_BLOCK=1): invisible en el 1-1 normal. Aproximado: vuelo y recorrido. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)",
+  "params": {}
+ },
+ "198": {
+  "name": "In air vertical scroll stop left",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Con su 199 (mismo tipo e ID): en el aire, la cámara no sube (tipo 1, salvo por encima de la línea) o no baja (tipo 0). Interpretación aproximada de la Sprite DB."
+ },
+ "199": {
+  "name": "In air vertical scroll stop right",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Pareja derecha del 198."
+ },
+ "155": {
+  "name": "Special exit controller (warp entrance)",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "warp_zone",
+  "blocking": false,
+  "note": "Zona que lleva a otra entrada (1-1: planta trepadora a A01_2; caída de los bonus a la zona principal). Sin activadores ni transición ondulada."
+ },
+ "45": {
+  "name": "Respawnable Hidden Block",
+  "family": "bloque",
+  "status": "jugable",
+  "kind": "hidden_respawn",
+  "blocking": false,
+  "note": "Invisible hasta golpearlo desde abajo; queda como bloque usado. Sin contenido ni reaparición (aproximado)."
+ },
+ "264": {
+  "name": "Mega Ground Pound's sky drops improver",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "controller",
+  "params": {},
+  "note": "Solo afecta a lo que cae del cielo tras el golpe de trasero de Mega Mario; el port aún no tiene esas caídas, así que no hace nada."
+ },
+ "34": {
+  "name": "Anillo rojo",
+  "family": "coleccionable",
+  "status": "jugable",
+  "note": "Medido en A01_2: +1000, monedas del grupo (byte 0). Pendiente: sonido, premio de las 8.",
+  "kind": "red_ring"
+ },
+ "106": {
+  "name": "Moneda roja",
+  "family": "coleccionable",
+  "status": "jugable",
+  "note": "2D A_block_ncg 84/88/92/96, paleta jyotyu 1; +1 moneda sin puntos.",
+  "kind": "red_coin"
+ },
+ "220": {
+  "name": "Bowser Jr. (jefe de la torre)",
+  "family": "jefe",
+  "status": "jugable",
+  "kind": "bowser_jr",
+  "params": {},
+  "note": "patrón básico aproximado"
+ },
+ "150": {
+  "name": "Koopa Paratroopa",
+  "family": "enemigo aéreo",
+  "status": "jugable",
+  "note": "Medido con actor_trace/oam_anim (A04_1, C02_1, A05_1). Pendiente: byte 3, caja de contacto con alas. Salto verificado con traza de melonDS (A04_1).",
+  "kind": "paratroopa"
+ },
+ "95": {
+  "name": "Muelle de salto",
+  "family": "objeto interactivo",
+  "status": "jugable",
+  "note": "Antes mal nombrado \"Lakitu\" (archivos: spin_obj.nsbmd). Medido en A03_1. Pendiente: variante byte3=0x18, cogerlo.",
+  "kind": "jump_spring"
+ },
+ "128": {
+  "name": "Cañón de mundo",
+  "family": "tubería/transición",
+  "status": "jugable",
+  "note": "enemy/w_cannon.nsbmd. Sin mapa de mundos: el disparo termina el nivel como superado. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)",
+  "kind": "warp_cannon",
+  "params": {}
+ },
+ "68": {
+  "name": "Plataforma que sube y baja",
+  "family": "plataforma",
+  "status": "jugable",
+  "note": "enemy/n_lift.nsbtx. MEDIDO en melonDS (A08_3): 0,5 px/f, sin espera, frena ×15/16 y arranca a 1/4 acelerando ×17/16. Sin medir: activación por evento.",
+  "kind": "lift",
+  "params": {
+   "mode": "updown"
+  }
+ },
+ "222": {
+  "name": "Swooper (murciélago)",
+  "family": "enemigo aéreo",
+  "status": "pendiente",
+  "note": "identificado con captura del original (generated/actor_crops)"
+ },
+ "37": {
+  "name": "Spiny",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "note": "Plantilla generic_enemy: enemy/togezo.nsbmd + togezo.nsbca 'walk'. No se puede pisar. Aproximado: velocidad 0,5 px/f (como el Goomba), sin el huevo que lanza Lakitu.",
+  "params": {
+   "model": "/enemy/togezo.nsbmd",
+   "anim": "/enemy/togezo.nsbca",
+   "play": "walk",
+   "motion": "walk",
+   "speed": 0.5,
+   "stompable": false,
+   "sound": "SE_EMY_KAME_HIT_1"
+  }
+ },
+ "28": {
+  "name": "Bob-omb",
+  "family": "enemigo terrestre",
+  "status": "pendiente",
+  "note": "identificado con captura del original (generated/actor_crops)"
+ },
+ "290": {
+  "name": "Bloque ? con alas",
+  "family": "objeto interactivo",
+  "status": "pendiente",
+  "note": "identificado con captura del original (generated/actor_crops)"
+ },
+ "136": {
+  "name": "Pokey",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "pokey",
+  "params": {},
+  "note": "PortPokey (hereda de la plantilla generic_enemy): enemy/sanbo_body + sanbo_head, altura nybble 11. Aproximado: velocidad 0,375 px/f, un golpe lo derriba entero, sin balanceo."
+ },
+ "315": {
+  "name": "Planta trepadora (hacia la zona de nubes)",
+  "family": "objeto interactivo",
+  "status": "jugable",
+  "note": "Mario la trepa (Animator MMIM climbing/climb-moving); longitud provisional 160 px",
+  "kind": "vine",
+  "params": {
+   "length": 160
+  }
+ },
+ "323": {
+  "name": "Squishy cloud platform",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "generic_platform",
+  "params": {
+   "tex": "/enemy/I_kumo.nsbtx",
+   "pieces": [
+    "I_kumo_hidari",
+    "I_kumo",
+    "I_kumo_migi"
+   ],
+   "width_nybble": 11,
+   "width_add": 2,
+   "dist": 0
+  },
+  "note": "Plantilla generic_platform: /enemy/I_kumo.nsbtx (hidari/centro/migi), ancho = nybble 11 + 2 casillas, se pisa solo desde arriba. Aproximado: no se hunde al pisarla (squishy) y el +2 del ancho no está medido."
+ },
+ "276": {
+  "name": "Scroll and Mario stop sideways",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Tope lateral de cámara y Mario en la x del sprite (dirección nybble 11, altura en casillas nybbles 9-10). Divide A02_3 y A04_3 en dos salas. Sin el \"retro scroll\"."
+ },
+ "310": {
+  "name": "Niebla/neblina (efecto visual)",
+  "family": "efecto visual",
+  "status": "importado",
+  "blocking": false,
+  "note": "Carga polygon_unit/evf_cloud1 y evf_haze1: capa decorativa de niebla. No impide jugar; falta dibujarla."
+ },
+ "57": {
+  "name": "Moneda (sprite)",
+  "family": "objeto",
+  "status": "jugable",
+  "kind": "coin",
+  "params": {}
+ },
+ "195": {
+  "name": "Stick to bottom length activator left",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Con su 196: el borde superior de la pantalla de la DS no baja de la línea (tipo 0) / no sube (tipo 1); opción de muerte bajo el límite. Aproximado."
+ },
+ "196": {
+  "name": "Stick to bottom length activator right",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Pareja derecha del 195."
+ },
+ "280": {
+  "name": "Horizontal camera offset",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "cam_zone",
+  "blocking": false,
+  "note": "Pasado el sprite la cámara se corre a la izquierda hasta el desplazamiento del sprite (1 px/f, aproximado)."
+ },
+ "218": {
+  "name": "Auto-scrolling controller",
+  "family": "controlador de cámara",
+  "status": "jugable",
+  "kind": "autoscroll",
+  "blocking": false,
+  "note": "Sigue el camino del nivel (bloques 10 y 12) a la velocidad de cada nodo; la pantalla empuja a Mario. Solo horizontal; sin aplastamiento contra paredes."
+ },
+ "131": {
+  "name": "Checkpoint - vertical",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "checkpoint_v",
+  "blocking": false,
+  "note": "Punto intermedio invisible al pisar suelo a su altura o por encima (regla aproximada)."
+ },
+ "231": {
+  "name": "Water",
+  "family": "agua y lava",
+  "status": "jugable",
+  "kind": "water",
+  "blocking": false,
+  "note": "Superficie en la Y del sprite, llena hacia abajo su vista. Gráficos ROM: suimen_texanim1 + I_mizu_suichu; opacidad nybbles 6-7. Nivel fijo (sin subir/bajar)."
+ },
+ "234": {
+  "name": "Lava",
+  "family": "agua y lava",
+  "status": "jugable",
+  "kind": "lava",
+  "blocking": false,
+  "note": "Mata a Mario al meter los pies. Gráfico ROM: yogan_texanim1. Nivel fijo (sin subir)."
+ },
+ "316": {
+  "name": "Water FG effect",
+  "family": "efecto de primer plano",
+  "status": "jugable",
+  "kind": "fg_effect",
+  "blocking": false,
+  "note": "Textura ROM evf_sea1_a repetida sobre la vista; movimiento y opacidad aproximados. El 316 además marca el agua de las zonas submarinas (constructor)."
+ },
+ "317": {
+  "name": "Water FG effect",
+  "family": "efecto de primer plano",
+  "status": "jugable",
+  "kind": "fg_effect",
+  "blocking": false,
+  "note": "Textura ROM evf_sea1_b repetida sobre la vista; movimiento y opacidad aproximados."
+ },
+ "318": {
+  "name": "Fire FG effect",
+  "family": "efecto de primer plano",
+  "status": "jugable",
+  "kind": "fg_effect",
+  "blocking": false,
+  "note": "Textura ROM evf_spark1_a repetida sobre la vista; movimiento y opacidad aproximados."
+ },
+ "319": {
+  "name": "Fire FG effect",
+  "family": "efecto de primer plano",
+  "status": "jugable",
+  "kind": "fg_effect",
+  "blocking": false,
+  "note": "Textura ROM evf_spark1_b repetida sobre la vista; movimiento y opacidad aproximados."
+ },
+ "320": {
+  "name": "Fire FG effect",
+  "family": "efecto de primer plano",
+  "status": "jugable",
+  "kind": "fg_effect",
+  "blocking": false,
+  "note": "Textura ROM evf_spark1_c repetida sobre la vista; movimiento y opacidad aproximados."
+ },
+ "48": {
+  "name": "Aquatic bubble current (up)",
+  "family": "agua",
+  "status": "jugable",
+  "kind": "bubble_current",
+  "blocking": false,
+  "note": "Columna que empuja hacia arriba; burbujas con la textura ROM bubble. Tamaño y fuerza aproximados."
+ },
+ "49": {
+  "name": "Aquatic bubble current (down)",
+  "family": "agua",
+  "status": "jugable",
+  "kind": "bubble_current",
+  "blocking": false,
+  "note": "Columna que empuja hacia abajo; tamaño y fuerza aproximados."
+ },
+ "268": {
+  "name": "Underwater bounce bubble",
+  "family": "agua",
+  "status": "jugable",
+  "kind": "bounce_bubble",
+  "blocking": false,
+  "note": "Modelo ROM W_awa; Mario rebota al tocarla (radio y fuerza aproximados, sin sonido)."
+ },
+ "96": {
+  "name": "Seaweed",
+  "family": "decorado",
+  "status": "jugable",
+  "kind": "model_decor",
+  "blocking": false,
+  "params": {
+   "model": "/enemy/obj_wakame.nsbmd",
+   "anim": "/enemy/obj_wakame.nsbca",
+   "play": "wait",
+   "yaw": 0.0,
+   "z": -1
+  },
+  "note": "Modelo ROM obj_wakame con su animación."
+ },
+ "93": {
+  "name": "Arrow signboard",
+  "family": "decorado",
+  "status": "jugable",
+  "kind": "model_decor",
+  "blocking": false,
+  "params": {
+   "model": "/enemy/yajirusi_l.nsbmd",
+   "model_mirror": "/enemy/yajirusi_r.nsbmd",
+   "mirror_nybble": 11,
+   "yaw": 0.0,
+   "z": -1
+  },
+  "note": "Modelo ROM yajirusi_l / yajirusi_r (espejado, nybble 11). Sin girar la flecha (nybble 10) ni los desplazamientos."
+ },
+ "33": {
+  "name": "Trampolín (muelle portátil)",
+  "family": "objeto interactivo",
+  "status": "jugable",
+  "kind": "trampoline",
+  "params": {},
+  "note": "enemy/jump_step.nsbmd. Rebote 6 casillas con salto pulsado (nsmbhd). Aproximado: velocidades; no se puede coger. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "66": {
+  "name": "Interruptor P",
+  "family": "objeto interactivo",
+  "status": "jugable",
+  "kind": "p_switch",
+  "params": {},
+  "note": "obj/I_switch_ncg.bin. Ladrillos<->monedas con BGM_SWITCH. Aproximado: duración 600 f; sin eventos (N0-3). Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "75": {
+  "name": "Balancín",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "seesaw",
+  "params": {},
+  "note": "Plano de 256 px de enemy/seesaw.nsbmd. Aproximado: ángulo máx. 22° e inercia. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "76": {
+  "name": "Plataforma balanza",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "scale_lift",
+  "params": {},
+  "note": "enemy/n_lift.nsbtx + s_pulley.nsbmd. Aproximado: velocidades; sin rotura de cuerda. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "88": {
+  "name": "Ladrillo con interruptor P",
+  "family": "bloque",
+  "status": "jugable",
+  "kind": "p_switch_brick",
+  "params": {},
+  "note": "Ladrillo del tileset; suelta un interruptor P (sprite 66). Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "142": {
+  "name": "Cuerda floja",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "tightrope",
+  "params": {},
+  "note": "enemy/rope.nsbtx + rope_end.nsbmd. Aproximado: hundimiento; desnivel positivo = sube (deducido de los salientes de A08_1). Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "162": {
+  "name": "Plataforma champiñón (inclina y oscila)",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "mushroom_lift",
+  "params": {
+   "mode": "tilt"
+  },
+  "note": "enemy/I_kinoko_ashiba(2) + I_kinoko_kuki. Aproximado: ancho 3+2·N8, ángulo 3°·N9, oscilación. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "174": {
+  "name": "Plataforma champiñón móvil",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "mushroom_lift",
+  "params": {
+   "mode": "moving"
+  },
+  "note": "Igual que 162 con vaivén horizontal (amplitud 4 casillas aproximada). Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "189": {
+  "name": "Tubería cañón",
+  "family": "tubería/transición",
+  "status": "jugable",
+  "kind": "pipe_cannon",
+  "params": {},
+  "note": "Funciona en A07_1 (2026-12-08): Mario encima → entra y sale disparado hacia la zona alta. La tubería es del tileset. Velocidades de salida aproximadas (sin medir en melonDS). Formato: nsmbhd.net/spritedb"
+ },
+ "228": {
+  "name": "Bloque ruleta",
+  "family": "bloque",
+  "status": "jugable",
+  "kind": "roulette_block",
+  "params": {},
+  "note": "Iconos obj/I_item_ncg.bin (+ caparazón/minichampiñón de PortItem). Aproximado: cambia cada 8 f. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "244": {
+  "name": "Champiñón saltarín",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "mushroom_lift",
+  "params": {
+   "mode": "bouncy"
+  },
+  "note": "enemy/I_kinoko_ashib_s/t + kuki_s/t. Aproximado: ancho por N8 y fuerza del rebote. Formato: nsmbhd.net/spritedb (nybbles en orden NSMBe: bytes 1,0,5,4,3,2)"
+ },
+ "298": {
+  "name": "Muro de piedra móvil",
+  "family": "plataforma",
+  "status": "jugable",
+  "kind": "lift",
+  "params": {
+   "mode": "wall"
+  },
+  "note": "enemy/puyo_lift.nsbtx + pinchos I_TEST_toge*. Se mueven solos (2026-12-08): la traza del original guarda su posición de aparición, pero los Dry Bones de A08_1 encima suben/bajan 64-96 px a 0,5 px/f (N9=1) → tabla de velocidades 0,25/0,5/1/2. Esperas aproximadas. Formato: nsmbhd.net/spritedb"
+ },
+ "23": {
+  "name": "Planta Piraña de tubería (hacia arriba)",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "pipe_piranha",
+  "params": {},
+  "note": "MEDIDO (melonDS, A02_1): escondida 60 f, sube 32 px a 1 px/f, fuera 60 f, baja igual."
+ },
+ "31": {
+  "name": "Cheep Cheep",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "cheep_cheep",
+  "params": {},
+  "note": "Tipo 0 MEDIDO (A06_2): recto a 0,5 px/f. Tipo 1 y «lento» sin medir."
+ },
+ "53": {
+  "name": "Dry Bones",
+  "family": "enemigo terrestre",
+  "status": "jugable",
+  "kind": "dry_bones",
+  "params": {
+   "big": false
+  },
+  "note": "tiempos aproximados"
+ },
+ "193": {
+  "name": "Super Dry Bones",
+  "family": "enemigo terrestre",
+  "status": "jugable",
+  "kind": "dry_bones",
+  "params": {
+   "big": true
+  },
+  "note": "escala y tiempos aproximados"
+ },
+ "54": {
+  "name": "Podoboo",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "podoboo",
+  "params": {},
+  "note": "salto aproximado"
+ },
+ "67": {
+  "name": "Sushi (tiburón)",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "sushi",
+  "params": {},
+  "note": "movimiento aproximado"
+ },
+ "247": {
+  "name": "Generador de Sushi",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "sushi_spawner",
+  "params": {},
+  "note": "zona aproximada por distancia"
+ },
+ "287": {
+  "name": "Generador de enemigos en tubería",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "pipe_generator",
+  "params": {},
+  "note": "ritmo aproximado; Bob-omb no"
+ },
+ "58": {
+  "name": "Bowser (jefe del castillo)",
+  "family": "jefe",
+  "status": "jugable",
+  "kind": "bowser",
+  "params": {},
+  "note": "patrón básico aproximado"
+ },
+ "39": {
+  "name": "Controlador del jefe del castillo",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "castle_boss_controller",
+  "params": {}
+ },
+ "41": {
+  "name": "Interruptor del puente de Bowser (calavera)",
+  "family": "jefe",
+  "status": "jugable",
+  "kind": "bridge_switch",
+  "params": {}
+ },
+ "24": {
+  "name": "Planta Piraña de tubería (hacia abajo)",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "pipe_piranha",
+  "params": {
+   "dir": "down"
+  },
+  "note": "Misma clase que 23 girada. Aproximado: ciclo y posición de la boca (borde de la casilla del sprite) sin medir."
+ },
+ "25": {
+  "name": "Planta Piraña de tubería (hacia derecha)",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "pipe_piranha",
+  "params": {
+   "dir": "right"
+  },
+  "note": "Misma clase que 23 girada. Aproximado: ciclo y posición de la boca (borde de la casilla del sprite) sin medir."
+ },
+ "26": {
+  "name": "Planta Piraña de tubería (hacia izquierda)",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "pipe_piranha",
+  "params": {
+   "dir": "left"
+  },
+  "note": "Misma clase que 23 girada. Aproximado: ciclo y posición de la boca (borde de la casilla del sprite) sin medir."
+ },
+ "120": {
+  "name": "Grounded Piranha Plant",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/pakkun.nsbmd",
+   "anim": "/enemy/pakkun.nsbca",
+   "play": "attack",
+   "motion": "static",
+   "stompable": false,
+   "face": false,
+   "hitbox": [
+    -8,
+    -32,
+    16,
+    32
+   ],
+   "sound": "SE_EMY_PAKKUN_DOWN"
+  },
+  "note": "Plantilla generic_enemy quieta con el modelo pakkun y su clip attack, de frente como la de tubería. Aproximado: caja de golpe 16x32 sin medir."
+ },
+ "122": {
+  "name": "Big Grounded Piranha Plant",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/pakkun.nsbmd",
+   "anim": "/enemy/pakkun.nsbca",
+   "play": "attack",
+   "motion": "static",
+   "stompable": false,
+   "face": false,
+   "scale": 2.0,
+   "hitbox": [
+    -16,
+    -64,
+    32,
+    64
+   ],
+   "sound": "SE_EMY_PAKKUN_DOWN"
+  },
+  "note": "Como 120 a escala 2. Aproximado: escala y caja sin medir."
+ },
+ "69": {
+  "name": "Plataforma que va a izquierda y derecha",
+  "family": "plataforma",
+  "status": "jugable",
+  "note": "Como 68 en horizontal (enemy/n_lift.nsbtx). Aproximado: se asume el mismo formato de datos que el 68 (ancho n11, recorrido n9, sentido n7, lenta n5).",
+  "kind": "lift",
+  "params": {
+   "mode": "leftright"
+  }
+ },
+ "59": {
+  "name": "Hammer Bro.",
+  "family": "enemigo",
+  "status": "importado",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/hammer_bros.nsbmd",
+   "anim": "/enemy/hammer_bros.nsbca",
+   "play": "walk",
+   "motion": "patrol",
+   "speed": 0.25,
+   "range": 16,
+   "sound": "SE_EMY_KAME_HIT_1"
+  },
+  "note": "Plantilla generic_enemy: va y viene 16 px. Falta: lanzar martillos y saltar entre pisos."
+ },
+ "158": {
+  "name": "Boomerang Bro.",
+  "family": "enemigo",
+  "status": "importado",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/hammer_bros.nsbmd",
+   "anim": "/enemy/hammer_bros.nsbca",
+   "play": "walk",
+   "motion": "patrol",
+   "speed": 0.25,
+   "range": 16,
+   "sound": "SE_EMY_KAME_HIT_1"
+  },
+  "note": "Como 59 (mismo modelo, falta su paleta). Falta: lanzar el bumerán."
+ },
+ "186": {
+  "name": "Paragoomba",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/kuribo.nsbmd",
+   "anim": "/enemy/kuribo.nsbca",
+   "play": "walk",
+   "motion": "hop",
+   "speed": 0.5,
+   "hop_vy": -3.0,
+   "hop_wait": 40,
+   "sound": "SE_EMY_FUMU_1"
+  },
+  "note": "Goomba que avanza a saltos. Aproximado: salto y espera sin medir; sin alas (el modelo no las trae)."
+ },
+ "94": {
+  "name": "Swooper",
+  "family": "enemigo aéreo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/basabasa.nsbmd",
+   "anim": "/enemy/basabasa.nsbca",
+   "play": "fly",
+   "motion": "chase",
+   "speed": 0.75,
+   "chase_y": true,
+   "sound": "SE_EMY_FUMU_1"
+  },
+  "note": "Murciélago que persigue a Mario. Aproximado: en el original cuelga quieto hasta que Mario se acerca."
+ },
+ "204": {
+  "name": "Fire Snake",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/f_snake.nsbmd",
+   "motion": "hop",
+   "speed": 0.75,
+   "hop_vy": -3.5,
+   "hop_wait": 30,
+   "stompable": false,
+   "immune": false
+  },
+  "note": "Salta hacia Mario. Aproximado: sin cola de fuego ni medir saltos."
+ },
+ "123": {
+  "name": "Venus Fire Trap (Grounded)",
+  "family": "enemigo",
+  "status": "importado",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/v_pakkun.nsbmd",
+   "anim": "/enemy/v_pakkun.nsbca",
+   "play": "wait",
+   "motion": "static",
+   "stompable": false,
+   "face": false,
+   "hitbox": [
+    -8,
+    -32,
+    16,
+    32
+   ],
+   "sound": "SE_EMY_PAKKUN_DOWN"
+  },
+  "note": "Quieta. Falta: escupir fuego hacia Mario."
+ },
+ "102": {
+  "name": "Spiked Ball",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/I_tekkyu.nsbmd",
+   "anim": "/enemy/I_tekkyu.nsbca",
+   "play": "I_tekkyu",
+   "motion": "walk",
+   "speed": 0.75,
+   "stompable": false,
+   "immune": true,
+   "face": false,
+   "hitbox": [
+    -8,
+    -16,
+    16,
+    16
+   ]
+  },
+  "note": "Bola de pinchos rodando. Aproximado: velocidad sin medir, no acelera en cuestas."
+ },
+ "115": {
+  "name": "Giant Spiked Ball",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/big_iron_ball.nsbmd",
+   "motion": "walk",
+   "speed": 0.5,
+   "stompable": false,
+   "immune": true,
+   "face": false,
+   "hitbox": [
+    -24,
+    -48,
+    48,
+    48
+   ]
+  },
+  "note": "Bola gigante rodando. Aproximado: tamaño de caja y velocidad sin medir."
+ },
+ "211": {
+  "name": "Blooper",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/gesso.nsbmd",
+   "anim": "/enemy/gesso.nsbca",
+   "play": "swim1",
+   "motion": "chase",
+   "speed": 0.5,
+   "chase_y": true,
+   "stompable": false,
+   "face": false
+  },
+  "note": "Sigue a Mario nadando. Aproximado: en el original sube a impulsos y baja despacio."
+ },
+ "109": {
+  "name": "Amp",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/bilikyu.nsbmd",
+   "anim": "/enemy/bilikyu.nsbca",
+   "play": "body_wait",
+   "motion": "static",
+   "stompable": false,
+   "face": false,
+   "hitbox": [
+    -8,
+    -16,
+    16,
+    16
+   ]
+  },
+  "note": "Bola eléctrica quieta. Aproximado: algunos se mueven por raíles en el original."
+ },
+ "284": {
+  "name": "Splunkin",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/kabochan.nsbmd",
+   "anim": "/enemy/kabochan.nsbca",
+   "play": "walk",
+   "motion": "walk",
+   "speed": 0.5,
+   "sound": "SE_EMY_FUMU_1"
+  },
+  "note": "Calabaza caminante. Aproximado: no se enfada al pisarla la primera vez."
+ },
+ "130": {
+  "name": "Jumping Cheep Cheep",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/pukupuku.nsbmd",
+   "anim": "/enemy/pukupuku.nsbca",
+   "play": "swim",
+   "motion": "hop",
+   "speed": 1.0,
+   "hop_vy": -5.0,
+   "hop_wait": 60
+  },
+  "note": "Salta del agua. Aproximado: arco y espera sin medir."
+ },
+ "207": {
+  "name": "Mega Cheep Cheep",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/big_pukupuku.nsbmd",
+   "anim": "/enemy/big_pukupuku.nsbca",
+   "play": "swim",
+   "motion": "patrol",
+   "speed": 0.5,
+   "range": 48,
+   "hitbox": [
+    -16,
+    -32,
+    32,
+    32
+   ]
+  },
+  "note": "Pez grande que va y viene. Aproximado: recorrido sin medir."
+ },
+ "113": {
+  "name": "Cheep Chomp",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/bakubaku.nsbmd",
+   "anim": "/enemy/bakubaku.nsbca",
+   "play": "swim",
+   "motion": "chase",
+   "speed": 0.6,
+   "chase_y": true,
+   "stompable": false,
+   "immune": true,
+   "hitbox": [
+    -24,
+    -48,
+    48,
+    48
+   ]
+  },
+  "note": "Persigue a Mario y se lo traga. Aproximado: sin la animación de morder; daña al tocar."
+ },
+ "180": {
+  "name": "Climbing Koopa",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "generic_enemy",
+  "params": {
+   "model": "/enemy/net_nokonoko.nsbmd",
+   "anim": "/enemy/net_nokonoko.nsbca",
+   "play": "net_walk_1",
+   "motion": "vpatrol",
+   "speed": 0.25,
+   "range": 32,
+   "sound": "SE_EMY_KAME_HIT_1"
+  },
+  "note": "Koopa en la reja, sube y baja. Aproximado: sin dar la vuelta a la reja ni horizontal."
+ },
+ "27": {
+  "name": "Bill Blaster (lanzador)",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "script",
+  "params": {
+   "script": "res://scripts/port/actors/bill_blaster.gd"
+  },
+  "note": "Medido: el cañón son casillas; el sprite solo dispara balas (objectID 27) a ±1,0 px/f cada 265-302 f, no a <153 px; la bala nace a 40 px del borde de la pantalla. Aproximado: espera al azar en ese rango."
+ },
+ "38": {
+  "name": "Boo",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "script",
+  "params": {
+   "script": "res://scripts/port/actors/boo.gd"
+  },
+  "note": "Medido: tablas de persecución y cuadros (refconst) y en melonDS (D08_1): posición al pie de la casilla, giro de 12 f antes de moverse, se para en y a 8 px de Mario, quieto si Mario lo mira. Aproximado: parada en seco al taparse, caja, sin vaivén."
+ },
+ "183": {
+  "name": "Lakitu (generador)",
+  "family": "enemigo aéreo",
+  "status": "jugable",
+  "kind": "script",
+  "params": {
+   "script": "res://scripts/port/actors/lakitu_spawner.gd"
+  },
+  "note": "Medido en melonDS (B02_1): vuelo 0,0234 px/f² hasta 2 px/f con vaivén delante de Mario, huevo cada 162 f sostenido 119 f, lanzamiento vx 0,5 vy -3 g 0,1875, rebotes -2/-1, reaparición ~460 f. Zona = nybble 9. Aproximado: nube no montable, salida de la zona."
+ },
+ "283": {
+  "name": "Spike Bass (generador)",
+  "family": "enemigo acuático",
+  "status": "jugable",
+  "kind": "script",
+  "params": {
+   "script": "res://scripts/port/actors/spike_bass_spawner.gd"
+  },
+  "note": "Medido en melonDS (B07_1): movimiento respecto a la pantalla, persecución 0,0625 px/f² hasta 2,5, vuelta tras pasar 36,5 px, sube 0,25 px/f a 16 px bajo la superficie, salto con vy -5,25 y g 0,375. Zona = nybble 9. Aproximado: espera entre peces, caja."
+ },
+ "64": {
+  "name": "Whomp",
+  "family": "enemigo",
+  "status": "jugable",
+  "kind": "script",
+  "params": {
+   "script": "res://scripts/port/actors/whomp.gd"
+  },
+  "note": "Medido en melonDS (C09_1): alcance 46-70 px, salto vy -3 g 0,1875, espera 15 f, caída en 16 f, tumbado 223 f, tiembla 34 f, se levanta en 64 f, 32 f de pie. Aproximado: daño al tocarlo, sin monedas ni trozos al romperlo."
+ },
+ "301": {
+  "name": "Toad de la casa (juego de la casa Toad)",
+  "family": "controlador",
+  "status": "jugable",
+  "kind": "toad_house",
+  "blocking": false,
+  "note": "Cursos I01-I04. Byte 2: 0 verde (cartas 1UP), 2 naranja (bloque Mega), 3 roja (ruleta), 4 azul (fondos). Verde medida en melonDS; las otras aproximadas. Ver scripts/port/actors/toad_house.gd."
+ },
+ "302": {
+  "name": "Bloque de la casa Toad",
+  "family": "bloque",
+  "status": "jugable",
+  "kind": "house_block",
+  "blocking": false,
+  "note": "Byte 2: índice del bloque. Rojo hasta que entra la carta; luego «?»."
+ }
+}

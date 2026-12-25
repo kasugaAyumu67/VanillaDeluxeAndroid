@@ -1,0 +1,23 @@
+{
+	"title": "Toad's house",
+	"ground_first": 256,
+	"ground_last": 1023,
+	"grass": {
+		"cover": 0
+	},
+	"tiles": {"pyramid": [42, 256, 257, 258, 272, 273, 274]},
+	"after": {
+		"colours": {"pyramid": "#a05ae0", "metal": "#ec6c84"},
+		"grass": {
+			"cover": 0
+		},
+		"scatter": 0,
+		"ground": {
+			"round": 2,
+			"front": 3
+		},
+		"materials": {
+			"earth": {"shader": "mortar", "colour": "#1a1824"}
+		}
+	}
+}

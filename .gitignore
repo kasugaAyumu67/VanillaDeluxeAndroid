@@ -1,0 +1,24 @@
+.godot/
+*.import
+generated/
+builds/
+wii_files/
+mod_assets/
+__pycache__/
+.godot/
+*.avi
+
+# Material del juego o de mods: no va al repositorio público
+pruebas_melonds/rep_*.png
+pruebas_melonds/*.txt.gz
+legado/datos_mods/
+
+# Native core build output
+core/build/
+
+# Salida de exportación (APK, etc.)
+build/
+*.apk
+*.aab
+*.keystore
+*.jks

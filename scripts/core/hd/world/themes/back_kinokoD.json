@@ -1,0 +1,49 @@
+{
+	"title": "Toad's house",
+	"outdoors": false,
+	"after": {
+		"scatter": 0,
+		"mist": 0,
+		"haze": "#c8b0a0",
+		"light": {
+			"sun": "#ffdcb0",
+			"sun_power": 1.05,
+			"sky": "#b0b0dc",
+			"sky_power": 0.42,
+			"height": -42,
+			"side": -40,
+			"far_shadows": 0,
+			"blur": 0.03,
+			"glow": 0.6,
+			"shadow_opacity": 0.7
+		},
+		"haze_of": 0,
+		"colours": {
+			"toad_col": "#4cd49a", "toad_wall": "#9cd69c", "toad_paper": "#7ecca0", "toad_brick": "#7cac7c",
+			"toad_roof": "#358a76", "toad_frame": "#b4b48c",
+			"toad_star": "#ffd850"
+		},
+		"background": [
+			{ "factor": 0.25, "rise": 0.1, "items": [
+				{"shape": "house_roof", "x": 0, "y": 276, "look": "paint", "colour": "toad_roof", "every": 128, "z": -26},
+				{"shape": "house_wall", "x": 0, "y": 326, "look": "paint", "colour": "toad_wall", "colour2": "toad_paper", "colour3": "toad_brick", "every": 128, "z": -24},
+				{"shape": "house_sky", "x": 0, "y": 392, "look": "pane", "every": 128, "z": -23},
+				{"shape": "house_window", "x": 0, "y": 392, "look": "paint", "colour": "toad_frame", "every": 128, "z": -22},
+				{"shape": "house_column", "x": 48, "y": 464, "look": "paint", "colour": "toad_col", "every": 256, "z": -6},
+				{"shape": "house_column", "x": 208, "y": 464, "look": "paint", "colour": "toad_col", "every": 256, "z": -6},
+				{"shape": "house_beam", "x": 16, "y": 336, "look": "paint", "colour": "toad_col", "every": 256, "z": -2},
+				{"shape": "house_beam", "x": 48, "y": 336, "look": "paint", "colour": "toad_col", "star": true, "every": 256, "z": -2},
+				{"shape": "house_beam", "x": 208, "y": 336, "look": "paint", "colour": "toad_col", "star": true, "every": 256, "z": -2},
+				{"shape": "house_beam", "x": 240, "y": 336, "look": "paint", "colour": "toad_col", "every": 256, "z": -2},
+				{"shape": "box", "x": -400, "y": 464, "look": "paint", "colour": "toad_roof", "w": 3000, "h": 100, "z": -3},
+				{"shape": "house_arch", "x": 128, "y": 351, "look": "paint", "colour": "toad_col", "every": 256, "z": -2},
+				{"shape": "house_star", "x": 128, "y": 319, "look": "paint", "colour": "toad_star", "every": 256, "z": 14} ] }
+		],
+		"background_more": 0,
+		"materials": {
+			"finish": {"shafts": 0.0, "contrast": 1.18, "saturation": 1.1, "vignette": 0.28, "shadows": "#808080"},
+			"paint": {"shader": "solid", "rough": 0.5, "gloss": 0.4, "blotch": 0.1, "grain": 0.12, "s_shade_min": 0.55, "s_rim": 0.12, "fill": 0.1},
+			"back_stones": {"fill": 0.06}
+		}
+	}
+}
