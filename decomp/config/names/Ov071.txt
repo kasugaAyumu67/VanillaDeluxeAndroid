@@ -1,0 +1,36 @@
+ov071 021799A0 _ZN3Boo20eventInflateFunctionE  # filled at the start
+ov071 021799A8 _ZN3Boo12mainFunctionE
+ov071 021799B0 _ZN3Boo20eventDeflateFunctionE
+ov071 021774C8 _ZN10BalloonBoo9constructEv
+ov071 0217752C _ZN3Boo9constructEv
+ov054 0216FB34 _ZN3Boo8picturesE  # what onRender takes its sprites from: I_teresa256
+ov071 021794AC _ZTV10BalloonBoo  # config/symbols.txt has it 4 bytes later; the constructor sets 021794B4
+ov071 02177644 _ZN11PhantomHand9mainStateEPv  # the states get the argument of updateState or switchState
+ov071 02177798 _ZN11PhantomHand11updateStateEPv
+ov071 02177800 _ZN11PhantomHand11switchStateEMS_FbPvES0_
+ov071 02177C84 _ZN11PhantomHand9constructEv
+ov071 02177CB0 _ZN18PhantomHandsTarget9waitStateEPv  # object 0x99: it sets Stage::phantomHandsTarget
+ov071 02177D48 _ZN18PhantomHandsTarget9moveStateEPv
+ov071 02177E0C _ZN18PhantomHandsTarget11updateStateEPv
+ov071 02177E74 _ZN18PhantomHandsTarget11switchStateEMS_FbPvES0_
+ov071 02177F68 _ZN18PhantomHandsTarget10updateMainEv
+ov071 02177FD0 _ZN18PhantomHandsTarget12damagePlayerER14ActiveColliderR6Player
+ov071 0217802C _ZN18PhantomHandsTarget8onRenderEv
+ov071 021780A0 _ZN18PhantomHandsTarget8onCreateEv
+ov071 02178174 _ZN18PhantomHandsTarget18onPrepareResourcesEv
+ov071 0217817C _ZN18PhantomHandsTargetD0Ev
+ov071 021781F4 _ZN18PhantomHandsTargetD1Ev
+ov071 02178264 _ZN18PhantomHandsTargetC1Ev
+ov071 02178334 _ZN18PhantomHandsTarget13loadResourcesEv
+ov071 02178350 _ZN18PhantomHandsTarget9constructEv
+ov071 02179280 _ZN18PhantomHandsTarget10velocitiesE
+ov071 02179288 _ZN18PhantomHandsTarget8acConfigE
+ov071 02179710 _ZN18PhantomHandsTarget7profileE
+ov071 0217971C _ZTV18PhantomHandsTarget
+ov054 0216FD78 _ZN7Podoboo8picturesE  # I_bubble256; the target of the phantom hands draws the first one
+ov071 02178678 _ZN8Splunkin18setMaterialPaletteER5Modelmm
+ov071 02178824 _ZN8Splunkin9turnStateEPv  # an argument again
+ov071 0217892C _ZN8Splunkin9walkStateEPv
+ov071 02178E90 _ZN8Splunkin11updateStateEPv
+ov071 02178EF0 _ZN8Splunkin11switchStateEMS_FbPvES0_
+ov071 021790E4 _ZN8Splunkin9constructEv

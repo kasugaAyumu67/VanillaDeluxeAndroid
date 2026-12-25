@@ -1,0 +1,10 @@
+ov006 020CC2E0 _ZN14SoundTestSceneD1Ev  # made by the compiler
+ov006 020CC300 _ZN14SoundTestSceneD0Ev
+ov006 020CC328 _ZN14SoundTestScene8onUpdateEv
+ov006 020CC464 _ZN14SoundTestScene8onRenderEv
+ov006 020CC46C _ZN14SoundTestScene18onCleanupResourcesEv
+ov006 020CC470 _ZN14SoundTestScene9onDestroyEv
+ov006 020CC488 _ZN14SoundTestScene8onCreateEv
+ov006 020CC59C _ZN14SoundTestScene9constructEv
+ov006 020CC5E0 _ZN14SoundTestScene7profileE
+ov006 020CC5E8 _ZTV14SoundTestScene

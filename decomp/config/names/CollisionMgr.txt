@@ -1,0 +1,179 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov000 0209E2C8 _ZN5Block9dropDonutElll                                          # replaces a donut block's tile by an object that falls
+ov000 0209E5A8 _ZN5Block7hitCoinElll                                            # replaces a coin's tile by an object that flies up
+ov000 0209E660 _ZN5Block7destroyEllllhlh                                        # replaces the block at once by what is left of it, with particles
+ov000 0209E7D0 _ZN5Block3hitEllllhhlm                                           # makes the bouncing block with its content; returns 0 when it broke
+ov000 020A48B8 _ZN4Pipe6canHitE8TileType                                        # whether 020A5B28 has something to do with a tile type
+ov000 020A5B28 _ZN4Pipe3hitE8TileTypettha                                       # Mega Mario runs into one, stands on one: it breaks off or sinks
+ov000 020A6CBC _ZN12CollisionMgr14getSlopeHeightElm                             # a length times the slope of a steepness
+ov000 020A6CE4 _ZN12CollisionMgr19compareTileModifierEll8TileType               # compares the bits where they are: not a TileModifier
+ov000 020A7560 _ZN12CollisionMgr11scanTileRowElll8TileType                      # the first tile of a row with a wanted bit
+ov000 020A7818 _ZNK12CollisionMgr15accessPipeSidesER4Vec3l                      # the reference leaves out the direction in r2
+ov000 020A7E20 _ZNK12CollisionMgr16getSlopeRunSpeedEm                           # the player's code multiplies the speed to run at by it
+ov000 020A7E44 _ZNK12CollisionMgr17getSlopeWalkSpeedEm                          # the same for walking
+ov000 020A7E68 _ZNK12CollisionMgr15getSlopeBrakingEm                            # the same for braking
+ov000 020A7E88 _ZNK12CollisionMgr20getSlopeAccelerationEm                       # the same for accelerating
+ov000 020A7F5C _ZNK12CollisionMgr23getSlopeDownhillBrakingEv                    # and one more for braking downhill
+ov000 020A8DE8 _ZN12CollisionMgr23updateAttachedDirectionERK4Vec2               # the reference leaves out the place in r1
+ov000 020ABA68 _ZN12CollisionMgr24updateColliderSideUnusedEPK8Colliderhl        # its first argument is compared with colliders, not used as flags
+ov000 020ABC90 _ZN12CollisionMgr28updateColliderSideWrapUnusedEPK8Colliderhl    # calls the one above for both ends of the level
+ov000 020AC750 _ZN12CollisionMgr24updateColliderBottomWrapENS_11SensorFlagsEl   # the reference's name isn't a valid one
+ov000 020ACC78 _ZN12CollisionMgr21updateColliderTopWrapENS_11SensorFlagsEl      # the same
+ov000 020ACCE4 _ZN12CollisionMgr25setupColliderInterworkingEN4Game8WrapTypeE                   # callers pass the wrap type; ov000's 0, ov052's its own
+ov000 020CAB14 _ZN12CollisionMgr16lastPlayerUpdateE                             # set to Game::actorTimer after a player's update
+ov000 020CAB18 _ZN12CollisionMgr12ignoreBlocksE                                 # 1 while ov010 tries whether a growing player fits
+ov000 020AE638 _ZN11StageLayout15fillCoinOutlineEmtt                                # called for the dotted lines of coins: puts the coin there after some frames
+itcm 01FFEF50 _ZN12CollisionMgr19extendNeighborSlopeE8TileTypelll               # the slope type that a slope of the next tile would have here
+ov000 020C2598 _ZN12CollisionMgr13tileModifiersE                                # indexed by the 4 bits of a tile type's surface
+ov000 020C25AC _ZN12CollisionMgr14slopeSteepnessE                               # this and the next by slope type
+ov000 020C25C0 _ZN12CollisionMgr16slopeGoesUpRightE
+ov000 020C25D4 _ZN12CollisionMgr15downhillBrakingE                              # by steepness, for 020A7F5C
+ov000 020C25E8 _ZN12CollisionMgr14steepnessSlopeE                               # by steepness, for 020A6CBC
+ov000 020C25FC _ZN12CollisionMgr11doorOffsetXE                                  # by the door tile's number
+ov000 020C2614 _ZN12CollisionMgr12groundAnglesE                                 # these by slope type: angles along the ground and ceiling
+ov000 020C2660 _ZN12CollisionMgr13ceilingAnglesE
+ov000 020C26AC _ZN12CollisionMgr14neighborSlopesE                               # what 01FFEF50 compares a neighboring slope with
+ov000 020C272C _ZN12CollisionMgr17slopeAccelerationE                            # for 020A7E88, 020A7E68
+ov000 020C27C4 _ZN12CollisionMgr12slopeBrakingE
+ov000 020C285C _ZN12CollisionMgr11slopePointsE                                  # the point that a player's distance from a slope is measured from
+ov000 020C28F4 _ZN12CollisionMgr20attachedCeilingLinesE                         # base and slope of the line through a tile
+ov000 020C29D8 _ZN12CollisionMgr11groundLinesE
+ov000 020C2ABC _ZN12CollisionMgr12ceilingLinesE
+ov000 020C2BA0 _ZN12CollisionMgr10slopeSpeedE                                  # for 020A7E20, 020A7E44
+ov000 020A70A0 _ZN12CollisionMgr14hitTilesInsideER14ActiveColliderNS_11SensorFlagsEhlh  # collects and breaks the tiles in its box, by sensor flags
+ov000 020C7050 _ZN12CollisionMgr9doorTypesE                                      # what accessDoor returns, by the door tile's number
+ov000 020C70A0 _ZN12CollisionMgr12raycastStepsE                                  # for raycastSolidTiles
+ov000 020C70C0 _ZN12CollisionMgr14raycastFiltersE
+main 0201E35C _ZN8Entrance16setSpawnEntranceEhl                                 # the players' doors and pipes pass -1 as it is: not a u8
+main 0201E944 _ZN8Entrance14tryUseEntranceElll                                  # the same
+ov000 020C6F68 _ZN12CollisionMgr18attachedLeftSlopesE                           # masks that the ...Move functions index by moveDirection
+ov000 020C6F78 _ZN12CollisionMgr20attachedRightCornersE
+ov000 020C6F80 _ZN12CollisionMgr19attachedLeftCornersE
+ov000 020C6FA8 _ZN12CollisionMgr19attachedRightSlopesE
+ov000 0209EEFC _ZN5Block11spawnDebrisEllllmat                                   # spawns the object with a broken block's pieces at its middle, plays the sound, 10 points
+ov010 0210C640 _ZN6Player16shootCannonStateEPv                                  # a main state: its argument is a ShootCannonArg
+
+# StageLayout, its camera and its pictures
+itcm 01FFFC20 _ZN11StageLayout11startRasterEv
+itcm 01FFFD5C _ZN11StageLayout15moveScrollProbeER11ScrollProbessss
+itcm 01FFFE10 _ZN11StageLayout16checkScrollProbeER11ScrollProbe
+ov000 020A04C0 _ZN10StageActor12wrapPositionER4Vec3P5Vec3sb
+ov000 020ACD84 _ZN11StageLayoutD1Ev
+ov000 020ACDC4 _ZN11StageLayoutD0Ev
+ov000 020ACE0C _ZN11StageLayout16isChallengeStuckEv
+ov000 020ACF50 _ZN11StageLayout10stopCameraElm
+ov000 020AD01C _ZN11StageLayout16isBossBackgroundEm
+ov000 020AD06C _ZN11StageLayout11resetScrollEv
+ov000 020AD270 _ZN11StageLayout17updateBackgroundsEl
+ov000 020AD594 _ZN11StageLayout8getShakeER4Vec2
+ov000 020AD65C _ZN11StageLayout10startShakeEv
+ov000 020AD690 _ZN11StageLayout12updateCameraEl
+ov000 020ADADC _ZN11StageLayout16updateCameraSizeEl
+ov000 020ADB50 _ZN11StageLayout20updateAffineMatricesEl
+ov000 020ADC74 _ZN11StageLayout19updateAffineCentersER4Vec3l
+ov000 020ADFF0 _ZN11StageLayout15loadCommonTilesEv
+ov000 020AE384 _ZN11StageLayout12setupDisplayEv
+ov000 020AE454 _ZN11StageLayout13releaseCameraEl
+ov000 020AE4E0 _ZN11StageLayout8approachElll
+ov000 020AE50C _ZN11StageLayout12approachZeroEll
+ov000 020AE534 _ZN11StageLayout10resetTilesEv
+ov000 020AE5C4 _ZN11StageLayout9syncStartEv
+ov000 020AE700 _ZN11StageLayout19updateOutlinedTilesEv
+ov000 020AE7C0 _ZN11StageLayout11commitTilesEv
+ov000 020AEA4C _ZN11StageLayout15setupForegroundEl
+ov000 020AEB70 _ZN11StageLayout12setupTilesetEl
+ov000 020AEDA0 _ZN11StageLayout15setupBackgroundEl
+ov000 020AEEF4 _ZN11StageLayout12clearScreensEv
+ov000 020AEF4C _ZN11StageLayout16renderModelTilesEl
+ov000 020AF0CC _ZN11StageLayout16updateModelTilesEl
+ov000 020AF2DC _ZN11StageLayout17setupTileRendererEv
+ov000 020AFE68 _ZN11StageLayout14drawTileColumnEttt
+ov000 020B05C4 _ZN11StageLayout9preRenderEv
+ov000 020B0600 _ZN11StageLayout9preUpdateEv
+ov000 020B063C _ZN11StageLayoutC1Ev
+ov000 020B0EA4 _ZN11StageLayout19moveObjectsToTurnedEl
+ov000 020B1510 _ZN11StageLayout9leaveLoopEl
+ov000 020B16A0 _ZN11StageLayout11buildRasterEl
+ov000 020B1D6C _ZN11StageLayout21setupForegroundRasterElt
+ov000 020B1E4C _ZN11StageLayout21setupBackgroundRasterElt
+ov000 020B2408 _ZN11StageLayout18updateScrollLimitsEsslb
+ov000 020B3124 _ZN11StageLayout13addScrollRoomER10ScrollRoom
+ov000 020B88BC _ZN11StageLayout12updateScrollER4Vec3RKS0_l
+ov000 020C7258 _ZN11StageLayout6bgVramE
+ov000 020C76F4 _ZN11StageLayout18scrollChunkFileIDsE
+ov000 020C779C _ZN11StageLayout15bossBackgroundsE
+ov000 020C77F8 _ZN11StageLayout17scrollTileColumnsE
+ov000 020C7B08 _ZN11StageLayout15shakeDirectionsE
+ov000 020C8884 _ZN11StageLayout16scrollTileShapesE
+ov000 020CA880 _ZN5Stage9busyFlagsE
+ov000 020CA8C0 _ZN5Stage8endFlagsE                                                # bit 0 and 1: the player has won; the others belong to the end's scene
+ov000 020CAC6C _ZN11StageLayout16changedTileCountE
+ov000 020CAC74 _ZN11StageLayout4turnE
+ov000 020CAC7C _ZN11StageLayout23tilesetPaletteAnimationE
+ov000 020CAC80 _ZN5Stage10zoomCenterE
+ov000 020CAC94 _ZN11StageLayout10rasterPageE
+ov000 020CACA0 _ZN5Stage12cameraFrozenE
+ov000 020CACA8 _ZN11StageLayout14modelTileKindsE
+ov000 020CACAC _ZN5Stage11scrollLocksE
+ov000 020CACB4 _ZN5Stage12lookDisabledE                                           # by foreground 0x3E
+ov000 020CACBC _ZN11StageLayout7tilesetE
+ov000 020CACC0 _ZN5Stage10cameraHeldE
+ov000 020CACDC _ZN11StageLayout9loopExitsE
+ov000 020CACF8 _ZN5Stage11zoomCenterYE
+ov000 020CAD00 _ZN11StageLayout17backgroundRastersE
+ov000 020CAD04 _ZN11StageLayout18foregroundPalettesE
+ov000 020CAD10 _ZN11StageLayout13animatedTilesE
+ov000 020CAD14 _ZN5Stage11zoomCenterXE
+ov000 020CAD18 _ZN11StageLayout17backgroundRasterBE
+ov000 020CAD1C _ZN11StageLayout17foregroundRasterAE
+ov000 020CAD20 _ZN11StageLayout17foregroundRasterBE
+ov000 020CAD24 _ZN11StageLayout19backgroundScreenIDsE
+ov000 020CAD28 _ZN11StageLayout16tilesetBehaviorsE
+ov000 020CAD30 _ZN11StageLayout9tileCellsE
+ov000 020CAD34 _ZN11StageLayout17backgroundRasterAE
+ov000 020CAD3C _ZN11StageLayout15tilesetPalettesE
+ov000 020CAD44 _ZN11StageLayout12modelTileMapE
+ov000 020CAD48 _ZN11StageLayout11unk020CAD48E
+ov000 020CAD4C _ZN11StageLayout18backgroundPalettesE
+ov000 020CAD50 _ZN11StageLayout17foregroundRastersE
+ov000 020CAD5C _ZN11StageLayout11tallScreensE
+ov000 020CAD64 _ZN5Stage12lockedBottomE
+ov000 020CAD6C _ZN5Stage15playerLimitLeftE
+ov000 020CAD74 _ZN5Stage14scrollLimitTopE
+ov000 020CAD7C _ZN5Stage11inverseZoomE                                            # 1 / cameraZoom
+ov000 020CAD84 _ZN11StageLayout9startByteE
+ov000 020CAD9C _ZN5Stage16scrollLockStartXE
+ov000 020CADBC _ZN5Stage10lockedLeftE
+ov000 020CADC4 _ZN5Stage15scrollLimitLeftE
+ov000 020CADCC _ZN5Stage13steadyCameraXE                                          # the camera without ViewShaker
+ov000 020CADD4 _ZN5Stage13steadyCameraYE
+ov000 020CADE4 _ZN5Stage11lockedRightE
+ov000 020CADEC _ZN5Stage16playerLimitRightE
+ov000 020CADF4 _ZN5Stage16scrollLimitRightE
+ov000 020CAE04 _ZN5Stage17inverseSquareZoomE
+ov000 020CAE14 _ZN5Stage16scrollLockStartYE
+ov000 020CAE50 _ZN11StageLayout12clearedTilesE
+ov000 020CAE60 _ZN5Stage9viewSidesE
+ov000 020CAE70 _ZN5Stage8viewEndsE
+ov000 020CAE80 _ZN11StageLayout24tilesetPaletteAnimationsE
+ov000 020CAEB8 _ZN5Stage11cameraFocusE
+ov000 020CAED8 _ZN5Stage11cameraSpeedE
+ov000 020CAF18 _ZN5Stage7scrollXE                                                 # by player and BG
+ov000 020CAF38 _ZN5Stage7scrollYE
+ov000 020CAFE0 _ZN11StageLayout6chunksE
+ov000 020CB1E0 _ZN11StageLayout12scrollChunksE
+ov010 020F438C _ZN8TileGrid6renderERK4Vec3S2_mt
+ov010 020F451C _ZN8TileGrid4fillEPK11TextureInfo
+ov010 020F453C _ZN17StageTileRenderer6renderERK4Vec3S2_mt
+ov010 020F4588 _ZN17StageTileRenderer5setupEv
+ov010 020F45A4 _ZN17StageTileRenderer5clearEm
+ov010 020F45E8 _ZN17StageTileRenderer13setupTexturesEv
+ov010 020F4658 _ZN17StageTileRenderer7prepareEv
+ov010 020F4660 _ZN17StageTileRenderer12loadTexturesEv
+ov010 020F46F4 _ZN17StageTileRendererD0Ev
+ov010 020F4714 _ZN17StageTileRendererD1Ev
+ov010 020F4724 _ZN17StageTileRendererC1Ev
+ov010 020F6488 _ZN17StageTileRenderer16loadPipeTexturesEv
+ov010 0212AD18 _ZN10ViewShaker7offsetXE
+ov010 0212AD20 _ZN10ViewShaker7offsetYE
+ov000 020C7B88 _ZTV11StageLayout

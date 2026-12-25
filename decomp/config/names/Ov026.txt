@@ -1,0 +1,37 @@
+# ov026: Kab-omb, object 0x95. No names were known; its files are /enemy/hanabi ("firework").
+ov026 0213BF00 _ZN6KabOmbD1Ev  # its table, as the other virtual ones
+ov026 0213BF80 _ZN6KabOmbD0Ev
+ov026 0213C008 _ZN6KabOmb10skipRenderEv
+ov026 0213C030 _ZN6KabOmb17explosionCallbackER14ActiveColliderS1_  # explodeState gives it to its collider
+ov026 0213C1C8 _ZN6KabOmb9onDestroyEv
+ov026 0213C1D0 _ZN6KabOmb18onCleanupResourcesEv
+ov026 0213C1D4 _ZN6KabOmb8onRenderEv
+ov026 0213C3DC _ZN6KabOmb13onFireballHitEv
+ov026 0213C3F8 _ZN6KabOmb14updateDefeatedEv
+ov026 0213C440 _ZN6KabOmb9onStompedEv
+ov026 0213C4B4 _ZN6KabOmb6defeatElllh
+ov026 0213C4EC _ZN6KabOmb15entityCollisionER14ActiveColliderR10StageActor
+ov026 0213C5E4 _ZN6KabOmb10hurtPlayerER6Player
+ov026 0213C670 _ZN6KabOmb12damagePlayerER14ActiveColliderR6Player
+ov026 0213C7CC _ZN6KabOmb10updateMainEv
+ov026 0213C888 _ZN6KabOmb8onCreateEv
+ov026 0213C98C _ZN6KabOmb18onPrepareResourcesEv
+ov026 0213CA30 _ZN6KabOmb13loadResourcesEv  # in its profile
+ov026 0213CA74 _ZN6KabOmb12explodeStateEv  # the states: what they do
+ov026 0213CB64 _ZN6KabOmb8flyStateEv
+ov026 0213CC44 _ZN6KabOmb9waitStateEv
+ov026 0213CD88 _ZN6KabOmb8runStateEv
+ov026 0213CFE0 _ZN6KabOmb12ignitedStateEv
+ov026 0213D1A0 _ZN6KabOmb6igniteEv
+ov026 0213D2B4 _ZN6KabOmb9turnStateEv
+ov026 0213D500 _ZN6KabOmb9walkStateEv
+ov026 0213D648 _ZN6KabOmb11updateStateEv
+ov026 0213D684 _ZN6KabOmb11switchStateEMS_FbvE
+ov026 0213D72C _ZN6KabOmb9constructEv
+ov026 0213D780 _ZN6KabOmb14runVelocitiesXE
+ov026 0213D784 _ZN6KabOmb15walkVelocitiesXE
+ov026 0213D788 _ZN6KabOmb12bottomSensorE
+ov026 0213D794 _ZN6KabOmb10sideSensorE
+ov026 0213D7A0 _ZN6KabOmb8acConfigE
+ov026 0213D878 _ZN6KabOmb7profileE
+ov026 0213D884 _ZTV6KabOmb

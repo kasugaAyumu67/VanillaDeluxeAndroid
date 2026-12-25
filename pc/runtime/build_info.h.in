@@ -1,0 +1,8 @@
+/* Written by CMake. */
+#ifndef NSMB_BUILD_INFO_H
+#define NSMB_BUILD_INFO_H
+#define NSMB_VERSION "@NSMB_VERSION@"
+#define NSMB_PLAYTEST "@NSMB_PLAYTEST@"
+#define NSMB_BUILD_COMMIT "@NSMB_BUILD_COMMIT@"
+#define NSMB_BUILD_DATE "@NSMB_BUILD_DATE@"
+#endif

@@ -1,0 +1,27 @@
+# ov119: the giant Wiggler that players ride on, object 0xE0. No names were known; its files are /enemy/t_hanachan.
+ov119 0218C7C0 _ZN12GiantWigglerD1Ev  # its table, as the other virtual ones
+ov119 0218C900 _ZN12GiantWigglerD0Ev
+ov119 0218CA48 _ZN12GiantWiggler14activeCallbackER14ActiveColliderS1_  # in its AcConfig
+ov119 0218CAAC _ZN12GiantWiggler10skipRenderEv
+ov119 0218CC74 _ZN12GiantWiggler9isPartFarEl
+ov119 0218CE50 _ZN12GiantWiggler9onDestroyEv
+ov119 0218CE98 _ZN12GiantWiggler18onCleanupResourcesEv
+ov119 0218CE9C _ZN12GiantWiggler8onRenderEv
+ov119 0218D0BC _ZN12GiantWiggler10updateMainEv
+ov119 0218DAFC _ZN12GiantWiggler8onCreateEv
+ov119 0218DDE8 _ZN12GiantWiggler10getGroundYEv
+ov119 0218DDFC _ZN12GiantWiggler18onPrepareResourcesEv
+ov119 0218DF34 _ZN12GiantWiggler13loadResourcesEv  # in its profile
+ov119 0218DF84 _ZN12GiantWiggler9constructEv
+ov119 0218E0E0 _ZN12GiantWiggler13humpCooldownsE
+ov119 0218E0E4 _ZN12GiantWiggler13jumpDurationsE
+ov119 0218E0E8 _ZN12GiantWiggler14humpAngleStepsE
+ov119 0218E0F0 _ZN12GiantWiggler16launchVelocitiesE
+ov119 0218E0F8 _ZN12GiantWiggler14jumpVelocitiesE
+ov119 0218E100 _ZN12GiantWiggler11humpHeightsE
+ov119 0218E110 _ZN12GiantWiggler10modelFilesE
+ov119 0218E124 _ZN12GiantWiggler11partLengthsE
+ov119 0218E138 _ZN12GiantWiggler9partRadiiE
+ov119 0218E14C _ZN12GiantWiggler8acConfigE
+ov119 0218E180 _ZN12GiantWiggler7profileE
+ov119 0218E18C _ZTV12GiantWiggler

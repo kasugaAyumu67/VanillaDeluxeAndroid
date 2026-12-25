@@ -1,0 +1,90 @@
+# ov012: the goal. No names were known but GoalFlag::spawn(); files obj_goal_flag, all_goal_flag, yajirusi_l/_r (arrows) and s_flag.
+ov012 0212F900 _ZN8FlagpoleD1Ev  # object 0x24
+ov012 0212F964 _ZN8FlagpoleD0Ev
+ov012 0212F9D0 _ZN8Flagpole9onDestroyEv
+ov012 0212FA08 _ZN8Flagpole18onCleanupResourcesEv
+ov012 0212FA0C _ZN8Flagpole8onRenderEv
+ov012 0212FCAC _ZN8Flagpole8onUpdateEv
+ov012 0212FDC4 _ZN8Flagpole8onCreateEv
+ov012 0212FFA8 _ZN8Flagpole18onPrepareResourcesEv
+ov012 021300BC _ZN8Flagpole8endStateEv
+ov012 02130104 _ZN8Flagpole10slideStateEv
+ov012 021301E0 _ZN8Flagpole11brokenStateEv
+ov012 0213029C _ZN8Flagpole9waitStateEv
+ov012 021302E4 _ZN8Flagpole15removePoleTilesEv
+ov012 0213042C _ZN8Flagpole12checkGrabbedEv
+ov012 021306EC _ZN8Flagpole11updateStateEv
+ov012 02130734 _ZN8Flagpole11switchStateERKMS_FbvE
+ov012 021307C0 _ZN8Flagpole13aboveCallbackER14ActiveColliderS1_
+ov012 0213082C _ZN8Flagpole11topCallbackER14ActiveColliderS1_
+ov012 0213085C _ZN8Flagpole16baseSideCallbackER10StageActorS1_
+ov012 02130860 _ZN8Flagpole15baseTopCallbackER10StageActorS1_
+ov012 02130864 _ZN8Flagpole13loadResourcesEv
+ov012 021308CC _ZN8Flagpole9constructEv
+ov012 02131EA0 _ZN8Flagpole17brokenVelocitiesXE
+ov012 02131EA8 _ZN8Flagpole12heightPointsE
+ov012 02131EB8 _ZN8Flagpole12poleAcConfigE
+ov012 02131ED4 _ZN8Flagpole11topAcConfigE
+ov012 02131EF0 _ZN8Flagpole13aboveAcConfigE
+ov012 02131F0C _ZN8Flagpole12heightScoresE
+ov012 021320A0 _ZN8Flagpole7profileE
+ov012 021320AC _ZN8Flagpole16baseColliderInfoE
+ov012 021320C8 _ZTV8Flagpole
+ov012 02132500 _ZN8Flagpole13slideFunctionE  # these four are filled at the start
+ov012 02132508 _ZN8Flagpole12waitFunctionE
+ov012 02132510 _ZN8Flagpole14brokenFunctionE
+ov012 02132518 _ZN8Flagpole11endFunctionE
+ov012 0213093C _ZN9ArrowSignD1Ev  # object 0x4D
+ov012 021309BC _ZN9ArrowSignD0Ev
+ov012 02130A44 _ZN9ArrowSign9onDestroyEv
+ov012 02130A4C _ZN9ArrowSign18onCleanupResourcesEv
+ov012 02130A50 _ZN9ArrowSign8onRenderEv
+ov012 02130B78 _ZN9ArrowSign10updateMainEv
+ov012 02130B98 _ZN9ArrowSign8onCreateEv
+ov012 02130D0C _ZN9ArrowSign18onPrepareResourcesEv
+ov012 02130D84 _ZN9ArrowSign9mainStateEv
+ov012 02130DC0 _ZN9ArrowSign9doNothingEv  # only returns 0, and nothing looks at it
+ov012 02130DC8 _ZN9ArrowSign11updateStateEv
+ov012 02130E10 _ZN9ArrowSign11switchStateERKMS_FbvE
+ov012 02130E9C _ZN9ArrowSign13loadResourcesEv
+ov012 02130ED0 _ZN9ArrowSign9constructEv
+ov012 02131F2C _ZN9ArrowSign8offsetsXE
+ov012 02131F38 _ZN9ArrowSign6anglesE
+ov012 02131F48 _ZN9ArrowSign8offsetsYE
+ov012 02131F58 _ZN9ArrowSign13smallOffsetsYE
+ov012 02131F74 _ZN9ArrowSign13smallOffsetsXE
+ov012 021321EC _ZN9ArrowSign7profileE
+ov012 021321F8 _ZTV9ArrowSign
+ov012 02132520 _ZN9ArrowSign12mainFunctionE  # filled at the start
+ov012 02130F24 _ZN8LineLiftD1Ev  # object 0xB6
+ov012 02131000 _ZN8LineLiftD0Ev
+ov012 021310E4 _ZN8LineLift9onDestroyEv
+ov012 02131100 _ZN8LineLift8onRenderEv
+ov012 0213120C _ZN8LineLift10updateMainEv
+ov012 02131244 _ZN8LineLift8onCreateEv
+ov012 021313FC _ZN8LineLift9moveStateEPv
+ov012 021314D0 _ZN8LineLift9waitStateEPv
+ov012 0213158C _ZN8LineLift11hiddenStateEPv
+ov012 02131660 _ZN8LineLift9startLineEv
+ov012 02131734 _ZNK8LineLift10isPlayerOnEv
+ov012 02131768 _ZN8LineLift11updateStateEPv
+ov012 021317A4 _ZN8LineLift11switchStateEMS_FbPvES0_
+ov012 02131888 _ZN8LineLift9constructEv
+ov012 02131F98 _ZN8LineLift6speedsE
+ov012 02132364 _ZN8LineLift7profileE
+ov012 02132370 _ZTV8LineLift
+ov012 02132538 _ZZN8LineLift8onRenderEvE6offset
+ov012 02131944 _ZN8GoalFlag9riseStateEPv  # object 0xEC
+ov012 021319E0 _ZN8GoalFlag11updateStateEPv
+ov012 02131A40 _ZN8GoalFlag11switchStateEMS_FbPvES0_
+ov012 02131B24 _ZN8GoalFlag8onUpdateEv
+ov012 02131B70 _ZN8GoalFlag8onRenderEv
+ov012 02131C44 _ZN8GoalFlag8onCreateEv
+ov012 02131CAC _ZN8GoalFlag18onPrepareResourcesEv
+ov012 02131D04 _ZN8GoalFlagD0Ev
+ov012 02131D38 _ZN8GoalFlagD1Ev
+ov012 02131D64 _ZN8GoalFlagC1Ev
+ov012 02131E44 _ZN8GoalFlag13loadResourcesEv
+ov012 02131E78 _ZN8GoalFlag9constructEv
+ov012 02132494 _ZN8GoalFlag7profileE
+ov012 021324A0 _ZTV8GoalFlag

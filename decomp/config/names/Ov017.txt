@@ -1,0 +1,113 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov017 0212F900 _ZN11LakithunderD1Ev  # object 129: by his files (thunder_jugem), his animations and what the code does
+ov017 0212F934 _ZN11LakithunderD0Ev
+ov017 0212F970 _ZN11Lakithunder12postRender3DEv
+ov017 0212F9B8 _ZN11Lakithunder10updateMainEv
+ov017 0212FB30 _ZN11Lakithunder8onCreateEv
+ov017 0212FCBC _ZN11Lakithunder18onPrepareResourcesEv
+ov017 0212FD14 _ZN11Lakithunder13defeatedStateEv
+ov017 021301F8 _ZN11Lakithunder11removeWallsEv
+ov017 0213027C _ZN11Lakithunder9rollStateEv
+ov017 0213040C _ZN11Lakithunder13squashedStateEv
+ov017 021306B4 _ZN11Lakithunder9hurtStateEv
+ov017 0213087C _ZN11Lakithunder12stunnedStateEv
+ov017 0213093C _ZN11Lakithunder14lightningStateEv
+ov017 02130CD8 _ZN11Lakithunder9checkViewEv
+ov017 02130D4C _ZN11Lakithunder11flashScreenEv
+ov017 02130DE0 _ZN11Lakithunder10throwStateEv
+ov017 02130FA4 _ZN11Lakithunder10throwSpinyER5Spiny
+ov017 02131008 _ZN11Lakithunder15throwPauseStateEv
+ov017 02131124 _ZN11Lakithunder10hoverStateEv
+ov017 021311E4 _ZN11Lakithunder10swoopStateEv
+ov017 02131350 _ZN11Lakithunder10startSwoopEv
+ov017 021314DC _ZN11Lakithunder13introEndStateEv
+ov017 021315C0 _ZN11Lakithunder19introLightningStateEv
+ov017 021317DC _ZN11Lakithunder11appearStateEv
+ov017 021319B0 _ZN11Lakithunder9waitStateEv
+ov017 02131AA0 _ZN11Lakithunder9flyCircleEv
+ov017 02131B94 _ZN11Lakithunder11updateSwoopEv
+ov017 02131CDC _ZN11Lakithunder5hoverEl
+ov017 02131EAC _ZN11Lakithunder12followCameraEll
+ov017 02131ED4 _ZN11Lakithunder15isRightOfMiddleEll
+ov017 02131F40 _ZN11Lakithunder12chooseAttackEv
+ov017 02131FF0 _ZN11Lakithunder13stopDischargeEv
+ov017 0213200C _ZN11Lakithunder12runDischargeEv
+ov017 02132068 _ZN11Lakithunder10stopChargeEv
+ov017 02132084 _ZN11Lakithunder9runChargeEv
+ov017 021320E0 _ZN11Lakithunder8runCloudEv
+ov017 02132118 _ZN11Lakithunder15isOutsideCameraEl
+ov017 02132188 _ZN11Lakithunder11updateWhiteEv
+ov017 021323C4 _ZN11Lakithunder8getStageEv
+ov017 021323E8 _ZN11Lakithunder14onBlueShellHitEv
+ov017 021324F4 _ZN11Lakithunder11onEntityHitEv
+ov017 021324F8 _ZN11Lakithunder12onStarmanHitEv
+ov017 021324FC _ZN11Lakithunder12onSlidingHitEv
+ov017 02132500 _ZN11Lakithunder13onFireballHitEv
+ov017 021325A4 _ZN11Lakithunder13onGroundPoundEv
+ov017 02132880 _ZN11Lakithunder9onMegaHitEv
+ov017 02132884 _ZN11Lakithunder12onMegaKickedEv
+ov017 02132888 _ZN11Lakithunder9onStompedEv
+ov017 02132BCC _ZN11Lakithunder12damagePlayerER14ActiveColliderR6Player
+ov017 02132E00 _ZN11Lakithunder15entityCollisionER14ActiveColliderR10StageActor
+ov017 02132E04 _ZN11Lakithunder11checkDefeatEv
+ov017 02132E94 _ZN11Lakithunder14updateBlinkingEv
+ov017 02132EE8 _ZN11Lakithunder11updateStateEv
+ov017 02132F30 _ZN11Lakithunder11resumeStateEPKMS_FbvE
+ov017 02132F38 _ZN11Lakithunder11switchStateERKMS_FbvE
+ov017 02132FC4 _ZN11Lakithunder13loadResourcesEv
+ov017 02133000 _ZN11Lakithunder9constructEv
+ov017 02133894 _ZN11Lakithunder13bounceVolumesE
+ov017 02133898 _ZN11Lakithunder10lookAnglesE
+ov017 0213389C _ZN11Lakithunder18farSwoopVelocitiesE
+ov017 021338A4 _ZN11Lakithunder19bumpParticleOffsetsE
+ov017 021338AC _ZN11Lakithunder16defeatVelocitiesE
+ov017 021338B4 _ZN11Lakithunder14rollVelocitiesE
+ov017 021338BC _ZN11Lakithunder21middleSwoopVelocitiesE
+ov017 021338C4 _ZN11Lakithunder19nearSwoopVelocitiesE
+ov017 021338CC _ZN11Lakithunder16returnVelocitiesE
+ov017 021338D4 _ZN11Lakithunder18throwEndVelocitiesE
+ov017 021338DC _ZN11Lakithunder15hoverVelocitiesE
+ov017 021338E4 _ZN11Lakithunder15knockVelocitiesE
+ov017 021338EC _ZN11Lakithunder13circleOffsetsE
+ov017 021338F4 _ZN11Lakithunder14bumpVelocitiesE
+ov017 021338FC _ZN11Lakithunder14swayVelocitiesE
+ov017 02133904 _ZN11Lakithunder10scoreTypesE
+ov017 02133910 _ZN11Lakithunder10viewWidthsE
+ov017 0213391C _ZN11Lakithunder14attackPatternsE
+ov017 02133928 _ZN11Lakithunder12bottomSensorE
+ov017 02133938 _ZN11Lakithunder10sideSensorE
+ov017 02133948 _ZN11Lakithunder8acConfigE
+ov017 02133BD0 _ZN11Lakithunder7profileE
+ov017 02133BDC _ZTV11Lakithunder
+ov017 02133E40 _ZN11Lakithunder10sWaitStateE  # set at the start, as the next ones
+ov017 02133E48 _ZN11Lakithunder20sIntroLightningStateE  # set at the start
+ov017 02133E50 _ZN11Lakithunder12sAppearStateE  # set at the start
+ov017 02133E58 _ZN11Lakithunder10sHurtStateE  # set at the start
+ov017 02133E60 _ZN11Lakithunder11sSwoopStateE  # set at the start
+ov017 02133E68 _ZN11Lakithunder14sIntroEndStateE  # set at the start
+ov017 02133E70 _ZN11Lakithunder14sDefeatedStateE  # set at the start
+ov017 02133E78 _ZN11Lakithunder10sRollStateE  # set at the start
+ov017 02133E80 _ZN11Lakithunder14sSquashedStateE  # set at the start
+ov017 02133E88 _ZN11Lakithunder13sStunnedStateE  # set at the start
+ov017 02133E90 _ZN11Lakithunder15sLightningStateE  # set at the start
+ov017 02133E98 _ZN11Lakithunder11sThrowStateE  # set at the start
+ov017 02133EA0 _ZN11Lakithunder16sThrowPauseStateE  # set at the start
+ov017 02133EA8 _ZN11Lakithunder11sHoverStateE  # set at the start
+ov017 02133040 _ZN13LightningBoltD1Ev  # object 97: Lakithunder spawns it, with the sound of thunder
+ov017 021330B8 _ZN13LightningBoltD0Ev
+ov017 02133138 _ZN13LightningBolt14activeCallbackER14ActiveColliderS1_
+ov017 02133200 _ZN13LightningBolt14setLakithunderEP11Lakithunder
+ov017 02133208 _ZN13LightningBolt5spawnERK4Vec3
+ov017 02133234 _ZN13LightningBolt9onDestroyEv
+ov017 0213323C _ZN13LightningBolt18onCleanupResourcesEv
+ov017 02133240 _ZN13LightningBolt8onRenderEv
+ov017 02133248 _ZN13LightningBolt10updateMainEv
+ov017 02133288 _ZN13LightningBolt8onCreateEv
+ov017 02133304 _ZN13LightningBolt11strikeStateEl
+ov017 02133734 _ZN13LightningBolt11updateStateEl
+ov017 02133768 _ZN13LightningBolt11switchStateEMS_FblEl
+ov017 0213383C _ZN13LightningBolt9constructEv
+ov017 02133964 _ZN13LightningBolt8acConfigE
+ov017 02133CF8 _ZN13LightningBolt7burnSFXE
+ov017 02133D08 _ZN13LightningBolt7profileE
+ov017 02133D14 _ZTV13LightningBolt

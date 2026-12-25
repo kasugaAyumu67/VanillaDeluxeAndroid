@@ -1,0 +1,282 @@
+# ov009, 020D38D4 to its end: the camera and the actors of the title screen's demo. Seen in the code; the animations' and
+# sounds' names are in the game's files and its sound archive.
+
+ov009 020D3D74 _ZN17TitleScreenCamera9constructEv
+
+# TitlePlayerModel: PlayerModel with the animations of pl_ttl
+ov009 020D3EAC _ZN16TitlePlayerModel13loadResourcesEv
+ov009 020D4688 _ZN16TitlePlayerModel13setModelStateEl
+ov009 020D46D0 _ZN16TitlePlayerModel7setSizeEl
+ov009 020D4718 _ZN16TitlePlayerModel16setHeadAnimationEl
+ov009 020D47A0 _ZN16TitlePlayerModel12setAnimationElb
+ov009 020D4860 _ZN16TitlePlayerModel6updateEv
+ov009 020D4870 _ZN16TitlePlayerModel6renderER4Vec3
+ov009 020D48D8 _ZN16TitlePlayerModel6createEhl
+ov009 020D4968 _ZN16TitlePlayerModelD0Ev
+ov009 020D4994 _ZN16TitlePlayerModelD1Ev
+ov009 020D49B8 _ZN16TitlePlayerModelC1Ev
+ov009 020D96CC _ZN16TitlePlayerModel5looksE
+ov009 020D96D0 _ZN16TitlePlayerModel16animationNumbersE
+ov009 020D9718 _ZN16TitlePlayerModel17animationSettingsE
+ov009 020DAB84 _ZTV16TitlePlayerModel
+
+# TitleCloud, object 305
+ov009 020D49DC _ZN10TitleCloud13loadResourcesEv
+ov009 020D49E4 _ZN10TitleCloud8runSmokeEv
+ov009 020D4A54 _ZN10TitleCloud12runLightningEl
+ov009 020D4B54 _ZN10TitleCloud8runCloudEv
+ov009 020D4BB8 _ZN10TitleCloud8setLightEl
+ov009 020D4BD8 _ZN10TitleCloud5resetEv
+ov009 020D4C60 _ZN10TitleCloud4swayEll
+ov009 020D4D08 _ZN10TitleCloud13updateLeavingEv
+ov009 020D4DD8 _ZN10TitleCloud13updateThunderEv
+ov009 020D4F20 _ZN10TitleCloud12updateComingEv
+ov009 020D4FBC _ZN10TitleCloud10updateGoneEv
+ov009 020D5014 _ZN10TitleCloud8onUpdateEv
+ov009 020D5080 _ZN10TitleCloud8onRenderEv
+ov009 020D5218 _ZN10TitleCloud9onDestroyEv
+ov009 020D5220 _ZN10TitleCloud8onCreateEv
+ov009 020D5238 _ZN10TitleCloudD0Ev
+ov009 020D5260 _ZN10TitleCloudD1Ev
+ov009 020D5280 _ZN10TitleCloudC1Ev
+ov009 020D52A8 _ZN10TitleCloud9constructEv
+ov009 020D98C8 _ZN10TitleCloud8strikesXE
+ov009 020DABB4 _ZN10TitleCloud7profileE
+ov009 020DABC0 _ZTV10TitleCloud
+ov009 020DBF3C _ZN10TitleCloud14stateFunctionsE     # filled at the start of the game from 020DAB94
+
+# TitleBowserJr, object 306
+ov009 020D52D0 _ZN13TitleBowserJrD1Ev
+ov009 020D52FC _ZN13TitleBowserJrD0Ev
+ov009 020D5330 _ZN13TitleBowserJr13loadResourcesEv
+ov009 020D5364 _ZN13TitleBowserJr8setStateEl
+ov009 020D5390 _ZN13TitleBowserJr12updateOnHillEv
+ov009 020D5424 _ZN13TitleBowserJr14updateOffRightEv
+ov009 020D5480 _ZN13TitleBowserJr19updateCarryingRightEv
+ov009 020D5504 _ZN13TitleBowserJr13updateOffLeftEv
+ov009 020D5578 _ZN13TitleBowserJr18updateCarryingLeftEv
+ov009 020D55B0 _ZN13TitleBowserJr14updateCatchingEv
+ov009 020D5634 _ZN13TitleBowserJr14updateSneakingEv
+ov009 020D570C _ZN13TitleBowserJr10updateAwayEv
+ov009 020D5768 _ZN13TitleBowserJr8onUpdateEv
+ov009 020D57E0 _ZN13TitleBowserJr8onRenderEv
+ov009 020D5848 _ZN13TitleBowserJr18onCleanupResourcesEv
+ov009 020D584C _ZN13TitleBowserJr9onDestroyEv
+ov009 020D5854 _ZN13TitleBowserJr18onPrepareResourcesEv
+ov009 020D58AC _ZN13TitleBowserJr5resetEv
+ov009 020D592C _ZN13TitleBowserJr8onCreateEv
+ov009 020D5958 _ZN13TitleBowserJr9constructEv
+ov009 020D98D4 _ZN13TitleBowserJr15catchStepFramesE
+ov009 020D98E0 _ZN13TitleBowserJr15sneakStepFramesE
+ov009 020DAC58 _ZN13TitleBowserJr7profileE
+ov009 020DAC64 _ZTV13TitleBowserJr
+ov009 020DBF5C _ZN13TitleBowserJr14stateFunctionsE  # filled at the start from 020DAC18
+
+# TitleShell, object 307
+ov009 020D598C _ZN10TitleShellD1Ev
+ov009 020D59B8 _ZN10TitleShellD0Ev
+ov009 020D59EC _ZN10TitleShell13loadResourcesEv
+ov009 020D5A10 _ZN10TitleShell8setStateEl
+ov009 020D5A40 _ZN10TitleShell10updateGoneEv
+ov009 020D5A94 _ZN10TitleShell13updateHittingEv
+ov009 020D5AE0 _ZN10TitleShell13updateSlidingEv
+ov009 020D5B48 _ZN10TitleShell10updateAwayEv
+ov009 020D5B94 _ZN10TitleShell8onUpdateEv
+ov009 020D5C10 _ZN10TitleShell8onRenderEv
+ov009 020D5C94 _ZN10TitleShell18onCleanupResourcesEv
+ov009 020D5C98 _ZN10TitleShell9onDestroyEv
+ov009 020D5CA0 _ZN10TitleShell18onPrepareResourcesEv
+ov009 020D5CD8 _ZN10TitleShell5resetEv
+ov009 020D5D2C _ZN10TitleShell8onCreateEv
+ov009 020D5D58 _ZN10TitleShell9constructEv
+ov009 020DACDC _ZN10TitleShell7profileE
+ov009 020DACE8 _ZTV10TitleShell
+ov009 020DBF9C _ZN10TitleShell14stateFunctionsE     # filled at the start
+
+# Called by their actors
+ov009 020D8CF4 _ZN11TitleFlower4bendEPK5Actorm
+
+# TitlePlayer, object 308. 020D7580 to 020D758C are missing in functions.tsv.
+ov009 020D5D8C _ZN11TitlePlayerD1Ev
+ov009 020D5DB8 _ZN11TitlePlayerD0Ev
+ov009 020D5DEC _ZN11TitlePlayer8setStateEl
+ov009 020D5E1C _ZN11TitlePlayer17updateLuigiOnHillEv
+ov009 020D5EB0 _ZN11TitlePlayer19updateLuigiOffRightEv
+ov009 020D5F14 _ZN11TitlePlayer23updateLuigiRunningRightEv
+ov009 020D5FA8 _ZN11TitlePlayer18updateLuigiOffLeftEv
+ov009 020D6014 _ZN11TitlePlayer22updateLuigiRunningLeftEv
+ov009 020D60A4 _ZN11TitlePlayer19updateLuigiStartledEv
+ov009 020D6128 _ZN11TitlePlayer18updateLuigiWaitingEv
+ov009 020D6168 _ZN11TitlePlayer18updateLuigiWalkingEv
+ov009 020D61B0 _ZN11TitlePlayer19updateLuigiEnteringEv
+ov009 020D61E4 _ZN11TitlePlayer15updateLuigiAwayEv
+ov009 020D6218 _ZN11TitlePlayer12updateOnHillEv
+ov009 020D62D0 _ZN11TitlePlayer10updateGoneEv
+ov009 020D632C _ZN11TitlePlayer13updateLeavingEv
+ov009 020D6388 _ZN11TitlePlayer19updateLookingAtLogoEv
+ov009 020D63E4 _ZN11TitlePlayer14updateStoppingEv
+ov009 020D6434 _ZN11TitlePlayer13updateLandingEv
+ov009 020D6470 _ZN11TitlePlayer13updateJumpingEv
+ov009 020D65A0 _ZN11TitlePlayer15updateLookingUpEv
+ov009 020D6614 _ZN11TitlePlayer18updateTurningAgainEv
+ov009 020D66B0 _ZN11TitlePlayer18updateBrakingAgainEv
+ov009 020D6724 _ZN11TitlePlayer23updateChasingRightAgainEv
+ov009 020D67A8 _ZN11TitlePlayer18updateOffLeftAgainEv
+ov009 020D6808 _ZN11TitlePlayer22updateChasingLeftAgainEv
+ov009 020D6880 _ZN11TitlePlayer21updateStartledByShellEv
+ov009 020D6904 _ZN11TitlePlayer12updateTurnedEv
+ov009 020D6998 _ZN11TitlePlayer13updateTurningEv
+ov009 020D6A04 _ZN11TitlePlayer16updateComingBackEv
+ov009 020D6A80 _ZN11TitlePlayer14updateOffRightEv
+ov009 020D6AE0 _ZN11TitlePlayer18updateChasingRightEv
+ov009 020D6B58 _ZN11TitlePlayer13updateOffLeftEv
+ov009 020D6BB8 _ZN11TitlePlayer17updateChasingLeftEv
+ov009 020D6C74 _ZN11TitlePlayer14updateStartledEv
+ov009 020D6CEC _ZN11TitlePlayer13updateBrakingEv
+ov009 020D6D88 _ZN11TitlePlayer15updateRunningUpEv
+ov009 020D6E70 _ZN11TitlePlayer17updateRunningBackEv
+ov009 020D6F00 _ZN11TitlePlayer20updateSeeingBowserJrEv
+ov009 020D6F5C _ZN11TitlePlayer22updateNoticingBowserJrEv
+ov009 020D6FD0 _ZN11TitlePlayer14updateAtCastleEv
+ov009 020D702C _ZN11TitlePlayer17updateRunningDownEv
+ov009 020D70E8 _ZN11TitlePlayer17updateRunningAwayEv
+ov009 020D71B8 _ZN11TitlePlayer15updateSurprisedEv
+ov009 020D7238 _ZN11TitlePlayer14updateWatchingEv
+ov009 020D7298 _ZN11TitlePlayer14updateNoticingEv
+ov009 020D72F8 _ZN11TitlePlayer14updateEnteringEv
+ov009 020D7340 _ZN11TitlePlayer13loadResourcesEv
+ov009 020D734C _ZN11TitlePlayer9playStepsEm
+ov009 020D7458 _ZN11TitlePlayer8onUpdateEv
+ov009 020D7524 _ZN11TitlePlayer8onRenderEv
+ov009 020D7580 _ZN11TitlePlayer18onCleanupResourcesEv
+ov009 020D7584 _ZN11TitlePlayer9onDestroyEv
+ov009 020D758C _ZN11TitlePlayer18onPrepareResourcesEv
+ov009 020D75AC _ZN11TitlePlayer5resetEv
+ov009 020D767C _ZN11TitlePlayer8onCreateEv
+ov009 020D76A8 _ZN11TitlePlayer9constructEv
+ov009 020D98F0 _ZN11TitlePlayer14smallDustScaleE
+ov009 020DAEA0 _ZN11TitlePlayer7profileE
+ov009 020DAEAC _ZTV11TitlePlayer
+ov009 020DBFBC _ZN11TitlePlayer14stateFunctionsE     # filled at the start
+
+# TitlePeach, object 309. 020D77A0, 020D7BD8 and 020D7BDC are missing in functions.tsv.
+ov009 020D76E0 _ZN10TitlePeachD1Ev
+ov009 020D770C _ZN10TitlePeachD0Ev
+ov009 020D7740 _ZN10TitlePeach13loadResourcesEv
+ov009 020D7774 _ZN10TitlePeach8setStateEl
+ov009 020D77A0 _ZN10TitlePeach12updateOnHillEv
+ov009 020D77BC _ZN10TitlePeach13updateCarriedEv
+ov009 020D7858 _ZN10TitlePeach12updateCaughtEv
+ov009 020D78F0 _ZN10TitlePeach16updateLeftBehindEv
+ov009 020D7964 _ZN10TitlePeach15updateSurprisedEv
+ov009 020D79B0 _ZN10TitlePeach14updateWatchingEv
+ov009 020D7A1C _ZN10TitlePeach14updateNoticingEv
+ov009 020D7A68 _ZN10TitlePeach13updateWalkingEv
+ov009 020D7ABC _ZN10TitlePeach14updateEnteringEv
+ov009 020D7AE8 _ZN10TitlePeach8onUpdateEv
+ov009 020D7B54 _ZN10TitlePeach8onRenderEv
+ov009 020D7BD8 _ZN10TitlePeach18onCleanupResourcesEv
+ov009 020D7BDC _ZN10TitlePeach9onDestroyEv
+ov009 020D7BE4 _ZN10TitlePeach18onPrepareResourcesEv
+ov009 020D7C3C _ZN10TitlePeach5resetEv
+ov009 020D7CC4 _ZN10TitlePeach8onCreateEv
+ov009 020D7CF0 _ZN10TitlePeach9constructEv
+ov009 020DAF4C _ZN10TitlePeach7profileE
+ov009 020DAF58 _ZTV10TitlePeach
+ov009 020DC11C _ZN10TitlePeach14stateFunctionsE     # filled at the start
+
+# TitleToads, object 310, and each Toad. 020D867C is missing in functions.tsv.
+ov009 020D7D24 _ZN10TitleToads4Toad4initEl
+ov009 020D7DA0 _ZN10TitleToads4Toad10keepOnHillEv
+ov009 020D7E2C _ZN10TitleToads4Toad11keepInFrontEv
+ov009 020D7E50 _ZN10TitleToads4Toad10startOneOfElllb
+ov009 020D7EB8 _ZN10TitleToads4Toad5startEll
+ov009 020D7ED4 _ZN10TitleToads4Toad9updateHopEv
+ov009 020D7F24 _ZN10TitleToads4Toad10getHeadingERK4Vec3S3_
+ov009 020D7F48 _ZN10TitleToads4Toad13updateCallingEv
+ov009 020D813C _ZN10TitleToads4Toad18updateRunningAboutEv
+ov009 020D8360 _ZN10TitleToads4Toad15updateComingOutEv
+ov009 020D8400 _ZN10TitleToads4Toad12updateHiddenEv
+ov009 020D8490 _ZN10TitleToads4Toad6updateEv
+ov009 020D84E4 _ZN10TitleToads13loadResourcesEv
+ov009 020D8514 _ZN10TitleToads5resetEv
+ov009 020D8564 _ZN10TitleToads8onUpdateEv
+ov009 020D85B0 _ZN10TitleToads8onRenderEv
+ov009 020D867C _ZN10TitleToads9onDestroyEv
+ov009 020D8694 _ZN10TitleToads18onPrepareResourcesEv
+ov009 020D86E8 _ZN10TitleToads8onCreateEv
+ov009 020D8734 _ZN10TitleToads4ToadD1Ev
+ov009 020D8744 _ZN10TitleToads4ToadC1Ev
+ov009 020D875C _ZN10TitleToadsD0Ev
+ov009 020D87A8 _ZN10TitleToadsD1Ev
+ov009 020D87EC _ZN10TitleToadsC1Ev
+ov009 020D8848 _ZN10TitleToads9constructEv
+ov009 020D8870 _ZN10TitleToads4Toad9addCosineERlls
+ov009 020D88C8 _ZN10TitleToads4Toad7addSineERlls
+ov009 020D98F4 _ZN10TitleToads4Toad8settingsE
+ov009 020DAFD0 _ZN10TitleToads7profileE
+ov009 020DAFDC _ZTV10TitleToads
+ov009 020DC164 _ZN10TitleToads8instanceE
+ov009 020DC168 _ZN10TitleToads4Toad14stateFunctionsE       # filled at the start
+
+# TitleLogoModel, object 311. 020D89C0, 020D8B74 and 020D8B78 are missing in functions.tsv.
+ov009 020D8918 _ZN14TitleLogoModelD1Ev
+ov009 020D8944 _ZN14TitleLogoModelD0Ev
+ov009 020D8978 _ZN14TitleLogoModel13loadResourcesEv
+ov009 020D899C _ZN14TitleLogoModel8setStateEl
+ov009 020D89C0 _ZN14TitleLogoModel10updateDoneEv
+ov009 020D89C4 _ZN14TitleLogoModel14updateFadingInEv
+ov009 020D8A40 _ZN14TitleLogoModel12updateHiddenEv
+ov009 020D8AA4 _ZN14TitleLogoModel8onUpdateEv
+ov009 020D8AF4 _ZN14TitleLogoModel8onRenderEv
+ov009 020D8B74 _ZN14TitleLogoModel18onCleanupResourcesEv
+ov009 020D8B78 _ZN14TitleLogoModel9onDestroyEv
+ov009 020D8B80 _ZN14TitleLogoModel18onPrepareResourcesEv
+ov009 020D8BB8 _ZN14TitleLogoModel5resetEv
+ov009 020D8BF0 _ZN14TitleLogoModel8onCreateEv
+ov009 020D8C1C _ZN14TitleLogoModel9constructEv
+ov009 020DB04C _ZN14TitleLogoModel7profileE
+ov009 020DB058 _ZTV14TitleLogoModel
+ov009 020DC188 _ZN14TitleLogoModel14stateFunctionsE # filled at the start
+
+# TitleFlower, object 312. 020D8E5C and 020D8E60 are missing in functions.tsv; bend() is above.
+ov009 020D8C50 _ZN11TitleFlowerD1Ev
+ov009 020D8C7C _ZN11TitleFlowerD0Ev
+ov009 020D8CB0 _ZN11TitleFlower13loadResourcesEv
+ov009 020D8D40 _ZN11TitleFlower8onUpdateEv
+ov009 020D8DC8 _ZN11TitleFlower8onRenderEv
+ov009 020D8E5C _ZN11TitleFlower18onCleanupResourcesEv
+ov009 020D8E60 _ZN11TitleFlower9onDestroyEv
+ov009 020D8E68 _ZN11TitleFlower18onPrepareResourcesEv
+ov009 020D8F1C _ZN11TitleFlower5resetEv
+ov009 020D8F88 _ZN11TitleFlower8onCreateEv
+ov009 020D8FB4 _ZN11TitleFlower9constructEv
+ov009 020D9928 _ZN11TitleFlower10positionsXE
+ov009 020DB0B0 _ZN11TitleFlower7profileE
+ov009 020DB0BC _ZTV11TitleFlower
+
+# TitleBirds, object 313, and each Bird. 020D91AC and 020D9428 are missing in functions.tsv.
+ov009 020D8FE8 _ZN10TitleBirds4Bird4initEl
+ov009 020D9060 _ZN10TitleBirds4Bird13updateFleeingEv
+ov009 020D90C8 _ZN10TitleBirds4Bird12updateFlyingEv
+ov009 020D914C _ZN10TitleBirds4Bird14updateFlyingInEv
+ov009 020D91AC _ZN10TitleBirds4Bird10updateAwayEv
+ov009 020D91D0 _ZN10TitleBirds4Bird6updateEv
+ov009 020D929C _ZN10TitleBirds13loadResourcesEv
+ov009 020D92D0 _ZN10TitleBirds5resetEv
+ov009 020D9320 _ZN10TitleBirds8onUpdateEv
+ov009 020D936C _ZN10TitleBirds8onRenderEv
+ov009 020D9428 _ZN10TitleBirds9onDestroyEv
+ov009 020D9440 _ZN10TitleBirds18onPrepareResourcesEv
+ov009 020D9498 _ZN10TitleBirds8onCreateEv
+ov009 020D94E4 _ZN10TitleBirds4BirdD1Ev
+ov009 020D94F4 _ZN10TitleBirds4BirdC1Ev
+ov009 020D950C _ZN10TitleBirdsD0Ev
+ov009 020D9558 _ZN10TitleBirdsD1Ev
+ov009 020D959C _ZN10TitleBirdsC1Ev
+ov009 020D95F8 _ZN10TitleBirds9constructEv
+ov009 020D9930 _ZN10TitleBirds4Bird8settingsE
+ov009 020DB134 _ZN10TitleBirds7profileE
+ov009 020DB140 _ZTV10TitleBirds
+ov009 020DC1A0 _ZN10TitleBirds8instanceE
+ov009 020DC1A4 _ZN10TitleBirds4Bird14stateFunctionsE       # filled at the start

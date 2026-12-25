@@ -1,0 +1,11 @@
+# The skewers: MODULE ADDRESS NAME  # how it is known
+ov120 0218D120 _ZNK6Skewer11getStepInfoERmRbm  # the reference's facts have this name, its symbols one whose length is wrong
+ov120 0218D88C _ZN20DistancedSkewerRight9constructEv  # these eight in the profiles
+ov120 0218D8E0 _ZN19DistancedSkewerLeft9constructEv
+ov120 0218D934 _ZN17DistancedSkewerUp9constructEv
+ov120 0218D988 _ZN19DistancedSkewerDown9constructEv
+ov120 0218D9DC _ZN11SkewerRight9constructEv
+ov120 0218DA30 _ZN10SkewerLeft9constructEv
+ov120 0218DA84 _ZN8SkewerUp9constructEv
+ov120 0218DAD8 _ZN10SkewerDown9constructEv
+ov120 0218DF1C _ZTV6Skewer

@@ -1,0 +1,305 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+- 02085A8C _ZN4Game15visiblePlaneSubE                        # next to visiblePlaneMain; ov052 sets it to what the lower screen's register gets
+ov052 02152840 _ZN12VSIntroScene8onUpdateEv                  # object 15, the scene that loadLevel is given for Mario vs. Luigi; its files are UI_O_2P_course_in_demo_u
+ov052 021528A0 _ZN12VSIntroScene8onRenderEv
+ov052 02152974 _ZN12VSIntroScene18onCleanupResourcesEv
+ov052 02152978 _ZN12VSIntroScene9onDestroyEv
+ov052 021529B4 _ZN12VSIntroScene8onCreateEv
+ov052 02152B60 _ZN12VSIntroSceneD0Ev
+ov052 02152B88 _ZN12VSIntroSceneD1Ev
+ov052 02152BA8 _ZN12VSIntroSceneC1Ev
+ov052 02152BC8 _ZN12VSIntroScene9constructEv
+ov052 0215B5C0 _ZN12VSIntroScene7profileE
+ov052 0215B5C8 _ZTV12VSIntroScene
+ov052 0215C3E0 _ZN12VSIntroScene12readyPictureE              # the pictures: seen with the tiles of UI_O_2P_course_in_demo_u
+ov052 0215C3F8 _ZN12VSIntroScene12marioPictureE
+ov052 0215C418 _ZN12VSIntroScene12luigiPictureE
+ov052 0215C880 _ZN12VSIntroScene13backdropColorE             # nobody writes it
+ov052 02152BF0 _ZN7VSStage11unloadFilesEv                    # the counterpart of loadFiles(): the same overlays and archives
+ov052 02152C7C _ZN7VSStage9closeAreaEv                       # called when a stage's scene goes
+ov052 02152CBC _ZN7VSStage8openAreaEP10StageScene            # called by the scene's onCreate()
+ov052 021535A0 _ZN7VSStage9loadFilesEv                       # called by the connection's scene and the one of a downloaded game
+ov000 020CA8D4 _ZN10StageScene13counterLayoutE               # UI_O_1P_game_in_u.bncl or UI_O_2P_game_in_u.bncl; becomes UI::bncl when an area opens
+ov052 02153760 _ZN11VSMenuScene15highlightCourseEv           # object 5; its files are 2P_game_setting
+ov052 02153780 _ZN11VSMenuScene8drawWinsEv                   # by character: the two coins with M and L
+ov052 021539C8 _ZN11VSMenuScene16placeCourseFrameEv
+ov052 02153A1C _ZN11VSMenuScene10playCourseEv                # marks it as played and starts the way to the stage
+ov052 02153A64 _ZN11VSMenuScene13getWinsNeededEv
+ov052 02153A80 _ZN11VSMenuScene9getCourseEv                  # chooses the archive with the level's files
+ov052 02153A9C _ZN11VSMenuScene14getStarsNeededEv
+ov052 02153AB8 _ZN11VSMenuScene20renderCoursesLeavingEv      # the states: by their place in the two tables that onUpdate() and onRender() build
+ov052 02153AC4 _ZN11VSMenuScene22renderCoursesRecoilingEv
+ov052 02153AD0 _ZN11VSMenuScene19renderStartingStageEv
+ov052 02153B04 _ZN11VSMenuScene15renderFadingOutEv
+ov052 02153B38 _ZN11VSMenuScene18renderCourseChosenEv
+ov052 02153B44 _ZN11VSMenuScene13renderCoursesEv
+ov052 02153CFC _ZN11VSMenuScene21renderCoursesEnteringEv
+ov052 02153D08 _ZN11VSMenuScene18renderCoursesSetupEv
+ov052 02153D14 _ZN11VSMenuScene20renderSettingsChosenEv
+ov052 02153D20 _ZN11VSMenuScene21renderSettingsLeavingEv
+ov052 02153D2C _ZN11VSMenuScene23renderSettingsRecoilingEv
+ov052 02153D38 _ZN11VSMenuScene20renderCoursesArrivedEv
+ov052 02153D44 _ZN11VSMenuScene15renderOKComesUpEv
+ov052 02153D50 _ZN11VSMenuScene16renderOKGoesDownEv
+ov052 02153D5C _ZN11VSMenuScene14renderSettingsEv
+ov052 02154220 _ZN11VSMenuScene21renderSettingsArrivedEv
+ov052 0215422C _ZN11VSMenuScene22renderSettingsEnteringEv
+ov052 02154238 _ZN11VSMenuScene19renderAwaitingOtherEv
+ov052 02154244 _ZN11VSMenuScene14renderFadingInEv
+ov052 02154250 _ZN11VSMenuScene8onRenderEv
+ov052 021544A0 _ZN11VSMenuScene20updateCoursesLeavingEv
+ov052 0215454C _ZN11VSMenuScene22updateCoursesRecoilingEv
+ov052 0215459C _ZN11VSMenuScene19updateStartingStageEv
+ov052 02154698 _ZN11VSMenuScene15updateFadingOutEv
+ov052 021546D0 _ZN11VSMenuScene18updateCourseChosenEv
+ov052 0215476C _ZN11VSMenuScene13updateCoursesEv
+ov052 021549F8 _ZN11VSMenuScene20updateCoursesArrivedEv
+ov052 02154A24 _ZN11VSMenuScene21updateCoursesEnteringEv
+ov052 02154A60 _ZN11VSMenuScene18updateCoursesSetupEv
+ov052 02154AF4 _ZN11VSMenuScene21updateSettingsLeavingEv
+ov052 02154B64 _ZN11VSMenuScene23updateSettingsRecoilingEv
+ov052 02154BB4 _ZN11VSMenuScene20updateSettingsChosenEv
+ov052 02154C34 _ZN11VSMenuScene15updateOKComesUpEv
+ov052 02154C68 _ZN11VSMenuScene16updateOKGoesDownEv
+ov052 02154C9C _ZN11VSMenuScene14updateSettingsEv
+ov052 0215515C _ZN11VSMenuScene21updateSettingsArrivedEv
+ov052 02155178 _ZN11VSMenuScene22updateSettingsEnteringEv
+ov052 021551E4 _ZN11VSMenuScene19updateAwaitingOtherEv
+ov052 02155210 _ZN11VSMenuScene14updateFadingInEv
+ov052 02155270 _ZN11VSMenuScene8onUpdateEv
+ov052 021554DC _ZN11VSMenuScene11slidePageInEv
+ov052 0215551C _ZN11VSMenuScene18onCleanupResourcesEv
+ov052 02155520 _ZN11VSMenuScene9onDestroyEv
+ov052 02155540 _ZN11VSMenuScene8onCreateEv
+ov052 02155A40 _ZN11VSMenuSceneD0Ev
+ov052 02155A84 _ZN11VSMenuSceneD1Ev
+ov052 02155AC0 _ZN11VSMenuSceneC1Ev
+ov052 02155B00 _ZN11VSMenuScene10loadLayoutEv
+ov052 02155BA8 _ZN11VSMenuScene11loadScreensEv
+ov052 02155C9C _ZN11VSMenuScene12loadPalettesEv
+ov052 02155CF8 _ZN11VSMenuScene9loadTilesEv
+ov052 02155D3C _ZN11VSMenuScene9constructEv
+ov052 0215AEE4 _ZN11VSMenuScene10starCountsE
+ov052 0215AEE8 _ZN11VSMenuScene9winCountsE
+ov052 0215AEEC _ZN11VSMenuScene12courseStagesE               # what Game::vsLevelArchives and loadLevel() get
+ov052 0215AEF4 _ZN11VSMenuScene12courseFrameXE
+ov052 0215AF00 _ZN11VSMenuScene12courseFrameYE
+ov052 0215AF0C _ZN11VSMenuScene10lifeCountsE
+ov052 0215B618 _ZN11VSMenuScene17livesLabelObjectsE          # the tables: each is used by one drawSub() of the settings or the courses
+ov052 0215B628 _ZN11VSMenuScene18livesLabelPicturesE
+ov052 0215B6A0 _ZN11VSMenuScene17courseModeObjectsE
+ov052 0215B6B0 _ZN11VSMenuScene18courseModePicturesE
+ov052 0215B6C0 _ZN11VSMenuScene7profileE
+ov052 0215B728 _ZN11VSMenuScene13arrowPicturesE
+ov052 0215B788 _ZN11VSMenuScene12livesObjectsE
+ov052 0215B794 _ZN11VSMenuScene13livesPicturesE
+ov052 0215B7A0 _ZN11VSMenuScene12winsPicturesE
+ov052 0215B7AC _ZN11VSMenuScene12starsObjectsE
+ov052 0215B7B8 _ZN11VSMenuScene13starsPicturesE
+ov052 0215B7C4 _ZN11VSMenuScene13roundPicturesE
+ov052 0215B7D8 _ZN11VSMenuScene14coursePicturesE
+ov052 0215B7EC _ZN11VSMenuScene12arrowObjectsE
+ov052 0215B80C _ZTV11VSMenuScene
+ov052 0215B85C _ZN11VSMenuScene15marioLivesLabelE            # the pictures: seen with the tiles of 2P_game_setting_o_d
+ov052 0215B864 _ZN11VSMenuScene9winsLabelE
+ov052 0215B86C _ZN11VSMenuScene10rightArrowE
+ov052 0215B874 _ZN11VSMenuScene15luigiLivesLabelE
+ov052 0215B87C _ZN11VSMenuScene10backButtonE
+ov052 0215B884 _ZN11VSMenuScene6round1E
+ov052 0215B894 _ZN11VSMenuScene6round2E
+ov052 0215B8A4 _ZN11VSMenuScene6round4E
+ov052 0215B8B4 _ZN11VSMenuScene6lives3E
+ov052 0215B8C4 _ZN11VSMenuScene6lives5E
+ov052 0215B8D4 _ZN11VSMenuScene5wins2E
+ov052 0215B8E4 _ZN11VSMenuScene6round5E
+ov052 0215B8F4 _ZN11VSMenuScene5wins3E
+ov052 0215B904 _ZN11VSMenuScene10starsLabelE
+ov052 0215B914 _ZN11VSMenuScene11courseLabelE
+ov052 0215B924 _ZN11VSMenuScene5wins1E
+ov052 0215B934 _ZN11VSMenuScene6stars3E
+ov052 0215B944 _ZN11VSMenuScene6round3E
+ov052 0215B954 _ZN11VSMenuScene6stars5E
+ov052 0215B964 _ZN11VSMenuScene9leftArrowE
+ov052 0215B974 _ZN11VSMenuScene7stars10E
+ov052 0215B994 _ZN11VSMenuScene11pipePictureE
+ov052 0215B9B4 _ZN11VSMenuScene11fortPictureE
+ov052 0215B9D4 _ZN11VSMenuScene7okLabelE
+ov052 0215B9F4 _ZN11VSMenuScene10icePictureE
+ov052 0215BA14 _ZN11VSMenuScene15basementPictureE
+ov052 0215BA34 _ZN11VSMenuScene12fieldPictureE
+ov052 0215BA54 _ZN11VSMenuScene12chooseChoiceE
+ov052 0215BA84 _ZN11VSMenuScene10roundLabelE
+ov052 0215BAB4 _ZN11VSMenuScene13endlessChoiceE
+ov052 0215BAE4 _ZN11VSMenuScene12randomChoiceE
+ov052 0215C884 _ZN11VSMenuScene11gamesPlayedE                # counted when a stage is over; the round's number
+ov052 0215C888 _ZN11VSMenuScene10courseModeE
+ov052 0215C88C _ZN11VSMenuScene11starsOptionE
+ov052 0215C890 _ZN11VSMenuScene6courseE
+ov052 0215C894 _ZN11VSMenuScene10winsOptionE
+ov052 0215C898 _ZN11VSMenuScene13playedCoursesE              # bits, for the random choice
+ov052 0215C89C _ZN11VSMenuScene11livesOptionE                # 2 is without an end
+ov052 0215C8A0 _ZN11VSMenuScene4winsE                        # by player
+ov052 02155D64 _ZN13VSResultScene10awaitOtherEv              # object 10; its files are 2P_game_result
+ov052 02155DB4 _ZN13VSResultScene12awaitFanfareEv            # waits until the winner's or loser's music is over
+ov052 02155DEC _ZN13VSResultScene17updateLoserColorsEv
+ov052 02155E84 _ZN13VSResultScene18updateWinnerColorsEv
+ov052 02155F54 _ZN13VSResultScene15colorBackgroundEl
+ov052 02155F88 _ZN13VSResultScene13renderLeavingEv           # the states: by their place in the two tables that onUpdate() and onRender() build
+ov052 02155F94 _ZN13VSResultScene19renderButtonComesUpEv
+ov052 02155FA0 _ZN13VSResultScene20renderButtonGoesDownEv
+ov052 02155FAC _ZN13VSResultScene14renderChoosingEv
+ov052 02156344 _ZN13VSResultScene21renderButtonsEnteringEv
+ov052 02156350 _ZN13VSResultScene14renderStartingEv
+ov052 02156354 _ZN13VSResultScene8onRenderEv
+ov052 02156450 _ZN13VSResultScene13updateLeavingEv
+ov052 021564F8 _ZN13VSResultScene19updateButtonComesUpEv
+ov052 02156540 _ZN13VSResultScene20updateButtonGoesDownEv
+ov052 0215658C _ZN13VSResultScene14updateChoosingEv
+ov052 021566EC _ZN13VSResultScene21updateButtonsEnteringEv
+ov052 02156768 _ZN13VSResultScene14updateStartingEv
+ov052 0215677C _ZN13VSResultScene8onUpdateEv
+ov052 021568D4 _ZN13VSResultScene18onCleanupResourcesEv
+ov052 021568D8 _ZN13VSResultScene9onDestroyEv
+ov052 0215693C _ZN13VSResultScene8onCreateEv
+ov052 02156FA4 _ZN13VSResultSceneD0Ev
+ov052 02156FF0 _ZN13VSResultSceneD1Ev
+ov052 02157034 _ZN13VSResultSceneC1Ev
+ov052 02157088 _ZN13VSResultScene9constructEv
+ov052 0215AF18 _ZN13VSResultScene18backgroundPalettesE
+ov052 0215AF1C _ZN13VSResultScene19loserLetterPalettesE
+ov052 0215BB24 _ZN13VSResultScene15smallLuigiCoin1E          # the pictures: seen with the tiles of 2P_game_result_o_u and _o_d
+ov052 0215BB4C _ZN13VSResultScene15loserOwnObjectsE
+ov052 0215BB74 _ZN13VSResultScene15smallMarioCoin1E
+ov052 0215BB94 _ZN13VSResultScene18winnerOtherObjectsE
+ov052 0215BB9C _ZN13VSResultScene7profileE
+ov052 0215BBA4 _ZN13VSResultScene15largeMarioCoin1E
+ov052 0215BBAC _ZN13VSResultScene15largeLuigiCoin1E
+ov052 0215BBBC _ZN13VSResultScene15smallMarioCoinsE          # the tables: by the picture's character and the number of wins
+ov052 0215BBC8 _ZN13VSResultScene15largeLuigiCoinsE
+ov052 0215BBD4 _ZN13VSResultScene16winnerOwnObjectsE
+ov052 0215BBE0 _ZN13VSResultScene15smallLuigiCoinsE
+ov052 0215BBEC _ZN13VSResultScene17loserOtherObjectsE
+ov052 0215BBF8 _ZN13VSResultScene15largeMarioCoinsE
+ov052 0215BC04 _ZN13VSResultScene15smallMarioCoin2E
+ov052 0215BC14 _ZN13VSResultScene15largeMarioCoin2E
+ov052 0215BC24 _ZN13VSResultScene15smallLuigiCoin2E
+ov052 0215BC34 _ZN13VSResultScene15largeLuigiCoin2E
+ov052 0215BC44 _ZN13VSResultScene15smallMarioCoin3E
+ov052 0215BC5C _ZN13VSResultScene15largeMarioCoin3E
+ov052 0215BC74 _ZN13VSResultScene15smallLuigiCoin3E
+ov052 0215BC8C _ZN13VSResultScene15largeLuigiCoin3E
+ov052 0215BCA4 _ZTV13VSResultScene
+ov052 0215BCF4 _ZN13VSResultScene14continueButtonE
+ov052 0215BD54 _ZN13VSResultScene10quitButtonE
+ov052 0215CA08 _ZN13VSResultScene6winnerE                    # player; set when a game of the match ends
+ov052 0215AF24 _ZN14VSConnectScene11searchTextsE             # what createSearchSM() shows, by connection
+ov052 0215BEEC _ZN14VSConnectScene10dotPictureE              # the pictures: seen with the tiles of 2P_game_boot
+ov052 0215BEF4 _ZN14VSConnectScene11backPictureE
+ov052 0215BF18 _ZN14VSConnectScene9noPictureE
+ov052 0215BF58 _ZN14VSConnectScene10yesPictureE
+ov052 0215BF98 _ZN14VSConnectScene12marioPictureE
+ov052 0215BFE8 _ZN14VSConnectScene12luigiPictureE
+ov052 0215C038 _ZN14VSConnectScene11modePictureE
+ov052 021594C4 _ZN8VSStatus8hideWinsEv                       # object 304; StageFX::onDestroy() calls it
+ov052 02159508 _ZN8VSStatus8showWinsEv                       # after a game: StageFX::updateVsClear() and updateVsLose() call it
+ov052 0215954C _ZN8VSStatus12PlayerStatus8hideWinsEv
+ov052 02159560 _ZN8VSStatus12PlayerStatus8showWinsEv
+ov052 02159574 _ZN8VSStatus12PlayerStatus6renderEv
+ov052 021595A4 _ZN8VSStatus12PlayerStatus6updateEl
+ov052 021595F0 _ZN8VSStatus12PlayerStatus6createEh
+ov052 02159624 _ZN8VSStatus12PlayerStatusD1Ev
+ov052 02159654 _ZN8VSStatus12PlayerStatusC1Ev
+ov052 02159680 _ZN8VSStatus10WinCounter4hideERKNS_10PlayerInfoE
+ov052 02159694 _ZN8VSStatus10WinCounter4showERKNS_10PlayerInfoE
+ov052 021596A8 _ZN8VSStatus10WinCounter6renderERKNS_10PlayerInfoE
+ov052 02159808 _ZN8VSStatus10WinCounter6updateERKNS_10PlayerInfoE
+ov052 02159858 _ZN8VSStatus10WinCounter11enterHiddenERKNS_10PlayerInfoE # the states of the three counters: by their place in the tables that 0215B274 fills
+ov052 0215986C _ZN8VSStatus10WinCounter15updateNewHiddenERKNS_10PlayerInfoE
+ov052 02159898 _ZN8VSStatus10WinCounter14enterNewHiddenERKNS_10PlayerInfoE
+ov052 021598CC _ZN8VSStatus10WinCounter16updateNewVisibleERKNS_10PlayerInfoE
+ov052 02159914 _ZN8VSStatus10WinCounter15enterNewVisibleERKNS_10PlayerInfoE
+ov052 02159938 _ZN8VSStatus10WinCounter18updateNewShrinkingERKNS_10PlayerInfoE
+ov052 0215998C _ZN8VSStatus10WinCounter17enterNewShrinkingERKNS_10PlayerInfoE
+ov052 021599BC _ZN8VSStatus10WinCounter11updateShownERKNS_10PlayerInfoE
+ov052 02159A24 _ZN8VSStatus10WinCounter10enterShownERKNS_10PlayerInfoE
+ov052 02159A68 _ZN8VSStatus10WinCounter8setStateElRKNS_10PlayerInfoE
+ov052 02159AF8 _ZN8VSStatus10WinCounter6createERKNS_10PlayerInfoE
+ov052 02159B48 _ZN8VSStatus10WinCounterD1Ev
+ov052 02159B58 _ZN8VSStatus10WinCounterC1Ev
+ov052 02159B68 _ZN8VSStatus12LivesCounter6renderERKNS_10PlayerInfoE
+ov052 02159C1C _ZN8VSStatus12LivesCounter6updateERKNS_10PlayerInfoE
+ov052 02159C6C _ZN8VSStatus12LivesCounter17updateLastVisibleERKNS_10PlayerInfoE
+ov052 02159CB8 _ZN8VSStatus12LivesCounter16enterLastVisibleEv
+ov052 02159CE0 _ZN8VSStatus12LivesCounter16updateLastHiddenERKNS_10PlayerInfoE
+ov052 02159D2C _ZN8VSStatus12LivesCounter15enterLastHiddenEv
+ov052 02159D58 _ZN8VSStatus12LivesCounter13updateRemovedERKNS_10PlayerInfoE
+ov052 02159D9C _ZN8VSStatus12LivesCounter12enterRemovedEv
+ov052 02159DB4 _ZN8VSStatus12LivesCounter17updateLostVisibleERKNS_10PlayerInfoE
+ov052 02159DDC _ZN8VSStatus12LivesCounter16enterLostVisibleEv
+ov052 02159E10 _ZN8VSStatus12LivesCounter16updateLostHiddenERKNS_10PlayerInfoE
+ov052 02159E54 _ZN8VSStatus12LivesCounter15enterLostHiddenEv
+ov052 02159E80 _ZN8VSStatus12LivesCounter11updateShownERKNS_10PlayerInfoE
+ov052 02159EB0 _ZN8VSStatus12LivesCounter8setStateEl
+ov052 02159F3C _ZN8VSStatus12LivesCounter6createERKNS_10PlayerInfoE
+ov052 02159FCC _ZN8VSStatus12LivesCounterD1Ev
+ov052 02159FD0 _ZN8VSStatus12LivesCounterC1Ev
+ov052 02159FD4 _ZN8VSStatus11StarCounter6renderERKNS_10PlayerInfoE
+ov052 0215A120 _ZN8VSStatus11StarCounter6updateERKNS_10PlayerInfoEl
+ov052 0215A170 _ZN8VSStatus11StarCounter15updateSpreadingERKNS_10PlayerInfoEl
+ov052 0215A1D8 _ZN8VSStatus11StarCounter14enterSpreadingEv
+ov052 0215A2BC _ZN8VSStatus11StarCounter15updateGatheringERKNS_10PlayerInfoEl
+ov052 0215A34C _ZN8VSStatus11StarCounter14enterGatheringEv
+ov052 0215A3AC _ZN8VSStatus11StarCounter17updateLostVisibleERKNS_10PlayerInfoEl
+ov052 0215A3D4 _ZN8VSStatus11StarCounter16enterLostVisibleEv
+ov052 0215A438 _ZN8VSStatus11StarCounter16updateLostHiddenERKNS_10PlayerInfoEl
+ov052 0215A47C _ZN8VSStatus11StarCounter15enterLostHiddenEv
+ov052 0215A4D8 _ZN8VSStatus11StarCounter11updateShownERKNS_10PlayerInfoEl
+ov052 0215A73C _ZN8VSStatus11StarCounter10enterShownEv
+ov052 0215A774 _ZN8VSStatus11StarCounter8setStateEl
+ov052 0215A800 _ZN8VSStatus11StarCounter6createERKNS_10PlayerInfoE
+ov052 0215A8D0 _ZN8VSStatus11StarCounter12startPulsingEv
+ov052 0215A914 _ZN8VSStatus11StarCounter11resetScalesEv
+ov052 0215A960 _ZN8VSStatus11StarCounterD1Ev
+ov052 0215A9A0 _ZN8VSStatus11StarCounterC1Ev
+ov052 0215AA00 _ZN8VSStatus8PositionC1Ev
+ov052 0215AA04 _ZN8VSStatus10PlayerInfo9endUpdateEv
+ov052 0215AA10 _ZN8VSStatus10PlayerInfo6updateEv
+ov052 0215AA28 _ZN8VSStatus10PlayerInfo6createEh
+ov052 0215AA50 _ZN8VSStatus10PlayerInfoD1Ev
+ov052 0215AA54 _ZN8VSStatus10PlayerInfoC1Ev
+ov052 0215AA58 _ZN8VSStatus9onDestroyEv
+ov052 0215AA80 _ZN8VSStatus8onRenderEv
+ov052 0215AAB4 _ZN8VSStatus8onUpdateEv
+ov052 0215AB08 _ZN8VSStatus12updateWinnerEv
+ov052 0215ACA0 _ZN8VSStatus15hasLostLastLifeEl
+ov052 0215ACF4 _ZN8VSStatus12isLosingLifeEl
+ov052 0215AD34 _ZN8VSStatus10findWinnerEll
+ov052 0215AD70 _ZN8VSStatus8onCreateEv
+ov052 0215ADCC _ZN8VSStatusD0Ev
+ov052 0215AE1C _ZN8VSStatusD1Ev
+ov052 0215AE64 _ZN8VSStatusC1Ev
+ov052 0215AEBC _ZN8VSStatus9constructEv                      # 0x28 bytes; tables follow
+ov052 0215AF30 _ZN8VSStatus11StarCounter7objectsE
+ov052 0215C0D0 _ZN8VSStatus10WinCounter9luigiCoinE           # the pictures: seen with the tiles that a stage has for the upper screen
+ov052 0215C0D8 _ZN8VSStatus10WinCounter9marioCoinE
+ov052 0215C108 _ZN8VSStatus12LivesCounter9luigiHeadE
+ov052 0215C110 _ZN8VSStatus12LivesCounter9marioHeadE
+ov052 0215C120 _ZN8VSStatus11StarCounter9smallStarE
+ov052 0215C128 _ZN8VSStatus11StarCounter9largeStarE
+ov052 0215C158 _ZN8VSStatus10WinCounter9luigiNameE
+ov052 0215C198 _ZN8VSStatus10WinCounter9marioNameE
+ov052 0215C1B8 _ZN8VSStatus10WinCounter10luigiPanelE
+ov052 0215C1F8 _ZN8VSStatus10WinCounter10marioPanelE
+ov052 0215C634 _ZN8VSStatus11StarCounter12smallPictureE
+ov052 0215C638 _ZN8VSStatus11StarCounter12largePictureE
+ov052 0215C67C _ZN8VSStatus7profileE
+ov052 0215C734 _ZN8VSStatus12LivesCounter7layoutsE
+ov052 0215C7B4 _ZN8VSStatus10WinCounter7layoutsE
+ov052 0215CB4C _ZN8VSStatus8instanceE
+ov052 0215CB50 _ZN8VSStatus11StarCounter6statesE
+ov052 0215CBA0 _ZN8VSStatus12LivesCounter6statesE
+ov052 0215CC00 _ZN8VSStatus10WinCounter6statesE
+ov052 0215C764 _ZTV8VSStatus
+ov052 0215934C _ZN14VSConnectScene19loadMvsLFilesThreadEPv   # a task of Game::runTask()
+ov052 02159370 _ZN14VSConnectScene22syncInputSchemeWrapperEtPv # given to Net::PacketBuffer::create()
+ov052 0215C8AC _ZL10packetByte                               # among the variables of VSMenuScene; only its constructor and destructor are called

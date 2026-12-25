@@ -1,0 +1,12 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov032 0214288C _ZN11PipePiranha13defeatedStateEPv  # the states: switchState and updateState pass an argument on
+ov032 02142938 _ZN11PipePiranha14enterPipeStateEPv
+ov032 02142BB8 _ZN11PipePiranha11attackStateEPv
+ov032 02142EBC _ZN11PipePiranha14leavePipeStateEPv
+ov032 021430D8 _ZN11PipePiranha9waitStateEPv
+ov032 021434D4 _ZN11PipePiranha11updateStateEPv  # hands its parameter to the state
+ov032 0214353C _ZN11PipePiranha11switchStateEMS_FbPvES0_  # with an argument for the state
+ov032 021436AC _ZN11PiranhaLeft9constructEv  # in the object's profile, like the next three
+ov032 02143714 _ZN12PiranhaRight9constructEv
+ov032 0214377C _ZN11PiranhaDown9constructEv
+ov032 021437E4 _ZN9PiranhaUp9constructEv

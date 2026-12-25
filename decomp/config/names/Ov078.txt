@@ -1,0 +1,77 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov078 021799C0 _ZN5SharkD1Ev  # object 0x4A: its files are hojiro* (a great white shark in Japanese); its table
+ov078 021799F4 _ZN5SharkD0Ev
+ov078 02179A30 _ZN5Shark9onDestroyEv  # in its table, as the other virtual ones
+ov078 02179A48 _ZN5Shark18onCleanupResourcesEv
+ov078 02179A4C _ZN5Shark8onRenderEv
+ov078 02179A64 _ZN5Shark10updateMainEv
+ov078 02179AA0 _ZN5Shark8onCreateEv
+ov078 02179E34 _ZN5Shark15placeAtLeftEdgeEv  # the others: what they do
+ov078 02179EAC _ZN5Shark18onPrepareResourcesEv
+ov078 02179F04 _ZN5Shark14updateDefeatedEv
+ov078 02179F74 _ZN5Shark9rushStateEv
+ov078 0217A430 _ZN5Shark11patrolStateEv
+ov078 0217A564 _ZN5Shark13slowAnimationEl
+ov078 0217A58C _ZN5Shark15updateSwimSpeedEv
+ov078 0217A6A0 _ZN5Shark17updateRolledRectsEv
+ov078 0217A750 _ZN5Shark14onBlueShellHitEv
+ov078 0217A75C _ZN5Shark13onGroundPoundEv
+ov078 0217A768 _ZN5Shark12onSlidingHitEv
+ov078 0217A774 _ZN5Shark11onEntityHitEv
+ov078 0217A780 _ZN5Shark12onMegaKickedEv
+ov078 0217A78C _ZN5Shark9onMegaHitEv
+ov078 0217A7B0 _ZN5Shark12onStarmanHitEv
+ov078 0217A7BC _ZN5Shark13onFireballHitEv
+ov078 0217A808 _ZN5Shark12damagePlayerER14ActiveColliderR6Player
+ov078 0217A888 _ZN5Shark3dieEv
+ov078 0217A8D4 _ZN5Shark11unlinkMouthEv
+ov078 0217A904 _ZN5Shark11updateStateEv
+ov078 0217A94C _ZN5Shark11switchStateERKMS_FbvE
+ov078 0217A9D8 _ZN5Shark13loadResourcesEv  # in its profile
+ov078 0217AA0C _ZN5Shark9constructEv
+ov078 0217AA48 _ZN12SharkSpawnerD1Ev  # object 0x3D: makes sharks; its table
+ov078 0217AAA8 _ZN12SharkSpawnerD0Ev
+ov078 0217AB10 _ZN12SharkSpawner8onUpdateEv
+ov078 0217AB34 _ZN12SharkSpawner20destroyWithoutPlayerEv
+ov078 0217ABCC _ZN12SharkSpawner8onCreateEv
+ov078 0217AC18 _ZN12SharkSpawner10spawnStateEv
+ov078 0217ADD4 _ZN12SharkSpawner11updateTimerERK6Playerl
+ov078 0217AE78 _ZN12SharkSpawner11spawnSharksERK6Player
+ov078 0217AFAC _ZN12SharkSpawner9spawnCoinEv
+ov078 0217B060 _ZNK12SharkSpawner8isInZoneERK6Player
+ov078 0217B0D0 _ZN12SharkSpawner11updateStateEv
+ov078 0217B118 _ZN12SharkSpawner11switchStateERKMS_FbvE
+ov078 0217B1A4 _ZN12SharkSpawner13loadResourcesEv  # in its profile
+ov078 0217B1BC _ZN12SharkSpawner9constructEv
+ov078 0217B1F8 _ZN5Shark9turnStepsE  # the tables: what the functions do with them
+ov078 0217B1FC _ZN5Shark10rotationsYE
+ov078 0217B200 _ZN5Shark9rollStepsE
+ov078 0217B208 _ZN5Shark10rollLimitsE
+ov078 0217B210 _ZN5Shark19swimInDecelerationsE
+ov078 0217B218 _ZN5Shark20rolledVelocitiesFastE
+ov078 0217B220 _ZN5Shark18rushVelocitiesFastE
+ov078 0217B228 _ZN5Shark21rushVelocitiesRollingE
+ov078 0217B230 _ZN5Shark20rushVelocitiesOnSideE
+ov078 0217B238 _ZN5Shark21patrolStartVelocitiesE
+ov078 0217B240 _ZN5Shark14velocitiesFastE
+ov078 0217B248 _ZN5Shark16velocitiesOnSideE
+ov078 0217B250 _ZN5Shark17velocitiesRollingE
+ov078 0217B258 _ZN5Shark18defeatedVelocitiesE
+ov078 0217B260 _ZN5Shark17rushDecelerationsE
+ov078 0217B268 _ZN5Shark16patrolVelocitiesE
+ov078 0217B270 _ZN5Shark11patrolAccelE
+ov078 0217B274 _ZN5Shark14patrolDistanceE
+ov078 0217B278 _ZN5Shark8acConfigE
+ov078 0217B294 _ZN5Shark13smallAcConfigE
+ov078 0217B2B0 _ZN12SharkSpawner14secondOffsetsYE
+ov078 0217B2BC _ZN12SharkSpawner12coinOffsetsYE
+ov078 0217B2C8 _ZN12SharkSpawner12coinOffsetsXE
+ov078 0217B2D4 _ZN12SharkSpawner6lanesYE
+ov078 0217B2E0 _ZN12SharkSpawner14spawnIntervalsE
+ov078 0217B390 _ZN5Shark7profileE
+ov078 0217B39C _ZTV5Shark
+ov078 0217B4C0 _ZN12SharkSpawner7profileE
+ov078 0217B4CC _ZTV12SharkSpawner
+ov078 0217B5E0 _ZN5Shark14patrolFunctionE  # filled by the initializer at 0217B2F0, as the next one
+ov078 0217B5E8 _ZN5Shark12rushFunctionE
+ov078 0217B5F0 _ZN12SharkSpawner13spawnFunctionE  # filled by the initializer at 0217B340

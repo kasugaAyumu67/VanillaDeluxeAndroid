@@ -1,0 +1,290 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov000 020AF790 _ZN11StageLayout13isTileClearedEmm                                # reads the bits that 020AF844 sets for tiles that don't come back
+ov000 020AF844 _ZN11StageLayout14setTileClearedEmm
+ov000 020AF96C _ZN11StageLayout20loadTilesetBehaviorsEv
+ov000 020AFA30 _ZN11StageLayout16readTileBehaviorEt                              # the reference's name with American spelling; the result is a field
+ov000 020AFB68 _ZN11StageLayout20getEventTileBehaviorEmt
+ov000 020AFC58 _ZN11StageLayout19getReversedConveyorEm
+ov000 020AFC9C _ZN11StageLayout19getSwitchedBehaviorEmt
+ov000 020AFD4C _ZN11StageLayout11drawTileRowEtt
+ov000 020AFF70 _ZN11StageLayout13showModelTileEttt
+ov000 020B02AC _ZN11StageLayout10setTilesetEt
+ov000 020B02BC _ZN11StageLayout8getCellsEtt
+ov000 020B035C _ZN11StageLayout9loadTilesEv
+ov000 020B04C4 _ZN11StageLayout12repeatChunksEv
+ov000 020B05AC _ZN11StageLayout9clampZoomEl                                      # main and ov010 pass what they set cameraZoom to
+ov000 020B0C48 _ZN11StageLayout16changeTurnedTileEmmtl
+ov000 020B3744 _ZN11StageLayout17setupScrollChunksEv
+ov000 020B3924 _ZN11StageLayout15loadTileObjectsEl
+ov000 020CAC88 _ZN11StageLayout17conveyorsReversedE
+ov000 020CAC8C _ZN11StageLayout8switchesE
+ov000 020CAD54 _ZN11StageLayout5goalXE                                           # what the flagpole's object asks for its place (ov012)
+ov000 020CAD2C _ZN11StageLayout5goalYE
+ov000 020C7EAC _ZN11StageLayout12replacementsE
+ov000 020C7818 _ZN11StageLayout12lastingTilesE
+ov000 020C8224 _ZN11StageLayout22tilesetBehaviorFileIDsE
+ov000 020C77D8 _ZN11StageLayout15clearedTileBitsE
+ov000 020C7C80 _ZL19replacementTextures
+ov000 020C7CEC _ZN11StageLayout17modelTileTexturesE
+ov000 020C75B8 _ZL11textures300
+ov000 020C754C _ZL11textures315
+ov000 020C757C _ZL11textures5B0
+ov000 020C7558 _ZL11textures5F0
+ov000 020C7234 _ZL17quicksandTextures
+ov000 020C74D4 _ZL10waterTiles
+ov000 020C723C _ZL13waterTextures
+ov000 020C8484 _ZL15commonBehaviors
+ov000 020C7958 _ZL10eventTiles
+ov000 020C770C _ZL18eventTileBehaviors
+ov000 020B0678 _ZN11StageLayout10updateTurnEl
+ov000 020B0714 _ZN11StageLayout10drawTurnedEl
+ov000 020B099C _ZN11StageLayout6rotateEl
+ov000 020B0A24 _ZN11StageLayout11stopWaitingEl
+ov000 020B0A38 _ZN11StageLayout12centerCameraEl
+ov000 020B0ACC _ZN11StageLayout9startTurnEl
+ov000 020B0BE4 _ZN11StageLayout14destroyObjectsEt
+ov000 020B0F8C _ZN11StageLayout11addLoopPartERK8StageBoxlhhh                     # called by the area's object 0x11D (ov054)
+ov000 020B1040 _ZN11StageLayout11addLoopTrapERK8StageBoxhh                       # and by the other object with the same class
+ov000 020B10B4 _ZN11StageLayout9enterLoopERK4Vec3l
+ov000 020B1194 _ZN11StageLayout10updateLoopERK4Vec3l
+ov000 020CAF58 _ZN11StageLayout13turnFunctionsE
+ov000 020CAC84 _ZN11StageLayout13renderEnabledE                                  # what preRender returns
+ov000 020CAC90 _ZN11StageLayout13updateEnabledE
+ov000 020CACB8 _ZN11StageLayout11loopRepeatsE
+ov000 020CACC4 _ZN11StageLayout15loopTrapsPassedE
+ov000 020CACD8 _ZN11StageLayout12currentLoopsE
+ov000 020B163C _ZN11StageLayout10startWavesEl
+ov000 020C7D7C _ZL19backgroundMovements
+ov000 020C7E14 _ZL19foregroundMovements
+ov000 020C7BD8 _ZL15backgroundBands
+ov000 020C7C2C _ZL15foregroundBands
+ov000 020C7724 _ZL16backgroundBands1
+ov000 020C7588 _ZL16backgroundBands2
+ov000 020C773C _ZL16backgroundBands3
+ov000 020C776C _ZL16backgroundBands4
+ov000 020C7A90 _ZL16backgroundBands6
+ov000 020C75A0 _ZL16backgroundBands7
+ov000 020C76AC _ZL16backgroundBands9
+ov000 020C7A18 _ZL17backgroundBands10
+ov000 020C785C _ZL17backgroundBands11
+ov000 020C78A4 _ZL17backgroundBands12
+ov000 020C7A54 _ZL17backgroundBands13
+ov000 020C79E8 _ZL17backgroundBands15
+ov000 020C7ACC _ZL17backgroundBands16
+ov000 020C7934 _ZL17backgroundBands17
+ov000 020C7988 _ZL17backgroundBands19
+ov000 020C7564 _ZL17backgroundBands20
+ov000 020C79B8 _ZL17backgroundBands21
+ov000 020C7594 _ZL16foregroundBands2
+ov000 020C7754 _ZL16foregroundBands3
+ov000 020C767C _ZL16foregroundBands5
+ov000 020C7910 _ZL16foregroundBands6
+ov000 020C75AC _ZL16foregroundBands7
+ov000 020C7838 _ZL16foregroundBands8
+ov000 020C76C4 _ZL16foregroundBands9
+ov000 020C7880 _ZL17foregroundBands11
+ov000 020C76DC _ZL17foregroundBands12
+ov000 020C78C8 _ZL17foregroundBands14
+ov000 020C78EC _ZL17foregroundBands15
+ov000 020C7784 _ZL17foregroundBands17
+ov000 020C7694 _ZL17foregroundBands18
+ov000 020B1F6C _ZN11StageLayout16clearScrollRoomsEv
+ov000 020B2074 _ZN11StageLayout15placeScrollRoomERK10ScrollRoomhlh               # the scroll limits' objects (ov010) call it
+ov000 020B2300 _ZN11StageLayout16insertScrollRoomERK10ScrollRoomhh
+ov000 020B29AC _ZN11StageLayout17updateBottomLimitER11ScrollProbellh
+ov000 020B2C58 _ZN11StageLayout14updateTopLimitER11ScrollProbellh
+ov000 020B2F98 _ZN11StageLayout15readScrollProbeER11ScrollProbe
+ov000 020B303C _ZN11StageLayout10stepTowardElll
+ov000 020B3078 _ZN11StageLayout16updateHighestTopEl
+ov000 020B32B8 _ZN11StageLayout13addRoomBottomERK10ScrollRoom
+ov000 020B3454 _ZN11StageLayout10addRoomTopERK10ScrollRoom
+ov000 020B35E4 _ZN11StageLayout11addRoomSideEtttt
+ov000 020B3684 _ZN11StageLayout17getOwnScrollChunkEtt
+ov000 020B37E0 _ZN11StageLayout9copyTilesEtttt
+ov000 020CACC8 _ZN5Stage14playerGroundedE                                        # the player sets it on the ground, the camera's functions clear it
+ov000 020CACCC _ZN5Stage19cameraOffsetSpecialE
+ov000 020CAE24 _ZN5Stage13maxCameraZoomE
+ov000 020CACD4 _ZN11StageLayout15autoScrollNodesE
+ov000 020CAC70 _ZN11StageLayout7goalSetE
+ov000 020CACF4 _ZN11StageLayout11cameraGoalXE
+ov010 0212AE58 _ZN5Stage8zoomModeE                                               # the zoom's step function switches on it
+ov000 020B30E8 _ZN11StageLayout16getScrollChunkIDEll                             # signed: outside of the area the shift keeps the sign
+ov000 020B8780 _ZN11StageLayout15updateSlopeLiftElll
+ov000 020B8838 _ZN11StageLayout15findCameraSlopeEll
+ov000 020B3D00 _ZN11StageLayout14drawTileObjectER10TileObject
+ov000 020B3F8C _ZN11StageLayout9drawSlopeER10TileObject
+ov000 020B42F0 _ZN11StageLayout13drawSlopeStepER10TileObjectllPK9SlopePart
+ov000 020B4D94 _ZN11StageLayout13drawObjectRowER10TileObjectRll
+ov000 020B54F4 _ZN11StageLayout7putTileER10TileObject
+ov000 020B5634 _ZN11StageLayout14readObjectTileER10TileObjectl
+ov000 020B566C _ZN11StageLayout14clearTakenTileER10TileObjectl
+ov000 020B597C _ZN11StageLayout15findObjectChunkER10TileObject
+ov000 020B571C _ZN11StageLayout18randomizeUpperFourER10TileObject
+ov000 020B5778 _ZN11StageLayout13randomizeFourER10TileObject
+ov000 020B57C4 _ZN11StageLayout14randomizeThreeER10TileObject
+ov000 020B5810 _ZN11StageLayout13randomizeSixAER10TileObject
+ov000 020B585C _ZN11StageLayout13randomizeSixBER10TileObject
+ov000 020B58A8 _ZN11StageLayout16randomizeTwoRowsER10TileObject
+ov000 020B5930 _ZN11StageLayout13randomizeSixCER10TileObject
+ov000 020C7FC4 _ZN11StageLayout20tilesetObjectFileIDsE                           # the files' names: BG_unt/..._hd.bin
+ov000 020C80F4 _ZN11StageLayout24tilesetObjectDataFileIDsE                       # BG_unt/....bin
+ov000 020C726C _ZN11StageLayout16scrollChunkMarksE
+ov000 020C77B8 _ZN11StageLayout23lastingTileReplacementsE
+ov000 020CB640 _ZN11StageLayout15tileRandomizersE                                # filled by the static initializer
+ov000 020C7638 _ZL12groundTilesA
+ov000 020C7648 _ZL12groundTilesB
+ov000 020C7658 _ZL12groundTilesC
+ov000 020C7324 _ZL18groundTilesOfThree
+ov000 020B5AC8 _ZN11StageLayout19getAutoScrollSpeedXEl
+ov000 020B5AD8 _ZN11StageLayout16updateAutoScrollER11AffineLayerRK4Vec3S4_l
+ov000 020B5CC4 _ZN11StageLayout18continueAutoScrollERK4Vec3l
+ov000 020B5D7C _ZN11StageLayout15startAutoScrollEmt                              # an object of ov010 calls it with its settings
+ov000 020B5E8C _ZN11StageLayout18nextAutoScrollNodeERK4Vec3l
+ov000 020B617C _ZN11StageLayout13endAutoScrollEl
+ov000 020B61B8 _ZN11StageLayout16hasAutoScrolledYEl
+ov000 020B62C8 _ZN11StageLayout16hasAutoScrolledXEl
+ov000 020B63D8 _ZN11StageLayout11autoScrollYEl
+ov000 020B6494 _ZN11StageLayout11autoScrollXEl
+ov000 020B8530 _ZN11StageLayout14addCameraSlopeERK11CameraSlopeh
+ov000 020B85FC _ZN11StageLayout13addScrollStopElthl
+ov000 020B8BDC _ZN11StageLayout14getOpeningLiftEl
+ov000 020B8C54 _ZN11StageLayout18getDistanceFromTopEl
+ov000 020B8C74 _ZN11StageLayout21getDistanceFromBottomEl
+ov000 020B8CA8 _ZN11StageLayout10zoomAroundEllR4Vec2RK11AffineLayer
+ov000 020B8D28 _ZN11StageLayout27scrollForegroundTallFromTopEl
+ov000 020B8E44 _ZN11StageLayout30scrollForegroundTallFromBottomEl
+ov000 020B8F70 _ZN11StageLayout23scrollForegroundFromTopEl
+ov000 020B8FE8 _ZN11StageLayout26scrollForegroundFromBottomEl
+ov000 020B9064 _ZN11StageLayout24scrollForegroundFromTop2El
+ov000 020B90DC _ZN11StageLayout27scrollForegroundFromBottom2El
+ov000 020B9158 _ZN11StageLayout17scrollForegroundXEl
+ov000 020B9304 _ZN11StageLayout13updateScrollYER11AffineLayerRK4Vec3l
+ov000 020B9428 _ZN11StageLayout7followYER11AffineLayerll
+ov000 020B9654 _ZN11StageLayout17updateCameraRangeEl
+ov000 020B9820 _ZN11StageLayout7returnYEll
+ov000 020B9900 _ZN11StageLayout12clampScrollYER11AffineLayerll
+ov000 020B99F8 _ZN11StageLayout12scrollToGoalERK4Vec3l
+ov000 020B9AA8 _ZN11StageLayout13updateScrollXER11AffineLayerRK4Vec3S4_l
+ov000 020B9CC4 _ZN11StageLayout7returnXElll
+ov000 020B9E10 _ZN11StageLayout15updateLookAheadElRK4Vec3l
+ov000 020B9F58 _ZN11StageLayout10updateLookEl
+ov000 020BA1B4 _ZN11StageLayout12clampScrollXER11AffineLayerll
+ov000 020BA33C _ZN11StageLayout27scrollBackgroundTallFromTopEl
+ov000 020BA49C _ZN11StageLayout30scrollBackgroundTallFromBottomEl
+ov000 020BA604 _ZN11StageLayout23scrollBackgroundFromTopEl
+ov000 020BA67C _ZN11StageLayout26scrollBackgroundFromBottomEl
+ov000 020BA6F8 _ZN11StageLayout24scrollBackgroundFromTop2El
+ov000 020BA770 _ZN11StageLayout27scrollBackgroundFromBottom2El
+ov000 020BA7EC _ZN11StageLayout17streamBackgroundXEl
+ov000 020BA89C _ZN11StageLayout17scrollBackgroundXEl
+ov000 020C7B48 _ZN11StageLayout18screenScrollSpeedsE
+ov000 020CAF80 _ZN11StageLayout18backgroundScrollsYE                             # filled by the static initializer
+ov000 020CAFB0 _ZN11StageLayout18foregroundScrollsYE                             # filled by the static initializer
+ov000 020CACA4 _ZN11StageLayout15autoScrollStopsE
+ov000 020CAD08 _ZN11StageLayout10lookLockedE                                     # ov014 and ov017 set it
+ov000 020CACFC _ZN11StageLayout11cameraPushXE                                    # ov010's zoom
+ov000 020CACE8 _ZN11StageLayout17backgroundStreamsE                              # ov119 sets it
+ov010 020FA77C _ZN5Stage7getPathEm
+ov000 020B659C _ZN11StageLayout19animateSnowPalettesEv                           # the tileset palettes it is for: tikei_setsugen (snow), chika
+ov000 020B668C _ZN11StageLayout19animateLavaPalettesEv                           # yougan is lava
+ov000 020B67A8 _ZN11StageLayout12animateTilesEv
+ov000 020B6924 _ZN11StageLayout26animateGrasslandForegroundEv                    # these: by the names of the files that hold the theme's pictures
+ov000 020B69D4 _ZN11StageLayout17animateSwitchCoinEv
+ov000 020B6A88 _ZN11StageLayout17animateSwitchTileEv
+ov000 020B6B5C _ZN11StageLayout24animateVolcanoForegroundEv
+ov000 020B6E34 _ZN11StageLayout22animateCliffBackgroundEv
+ov000 020B6ECC _ZN11StageLayout17animateGhostHouseEv
+ov000 020B7194 _ZN11StageLayout27animateDesertBossForegroundEv
+ov000 020B7264 _ZN11StageLayout16animateQuicksandEv
+ov000 020B72A4 _ZN11StageLayout26animateTowerBossBackgroundEv
+ov000 020B73D4 _ZN11StageLayout22animateTowerBackgroundEv
+ov000 020B74A4 _ZN11StageLayout29animateBowserCastleForegroundEv
+ov000 020B75B4 _ZN11StageLayout27animateBowserBossBackgroundEv
+ov000 020B76C4 _ZN11StageLayout13animateCastleEv
+ov000 020B7764 _ZN11StageLayout23animateCastleBackgroundEv
+ov000 020B784C _ZN11StageLayout27animateCastleBossBackgroundEv
+ov000 020B793C _ZN11StageLayout16animateConveyorsEv
+ov000 020B7F28 _ZN11StageLayout17animateCommonTileEv
+ov000 020B8184 _ZN11StageLayout20animateSwitchedCoinsEv
+ov000 020B84CC _ZN11StageLayout18loadThemeAnimationEt
+ov000 020C8354 _ZN11StageLayout21themeAnimationFileIDsE
+ov000 020CAD38 _ZN11StageLayout19themeAnimationTilesE
+ov000 020CAC78 _ZN11StageLayout14conveyorSwitchE
+ov000 020CB3E0 _ZN11StageLayout20foregroundAnimationsE                           # filled by the static initializer
+ov000 020CB8A0 _ZN11StageLayout20backgroundAnimationsE                           # filled by the static initializer
+ov000 020CBB00 _ZN11StageLayout17tilesetAnimationsE                              # filled by the static initializer
+ov000 020C7570 _ZL13glitterFrames
+ov000 020C7374 _ZL15grasslandFrames
+ov000 020C7240 _ZL17eruptingDurations
+ov000 020C7244 _ZL17rumblingDurations
+ov000 020C7250 _ZL16restingDurations
+ov000 020C7248 _ZL13restingFrames
+ov000 020C724C _ZL14rumblingFrames
+ov000 020C7254 _ZL14eruptingFrames
+ov000 020C7608 _ZL16volcanoDurations
+ov000 020C7618 _ZL13volcanoFrames
+ov000 020C725C _ZL19volcanoPhaseLengths
+ov000 020C7238 _ZL13ghostTileBits
+ov000 020C733C _ZL18ghostTileDurations
+ov000 020C7264 _ZL15ghostTilePlaces
+ov000 020C7628 _ZL21ghostForegroundFrames
+ov000 020C75C8 _ZL12twoRowFrames
+ov000 020C75E8 _ZL15towerBossFrames
+ov000 020C75F8 _ZL12bowserFrames
+ov000 020C75D8 _ZL16castleBossFrames
+ov000 020C7668 _ZL12commonFrames
+ov000 020CADDC _ZN11StageLayout9scrolledYE
+ov000 020BA98C _ZN17StageLayoutObjectD1Ev
+ov000 020BA9D8 _ZN17StageLayoutObjectD0Ev
+ov000 020BAA2C _ZN11StageLayout16getObjectPaletteEh
+ov000 020BAA5C _ZN17StageLayoutObject8onUpdateEv
+ov000 020BACE8 _ZN11StageLayout11scrollTilesEl
+ov000 020BAE04 _ZN11StageLayout13loadBottomRowEt
+ov000 020BAE80 _ZN11StageLayout10loadTopRowEt
+ov000 020BAEFC _ZN11StageLayout14loadLeftColumnElt
+ov000 020BB010 _ZN11StageLayout15loadRightColumnElt
+ov000 020BB124 _ZN11StageLayout21loadLeftColumnWrappedElt
+ov000 020BB250 _ZN11StageLayout22loadRightColumnWrappedElt
+ov000 020BB390 _ZN11StageLayout14updateSwitchesEv
+ov000 020BB430 _ZN17StageLayoutObject8onRenderEv
+ov000 020BB460 _ZN17StageLayoutObject18onCleanupResourcesEv
+ov000 020BB464 _ZN17StageLayoutObject9onDestroyEv
+ov000 020BB6F0 _ZN17StageLayoutObject8onCreateEv
+ov000 020BBBDC _ZN11StageLayout9enterViewER4Vec3hb
+ov000 020BC67C _ZN11StageLayout19applyEntranceCameraEl
+ov000 020BC800 _ZN11StageLayout12setupVolcanoEl
+ov000 020BC870 _ZN11StageLayout14showForegroundEl
+ov000 020BC884 _ZN11StageLayout11loadScreensEv
+ov000 020BCBE8 _ZN11StageLayout12loadPalettesEv
+ov000 020BCDBC _ZN11StageLayout22loadForegroundPalettesEt
+ov000 020BCE40 _ZN11StageLayout19loadTilesetPalettesEt
+ov000 020BCF40 _ZN11StageLayout22loadBackgroundPalettesEt
+ov000 020BCFC4 _ZN11StageLayout12loadGraphicsEv
+ov000 020BD0CC _ZN17StageLayoutObject9constructEv
+ov000 020C9404 _ZTV17StageLayoutObject
+ov000 020C9388 _ZN17StageLayoutObject7profileE
+ov000 020C93B8 _ZN11StageLayout14objectPalettesE
+ov000 020C9DD4 _ZN11StageLayout18tilesetCellFileIDsE                             # the files' names: d_2d_PA_...
+ov000 020C9584 _ZN11StageLayout22tilesetGraphicsFileIDsE
+ov000 020C9B74 _ZN11StageLayout21tilesetPaletteFileIDsE
+ov000 020C9454 _ZN11StageLayout25backgroundGraphicsFileIDsE
+ov000 020C9A44 _ZN11StageLayout24backgroundPaletteFileIDsE
+ov000 020C9914 _ZN11StageLayout23backgroundScreenFileIDsE
+ov000 020C96B4 _ZN11StageLayout25foregroundGraphicsFileIDsE
+ov000 020C9CA4 _ZN11StageLayout24foregroundPaletteFileIDsE
+ov000 020C97E4 _ZN11StageLayout23foregroundScreenFileIDsE
+ov000 020C9110 _ZL15lavaBackgrounds
+ov000 020C9118 _ZL12snowTilesets
+ov000 020C9120 _ZL15lavaForegrounds
+ov000 020C9108 _ZL22backgroundPaletteSizes
+ov000 020C910C _ZL19tilesetPaletteSizes
+ov000 020C9104 _ZL22foregroundPaletteSizes
+ov000 020C9394 _ZL21lavaBackgroundFileIDs
+ov000 020C93A0 _ZL18snowTilesetFileIDs
+ov000 020C93AC _ZL21lavaForegroundFileIDs
+ov000 020CBD60 _ZN11StageLayout16foregroundSetupsE                               # filled by the static initializer
+ov000 020CAD0C _ZN11StageLayout13visiblePlanesE
+ov000 020CACEC _ZN11StageLayout11switchTimerE
+ov000 020CACE4 _ZN11StageLayout16switchBlinkTimerE
+ov000 020CAC9C _ZN11StageLayout11unk020CAC9CE
+ov000 020CAD58 _ZN11StageLayout11unk020CAD58E

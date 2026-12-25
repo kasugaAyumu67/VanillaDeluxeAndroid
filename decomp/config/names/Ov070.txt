@@ -1,0 +1,60 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov070 021759A0 _ZN17FlameChompSpawnerD1Ev  # object 0x6B: makes the next one; its table
+ov070 021759FC _ZN17FlameChompSpawnerD0Ev
+ov070 02175A60 _ZN17FlameChompSpawner8onUpdateEv  # in its table, as the other virtual ones
+ov070 02175A7C _ZN17FlameChompSpawner8onCreateEv
+ov070 02175AD8 _ZN17FlameChompSpawner10spawnStateEPv  # the others: what they do
+ov070 02175C14 _ZN17FlameChompSpawner10spawnChompERK6Player
+ov070 02175CAC _ZN17FlameChompSpawner11updateStateEv
+ov070 02175CE0 _ZN17FlameChompSpawner11switchStateEMS_FbPvES0_
+ov070 02175DB4 _ZN17FlameChompSpawner13loadResourcesEv  # in its profile
+ov070 02175DC0 _ZN17FlameChompSpawner9constructEv
+ov070 02175DF0 _ZN10FlameChompD1Ev  # object 0x6C: its files are keronpa* (a Flame Chomp in Japanese); its table
+ov070 02175E98 _ZN10FlameChompD0Ev
+ov070 02175F48 _ZN10FlameChomp9onMegaHitEv
+ov070 02175F74 _ZN10FlameChomp14onBlueShellHitEv
+ov070 02175FA0 _ZN10FlameChomp12onSlidingHitEv
+ov070 02175FCC _ZN10FlameChomp12onStarmanHitEv
+ov070 02175FF8 _ZN10FlameChomp13onFireballHitEv
+ov070 02176024 _ZN10FlameChomp11onEntityHitEv
+ov070 02176050 _ZN10FlameChomp9onStompedEv
+ov070 0217606C _ZN10FlameChomp12damagePlayerER14ActiveColliderR6Player
+ov070 021761C8 _ZN10FlameChomp8onRenderEv
+ov070 02176560 _ZN10FlameChomp10updateMainEv
+ov070 02176638 _ZN10FlameChomp8onCreateEv
+ov070 02176770 _ZN10FlameChomp13defeatedStateEPv  # the states: what they do
+ov070 02176808 _ZN10FlameChomp12explodeStateEPv
+ov070 02176904 _ZN10FlameChomp9spitStateEPv
+ov070 02176A58 _ZN10FlameChomp10chaseStateEPv
+ov070 02176AF4 _ZN10FlameChomp5steerEv
+ov070 02176BBC _ZN10FlameChomp11updateAngleEv
+ov070 02176C00 _ZNK10FlameChomp17getPlayerDistanceER4Vec2
+ov070 02176C50 _ZN10FlameChomp10clearTrailEv
+ov070 02176C80 _ZN10FlameChomp11updateStateEv
+ov070 02176CBC _ZN10FlameChomp11switchStateEMS_FbPvES0_
+ov070 02176DA0 _ZN10FlameChomp18onPrepareResourcesEv
+ov070 02176E7C _ZN10FlameChomp13loadResourcesEv  # in its profile
+ov070 02176ED4 _ZN10FlameChomp9constructEv
+ov070 02176F60 _ZN18FlameChompFireballD1Ev  # object 0x6D: a Flame Chomp spits it; its table
+ov070 02176FD8 _ZN18FlameChompFireballD0Ev
+ov070 02177058 _ZN18FlameChompFireball9onMegaHitEv
+ov070 02177064 _ZN18FlameChompFireball14onBlueShellHitEv
+ov070 02177070 _ZN18FlameChompFireball12onStarmanHitEv
+ov070 0217707C _ZN18FlameChompFireball12damagePlayerER14ActiveColliderR6Player
+ov070 02177108 _ZN18FlameChompFireball12setDirectionEt
+ov070 0217713C _ZN18FlameChompFireball8onRenderEv
+ov070 021771A0 _ZN18FlameChompFireball10updateMainEv
+ov070 02177248 _ZN18FlameChompFireball8onCreateEv
+ov070 02177314 _ZN18FlameChompFireball5burstEv
+ov070 02177340 _ZN18FlameChompFireball18onPrepareResourcesEv
+ov070 021773CC _ZN18FlameChompFireball13loadResourcesEv  # in its profile
+ov070 02177400 _ZN18FlameChompFireball9constructEv
+ov070 02177444 _ZN10FlameChomp8acConfigE  # the tables: what the functions do with them
+ov070 02177460 _ZN18FlameChompFireball8acConfigE
+ov070 02177488 _ZN17FlameChompSpawner7profileE
+ov070 02177494 _ZTV17FlameChompSpawner
+ov070 02177620 _ZN10FlameChomp7profileE
+ov070 0217762C _ZTV10FlameChomp
+ov070 02177740 _ZN18FlameChompFireball7profileE
+ov070 0217774C _ZTV18FlameChompFireball
+ov070 02177870 _ZZN10FlameChomp8onRenderEvE9ballScale

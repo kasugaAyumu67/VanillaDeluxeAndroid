@@ -1,0 +1,8 @@
+# ov121: iron balls with spikes (iron_ball, big_iron_ball). The reference knows most names.
+ov121 0218D274 _ZN10SpikedBall9constructEv  # in its profile
+ov121 0218DB78 _ZN13BigSpikedBall11updateStateEv  # as SpikedBall's
+ov121 0218DCE0 _ZN13BigSpikedBall9constructEv  # in its profile
+ov121 0218DE90 _ZN17SpikedBallTrigger9constructEv  # in its profile
+ov121 0218DF80 _ZN13BigSpikedBall8acConfigE  # onCreate gives it to its collider
+ov121 0218E1F0 _ZN17SpikedBallTrigger7profileE  # config/symbols.txt has the table's address
+ov121 0218E1FC _ZTV17SpikedBallTrigger

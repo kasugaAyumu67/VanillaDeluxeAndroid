@@ -1,0 +1,91 @@
+# The SDK's library code, arm9b 0206C0C4-02077FFF: MODULE ADDRESS NAME  # how it is known
+# The names are ours where the reference has none; TPi_, MBi_ and so on for what only the library itself uses.
+
+# Touch panel, microphone, power management, clock
+- 02096174 TPi_IsInitialized
+- 02096178 TPi_Work                                   # to 020961AF
+- 020961B0 MICi_IsInitialized
+- 020961B4 MICi_Work                                  # to 020961CF
+- 020961D0 PMi_IsInitialized
+- 020961D4 PMi_IsSleepAllowed
+- 020961D8 PMi_IsSleepOver
+- 020961DC PMi_PreSleepCallbacks
+- 020961E0 PMi_LCDPowerOffTime
+- 020961E4 PMi_PostSleepCallbacks
+- 020961E8 PMi_Work                                   # to 02096237
+
+# The game card
+- 02096260 CARDi_IsEnabled
+- 02096280 CARDi_Command
+- 020962E0 CARDi_Work                                 # to 020968FF: the thread's stack is its end
+- 02096900 CARDi_RomBase
+- 02096920 CARDi_RomReader
+arm9b 0206E908 CARDi_GetRomAccessor                   # gives CARDi_ReadCard's address; the reference has it as CARDi_ReadRomCore
+main 02000B6C CARDi_BackupVersion
+
+# The clock
+- 02096238 RTCi_IsInitialized
+- 0209623C RTCi_Work                                  # to 0209625F
+arm9b 0206D6DC RtcWaitBusy
+arm9b 0206D6F4 RtcGetResultCallback
+arm9b 0206D704 RtcBCD2HEX
+arm9b 0206D788 RtcCommonCallback                      # what RTC_Init gives to PXI_SetFifoRecvCallback
+arm9b 0206DE50 RtcSendPxiCommand
+
+# Local wireless
+- 02085730 WMi_LastTgid                               # WM_GetNextTgid
+- 02096B70 WMi_CommandQueueMessages                   # of bufMsgQ
+- 02096B98 WMi_PortEvent                              # what WmReceiveFifo gives the ports' callbacks, to 02096BDB
+- 02096BE0 WMi_Commands                               # ten of 0x100 bytes
+- 020975E0 WMi_GameInfo                               # WM_SetGameInfo
+arm9b 0206F53C WmClearFifoRecvFlag
+arm9b 0206F558 WmReceiveFifo                          # what WMi_InitCore gives to PXI_SetFifoRecvCallback
+arm9b 0206FB9C WmGetCommandBuffer4Arm7
+arm9b 0206FC9C WMi_InitCore
+arm9b 02070944 WMi_CheckParentParameter
+arm9b 020711A0 WmGetSharedDataAddress
+arm9b 02071248 WmDataSharingSendDataSet
+arm9b 020713BC WmDataSharingReceiveData
+arm9b 020714C0 WmDataSharingReceiveCallback_Child
+arm9b 02071600 WmDataSharingReceiveCallback_Parent
+arm9b 0207176C WmDataSharingSetDataCallback
+
+# Blocks over local wireless (WBT)
+arm9b 02072FC4 WBTi_OnAnswer
+arm9b 020730A8 WBTi_CallSystemCallback
+arm9b 020731E4 WBTi_StorePacket
+arm9b 0207327C WBTi_GetMissingPacket
+arm9b 02073314 WBTi_MarkPacket
+arm9b 02073344 WBTi_HasPacket
+arm9b 02073368 WBTi_BeginReceive
+arm9b 020733F4 WBTi_GetPacketData
+arm9b 0207348C WBTi_ChoosePacket
+arm9b 02073F74 WBTi_MakeChildPacket                   # WBT_MpChildSendHook
+arm9b 02074098 WBTi_ReadParentPacket                  # WBT_MpChildRecvHook
+arm9b 020740C8 WBTi_ReadChildPacket                   # WBT_MpParentRecvHook
+arm9b 02074100 WBTi_MakeParentPacket                  # WBT_MpParentSendHook
+- 02085734 WBTi_LastPacket                            # WBTi_ChoosePacket sent it
+- 02085738 WBTi_LastBlockId
+- 0208573C WBTi_PacketBeforeLast
+- 02085740 WBTi_LastAnsweredAid                       # WBTi_MakeParentPacket
+- 02085744 WBTi_OwnAid
+- 02097660 WBTi_IsInitialized
+- 02097664 WBTi_CommandCounter
+- 02097668 WBTi_PeerPacketSize
+- 0209766C WBTi_OwnPacketSize
+- 02097670 WBTi_Blocks
+- 02097674 WBTi_Work                                  # to 02097EC7
+
+# Download play (MB), what sdk5 didn't name
+arm9b 02075DFC MBi_IsAbleToLoad                       # MBi_MakeBlockInfoTable asks for the place where a segment stays
+- 020848B0 MBi_SegmentKinds                           # MBi_SetSegmentInfo's, in the order of MBiFileInfo's segments
+- 020848BC MBi_KeptRegions                            # {offset, size} until size 0: the parts of the program that MB_ReadSegment copies from memory
+- 02085748 MBi_LastFileInfoGame
+- 0208574C MBi_KeptRegionList                         # points to MBi_KeptRegions
+- 02085750 MBi_RomArchiveName                         # "rom"
+- 02097EC8 MBi_AskedGames
+- 02097ECC MBi_NextFixedSequence
+- 02097ED8 MBi_ReceivedBeacon                         # in MBi_ReceivedDesc
+- 02097EE0 MBi_BeaconCallbackTime                     # 0: before a beacon is made, 1: after it
+- 02097F00 MBi_SentBeacon
+- 02097F80 MBi_ReceivedDesc

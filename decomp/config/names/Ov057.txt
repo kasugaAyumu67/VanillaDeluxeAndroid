@@ -1,0 +1,7 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov057 02173098 _ZN13ChainChompLog9constructEv
+ov057 02173490 _ZN15ChainChompChain6updateERK4Vec3  # in the reference it is inline
+ov057 021753B8 _ZN10ChainChomp13loadResourcesEv
+ov057 021753F0 _ZN10ChainChomp9constructEv
+ov057 02174D58 _ZN10ChainChomp17destroyOutOfRangeEv  # destroyInactive() would hide StageEntity's, which it calls too
+ov057 02174F5C _ZNK10ChainChomp18calculateAimTargetEv

@@ -1,0 +1,34 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov048 02146DA0 _ZN13TiltMetalDish7getEndsERlS0_  # nothing calls it
+ov048 021470B4 _ZN13TiltMetalDish9mainStateEPv  # with the argument that switchState passes on
+ov048 02147410 _ZN13TiltMetalDish11switchStateEMS_FbPvES0_  # with an argument for the state
+ov048 02147584 _ZN13TiltMetalDish9constructEv  # in its profile
+ov048 021478E0 _ZN10WobbleRock9fallStateEPv  # with the argument that switchState passes on
+ov048 02147948 _ZN10WobbleRock9mainStateEPv
+ov048 02147AF0 _ZN10WobbleRock11switchStateEMS_FbPvES0_  # with an argument for the state
+ov048 02147C20 _ZN10WobbleRock9constructEv  # in its profile
+ov048 02147C68 _ZN7PodobooD1Ev  # object 0x39: draws a ball of fire (I_bubble256, its name in Japanese) that jumps out of the lava; its table
+ov048 02147CE0 _ZN7PodobooD0Ev
+ov048 02147D60 _ZN7Podoboo8onRenderEv  # in its table, as the other virtual ones
+ov048 02147EC8 _ZN7Podoboo10updateMainEv
+ov048 02147F10 _ZN7Podoboo8onCreateEv
+ov048 02147FD0 _ZN7Podoboo9jumpStateEv  # the others: what they do
+ov048 02148238 _ZN7Podoboo11checkSplashEv
+ov048 021482EC _ZNK7Podoboo8isLavaAtEl
+ov048 0214836C _ZN7Podoboo18updateDefeatedMegaEv
+ov048 021483AC _ZN7Podoboo14updateDefeatedEv
+ov048 021483EC _ZN7Podoboo11updateTrailEv
+ov048 02148450 _ZN7Podoboo10spawnTrailEv
+ov048 021484E8 _ZN7Podoboo14onBlueShellHitEv
+ov048 02148524 _ZN7Podoboo12damagePlayerER14ActiveColliderR6Player
+ov048 021485AC _ZN7Podoboo11updateStateEv
+ov048 021485F4 _ZN7Podoboo11switchStateERKMS_FbvE
+ov048 02148680 _ZN7Podoboo13loadResourcesEv  # in its profile
+ov048 0214869C _ZN7Podoboo9constructEv
+ov048 02148700 _ZN7Podoboo13lavaDrawFlagsE  # the tables: what the functions do with them
+ov048 02148704 _ZN7Podoboo8acConfigE
+ov048 02148720 _ZN7Podoboo10pictureIDsE
+ov048 02148740 _ZN7Podoboo14jumpVelocitiesE
+ov048 02148A48 _ZN7Podoboo7profileE
+ov048 02148A54 _ZTV7Podoboo
+ov048 02148B80 _ZN7Podoboo12jumpFunctionE  # filled by the initializer at 021487A4

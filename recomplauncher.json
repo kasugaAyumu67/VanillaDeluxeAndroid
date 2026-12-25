@@ -1,0 +1,346 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Replumbed",
+  "repo": "gminustwo/replumbed",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "New Super Mario Bros. for Nintendo DS, USA version (.nds)",
+      "role": "game",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "nds"
+          ]
+        }
+      ],
+      "check": {
+        "ids": [
+          "A2DE"
+        ]
+      },
+      "dumps": [
+        {
+          "name": "New Super Mario Bros. (USA, Australia)",
+          "size": 33554432,
+          "crc32": "0197576A"
+        }
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "replumbed.exe",
+      "replumbed.AppImage"
+    ],
+    "args": [
+      "{input:game}"
+    ]
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{data}/settings.ini"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "id": "fullscreen",
+      "label": "Full screen",
+      "group": "Video",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "display/fullscreen": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "display/fullscreen": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "display/fullscreen": "0"
+      }
+    },
+    {
+      "id": "aspect",
+      "label": "Aspect ratio",
+      "group": "Video",
+      "choices": [
+        {
+          "label": "Window",
+          "set": {
+            "display/aspect": "auto"
+          }
+        },
+        {
+          "label": "16:9",
+          "set": {
+            "display/aspect": "16:9"
+          }
+        },
+        {
+          "label": "21:9",
+          "set": {
+            "display/aspect": "21:9"
+          }
+        },
+        {
+          "label": "4:3 (original)",
+          "set": {
+            "display/aspect": "4:3"
+          }
+        }
+      ],
+      "defaults": {
+        "display/aspect": "auto"
+      }
+    },
+    {
+      "id": "fps",
+      "label": "Frame rate",
+      "group": "Video",
+      "choices": [
+        {
+          "label": "Display",
+          "set": {
+            "display/fps": ""
+          }
+        },
+        {
+          "label": "60",
+          "set": {
+            "display/fps": "60"
+          }
+        },
+        {
+          "label": "90",
+          "set": {
+            "display/fps": "90"
+          }
+        },
+        {
+          "label": "120",
+          "set": {
+            "display/fps": "120"
+          }
+        },
+        {
+          "label": "144",
+          "set": {
+            "display/fps": "144"
+          }
+        },
+        {
+          "label": "59.8 (original)",
+          "set": {
+            "display/fps": "native"
+          }
+        }
+      ],
+      "defaults": {
+        "display/fps": ""
+      }
+    },
+    {
+      "id": "vsync",
+      "label": "V-Sync",
+      "group": "Video",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "display/vsync": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "display/vsync": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "display/vsync": "1"
+      }
+    },
+    {
+      "id": "hd",
+      "label": "HD graphics",
+      "group": "Video",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "display/hd": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "display/hd": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "display/hd": "1"
+      }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "group": "Audio",
+      "slider": {
+        "key": "audio/volume",
+        "min": 0,
+        "max": 100,
+        "step": 5,
+        "format": "%.0f"
+      },
+      "defaults": {
+        "audio/volume": "100"
+      }
+    },
+    {
+      "id": "autosave",
+      "label": "Autosave",
+      "group": "Game",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "game/autosave": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "game/autosave": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "game/autosave": "1"
+      }
+    },
+    {
+      "id": "rewind",
+      "label": "Rewind",
+      "group": "Game",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "game/rewind": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "game/rewind": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "game/rewind": "1"
+      }
+    },
+    {
+      "id": "achievements",
+      "label": "Achievements",
+      "group": "Game",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "achievements/on": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "achievements/on": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "achievements/on": "1"
+      }
+    }
+  ],
+  "saves": [
+    "{data}/saves",
+    "{data}/achievements.txt"
+  ],
+  "folders": {
+    "saves": [
+      {
+        "path": "{data}/saves"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "states": [
+      {
+        "path": "{data}/states"
+      }
+    ],
+    "data": [
+      {
+        "path": "{data}"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Saves",
+      "open": "saves"
+    },
+    {
+      "id": "states",
+      "label": "Save states",
+      "open": "states"
+    },
+    {
+      "id": "logs",
+      "label": "Logs",
+      "help": "One log per play session, named by its date and time; the newest 10 are kept. A bug report needs the one from the session with the problem.",
+      "open": "logs"
+    },
+    {
+      "id": "data",
+      "label": "Settings, packs and characters",
+      "open": "data"
+    }
+  ],
+  "exit_codes": {
+    "1": "Replumbed could not start the game. The newest log says why.",
+    "3": "The game stopped with an error. The newest log says where."
+  },
+  "looks": {
+    "graphics": "opengl"
+  },
+  "system": {
+    "windows": {
+      "version": "10"
+    },
+    "linux": {
+      "glibc": "2.38"
+    }
+  }
+}

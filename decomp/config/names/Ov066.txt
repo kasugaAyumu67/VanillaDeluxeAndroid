@@ -1,0 +1,16 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov066 02175D78 _ZN13LakituSpawner13dismissLakituEP6Lakitu  # it sets the flag that sends it away; the reference has attachLakitu()
+ov066 02175E28 _ZN13LakituSpawner11spawnLakituEP6Player  # returns the Lakitu
+ov066 02175F7C _ZN13LakituSpawner11switchStateERKMS_FbvE
+ov066 02176020 _ZN13LakituSpawner9constructEv
+ov066 02176FC0 _ZN6Lakitu10updateMainEv
+ov066 02177064 _ZN6Lakitu8onCreateEv
+ov066 02177FD8 _ZN6Lakitu20updateTargetVelocityEa  # it gives it to getCameraCenterX(s8) as it is
+ov066 02178810 _ZN6Lakitu9constructEv
+ov066 021788A4 _ZN6Lakitu12bottomSensorE
+ov066 021788B0 _ZN6Lakitu15defaultAcConfigE
+ov066 021788CC _ZN6Lakitu13cloudAcConfigE
+ov066 021788E8 _ZN6Lakitu8cloudBoxE
+ov066 021788F8 _ZN6Lakitu9lakituBoxE
+ov066 02178C20 _ZN13LakituSpawner12mainFunctionE  # filled at the start; the reference has sMain
+# Not of this overlay: PlayerBase::colliderOffset (0x754) is the guid of the Lakitu's cloud that the player rides, 0 for none.

@@ -1,0 +1,67 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+
+# The reference's names, with the integer types of our headers.
+ov008 020DE1DC _ZN12EndingCamera8setOrthoEllll
+ov008 020DE288 _ZN12EndingCamera9setVectorElll
+ov008 020DE31C _ZN12EndingCamera8setStateEm
+ov008 020DE72C _ZN3End4Wave7playSFXEmml
+ov008 020DE844 _ZN3End4Wave9getCharIDEmm
+ov008 020DE914 _ZN3End4Wave10affectCharEl
+ov008 020DE938 _ZN3End4Wave10updateCharEmmlm
+ov008 020DE9F0 _ZN3End4Wave12charAffectedEl
+ov008 020DEA18 _ZN3End4Wave4initEmm
+ov008 020DEAB4 _ZN3End4Wave8getBlinkEl
+ov008 020DEB8C _ZN3End4Wave14unaffectStringEm
+ov008 020DEC88 _ZN3End9SubScreen9stopWavesEm
+ov008 020DECBC _ZN3End9SubScreen15updateCharWavesEl
+ov008 020DED60 _ZN3End9SubScreen17updateStringWavesEm
+ov008 020DEF48 _ZN3End9SubScreen12getCharBlinkEl
+ov008 020DF638 _ZN3End9SubScreen13fadeOutStringEm
+ov008 020DF7D0 _ZN3End9SubScreen16reduceFadeOffsetEml
+ov008 020DF81C _ZN3End9SubScreen18startStringFadeOutEm
+ov008 020DF92C _ZN3End9SubScreen12fadeInStringEm
+ov008 020DFA74 _ZN3End9SubScreen8fadeCharEm
+ov008 020DFB10 _ZN3End9SubScreen16applyFadeOffsetYEmb
+ov008 020DFCC0 _ZN3End9SubScreen8loadPageEm
+ov008 020E035C _ZN3End9SubScreen14getStringWidthEPKhl
+ov008 020E0834 _ZN3End8BowserJr11switchStateEl
+ov008 020E0EC0 _ZN3End6Bowser11switchStateEl
+ov008 020E1614 _ZN3End9Slideshow11switchStateEl
+ov008 020E17E8 _ZN3End9Slideshow9loadSlideEm
+ov008 020E1E50 _ZN16EndingController16loadModelTextureEP13NNSG3dResMdl_PKcPvmS4_m
+ov008 020E206C _ZN16EndingController14getNextSlideIDEl
+ov008 020E20A4 _ZN16EndingController22getAlternatedSlideFlagEl
+ov008 020E2184 _ZN16EndingController21setSlideshowConstantsEm
+ov008 020E21C0 _ZN16EndingController23markSlideStageCompletedEl
+ov008 020E21D0 _ZN16EndingController14markSlideStageElb
+ov008 020E22C8 _ZN16EndingController16slideStageBeatenEl
+ov008 020E23FC _ZN3End10MainScreen8loadTextEmb
+ov008 020E2A50 _ZN3End8Graphics16getResourceIndexEP13NNSG3dResMdl_PKc
+ov008 020E2AE0 _ZN3End8Graphics11loadTexPlttEPvmm
+ov008 020E2B14 _ZN3End8Graphics7loadTexEPvmm
+ov008 020E2BA0 _ZN3End8Graphics17cacheModelTextureEP13NNSG3dResMdl_PKcPvmS5_mmm
+
+# Corrections and names the reference doesn't have.
+ov008 020DDD74 _ZN11EndingSceneD1Ev            # doesn't free; the reference has the two swapped
+ov008 020DDD74 _ZN11EndingSceneD2Ev
+ov008 020DDD94 _ZN11EndingSceneD0Ev            # calls operator delete
+ov008 020DE0D8 _ZN11EndingScene9constructEv    # its profile
+ov008 020DE404 _ZN12EndingCamera19enterSlideshowStateEv    # empty; callState calls it once after setState, not a second state
+ov008 020DE6A8 _ZN12EndingCamera9constructEv   # its profile
+ov008 020EE890 _ZN12EndingCamera14enterFunctionsE          # the reference takes it for a second entry of stateFunctions
+ov008 020E1CAC _ZN16EndingController18renderModelTextureElP13NNSG3dResMdl_mm    # two more parameters: added to the addresses
+ov008 020E236C _ZN16EndingController9constructEv           # its profile
+ov008 020E2B48 _ZN3End8Graphics9cacheDataEPvmmh            # puts an entry into the cache; the reference has it at loadTexPltt, with a bool; a switch reads the byte
+ov008 020EE32C _ZN3End8Graphics11maxLoadSizeE  # what endingVBlankHandler copies at most
+ov008 020E0410 _ZN16EndingControllerD1Ev       # doesn't free; the reference has the two swapped
+ov008 020E0410 _ZN16EndingControllerD2Ev
+ov008 020E0498 _ZN16EndingControllerD0Ev       # calls operator delete
+# Filled at the first call, behind a guard: statics of a function, not of the class.
+ov008 020F1500 _ZZN3End9Slideshow9callStateEvE9functions
+ov008 020F1518 _ZZN3End9Slideshow11switchStateElE9functions
+ov008 020F1530 _ZZN3End6Bowser11switchStateElE9functions
+ov008 020F1590 _ZZN3End6Bowser9callStateEvE9functions
+ov008 020F1550 _ZZN3End8BowserJr11switchStateElE9functions
+ov008 020F1570 _ZZN3End8BowserJr9callStateEvE9functions
+ov008 020F14D0 _ZZN3End9Slideshow6renderEvE13frontPosition
+ov008 020F14E0 _ZZN3End9Slideshow6renderEvE12backPosition

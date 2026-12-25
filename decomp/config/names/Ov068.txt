@@ -1,0 +1,85 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov068 021759A0 _ZN11BuzzyBeetleD1Ev  # object 0x36: its files are met_*, and it hangs on ceilings and has a shell; its table
+ov068 02175A18 _ZN11BuzzyBeetleD0Ev
+ov068 02175A98 _ZN11BuzzyBeetle13onGroundPoundEv  # in its table, as the other virtual ones
+ov068 02175B90 _ZN11BuzzyBeetle6defeatElllh
+ov068 02175BB8 _ZN11BuzzyBeetle15updateAnimationEv
+ov068 02175BF0 _ZN11BuzzyBeetle10onBlockHitEv
+ov068 02175CBC _ZN11BuzzyBeetle9onDestroyEv
+ov068 02175D18 _ZN11BuzzyBeetle18onCleanupResourcesEv
+ov068 02175D1C _ZN11BuzzyBeetle8onRenderEv
+ov068 02175E9C _ZN11BuzzyBeetle15entityCollisionER14ActiveColliderR10StageActor
+ov068 02175FC0 _ZN11BuzzyBeetle12checkDamagedER6Player  # as KoopaTroopa's
+ov068 021760A8 _ZN11BuzzyBeetle12damagePlayerER14ActiveColliderR6Player
+ov068 021763CC _ZN11BuzzyBeetle10updateMainEv
+ov068 02176474 _ZN11BuzzyBeetle8onCreateEv
+ov068 021766F4 _ZN11BuzzyBeetle18onPrepareResourcesEv
+ov068 02176780 _ZN11BuzzyBeetle13loadResourcesEv  # in its profile
+ov068 021767C0 _ZN11BuzzyBeetle9turnStateEm  # the states: what they do
+ov068 02176914 _ZN11BuzzyBeetle12inShellStateEm
+ov068 02176A84 _ZN11BuzzyBeetle20updateBeginShellExitEv  # as KoopaTroopa's
+ov068 02176B2C _ZN11BuzzyBeetle10thrownStopEv
+ov068 02176B68 _ZN11BuzzyBeetle6thrownEv
+ov068 02176BD4 _ZN11BuzzyBeetle13updateCarriedEv
+ov068 02176CD8 _ZN11BuzzyBeetle8releasedEv
+ov068 02176CF4 _ZN11BuzzyBeetle7grabbedEv
+ov068 02176D1C _ZN11BuzzyBeetle12shellStoppedEv
+ov068 02176DB4 _ZN11BuzzyBeetle11shellKickedEv
+ov068 02176F04 _ZN11BuzzyBeetle12ceilingStateEm
+ov068 021771B0 _ZN11BuzzyBeetle13updateRollingEv
+ov068 021771FC _ZN11BuzzyBeetle12shellStartedER6Player
+ov068 0217731C _ZN11BuzzyBeetle9walkStateEm
+ov068 02177454 _ZN11BuzzyBeetle11updateStateEm
+ov068 021774B8 _ZN11BuzzyBeetle11switchStateEMS_FbmEm
+ov068 021775B4 _ZN11BuzzyBeetle9constructEv
+ov068 02178F70 _ZN11BuzzyBeetle19shellExitRotationsXE  # the tables: what the functions do with them
+ov068 02178F74 _ZN11BuzzyBeetle17ceilingRotationsYE
+ov068 02178F78 _ZN11BuzzyBeetle18droppedVelocitiesXE
+ov068 02178F7C _ZN11BuzzyBeetle11velocitiesXE
+ov068 02178F80 _ZN11BuzzyBeetle16defaultTopSensorE
+ov068 02178F8C _ZN11BuzzyBeetle19defaultBottomSensorE
+ov068 02178F98 _ZN11BuzzyBeetle17defaultSideSensorE
+ov068 02178FA4 _ZN11BuzzyBeetle19droppedBottomSensorE
+ov068 02178FB4 _ZN11BuzzyBeetle15defaultAcConfigE
+ov068 02179180 _ZN11BuzzyBeetle7profileE
+ov068 0217918C _ZTV11BuzzyBeetle
+ov068 021775FC _ZN8SpikeTopD1Ev  # object 0x93, which the reference calls Amp: its model is toge_met_body, a Spike Top; its table
+ov068 0217768C _ZN8SpikeTopD0Ev
+ov068 02177724 _ZN8SpikeTop10onBlockHitEv
+ov068 02177728 _ZN8SpikeTop6defeatElllh
+ov068 02177750 _ZN8SpikeTop18updateDefeatedMegaEv
+ov068 021777D8 _ZN8SpikeTop14updateDefeatedEv
+ov068 02177870 _ZN8SpikeTop13loadResourcesEv
+ov068 021778A4 _ZN8SpikeTop15entityCollisionER14ActiveColliderR10StageActor
+ov068 021779AC _ZN8SpikeTop10updateMainEv
+ov068 02177A44 _ZN8SpikeTop8onRenderEv
+ov068 02177B98 _ZN8SpikeTop18onCleanupResourcesEv
+ov068 02177B9C _ZN8SpikeTop9onDestroyEv
+ov068 02177BA4 _ZN8SpikeTop9turnStateEPv
+ov068 02177CB0 _ZN8SpikeTop10crawlStateEPv
+ov068 02178008 _ZN8SpikeTop11updateStateEPv
+ov068 02178044 _ZN8SpikeTop11switchStateEMS_FbPvES0_
+ov068 02178128 _ZN8SpikeTop18onPrepareResourcesEv
+ov068 021781A0 _ZN8SpikeTop8onCreateEv
+ov068 021784C8 _ZN8SpikeTop9constructEv
+ov068 02178FD0 _ZN8SpikeTop11backIndicesE  # the tables: what the functions do with them
+ov068 02178FD4 _ZN8SpikeTop12frontIndicesE
+ov068 02178FD8 _ZN8SpikeTop22defeatedRotationSpeedsE
+ov068 02178FDC _ZN8SpikeTop17surfaceDirectionsE
+ov068 02178FE0 _ZN8SpikeTop26defeatedMegaRotationSpeedsE
+ov068 02178FE4 _ZN8SpikeTop11crossAnglesE
+ov068 02178FE8 _ZN8SpikeTop11crawlSpeedsE
+ov068 02178FF0 _ZN8SpikeTop6sensorE
+ov068 02178FFC _ZN8SpikeTop12viewOffsetsXE
+ov068 0217900C _ZN8SpikeTop12viewOffsetsYE
+ov068 0217901C _ZN8SpikeTop11directionsYE
+ov068 0217902C _ZN8SpikeTop16positionOffsetsXE
+ov068 0217903C _ZN8SpikeTop16positionOffsetsYE
+ov068 0217904C _ZN8SpikeTop13crawlOffsetsXE
+ov068 0217905C _ZN8SpikeTop13crawlOffsetsYE
+ov068 0217906C _ZN8SpikeTop8acConfigE
+ov068 021792C0 _ZN8SpikeTop7profileE
+ov068 021792CC _ZN8SpikeTop11directionsXE
+ov068 021792DC _ZTV8SpikeTop
+ov068 02178DC4 _ZN3Amp11switchStateEMS_FbPvES0_  # the reference's, as the compiler shortens it
+ov068 02178F08 _ZN3Amp9constructEv

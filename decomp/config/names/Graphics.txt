@@ -1,0 +1,160 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+- 02085B14 _ZN4Game11activeFaderE                             # updated every frame
+main 02007C44 _ZN5Fader22enableMainScreenFadingEv            # sets bit 0 of both targets and takes no arguments
+main 02007DF0 _ZN5Fader7fadeOutEl                            # fades both players' screens out, true once one is dark
+main 02007CF8 _ZN5Fader13updateFadeOutEll                    # one player's
+main 02007E34 _ZN5Fader12updateFadeInEll
+main 02006F14 _ZN3GFX11updateFaderEv                         # Game::activeFader's update, when there is one
+main 02006F40 _ZN3GFX13callFrameHookEv                       # through a pointer that is only ever cleared
+main 02006F6C _ZN3GFX11commitFrameEv                         # App::gameLoop's part in the vertical blank
+main 02006FAC _ZN3GFX8resetOAMEv
+main 02006FB8 _ZN3GFX10beginFrameEv
+main 0200700C _ZN3GFX4initEv                                 # clears video memory, gives out the banks
+main 02007168 _ZN3GFX15updateToonTableEv                     # moves Stage::starToonTable on
+main 020071D0 _ZN3GFX14resetToonTableEv
+main 02007238 _ZN3GFX13setViewMatrixERK7MtxFx43
+main 02007278 _ZN3GFX7reset3DEv
+main 020072B4 _ZN3GFX6init3DEv
+main 0200738C _ZN3GFX17updateBackgroundsEv                   # writes the offsets or matrices of BG0 to BG3
+main 02007620 _ZN3GFX15initBackgroundsEv
+- 02085A74 _ZN3GFX8sortModeE                                 # goes to G3_SwapBuffers
+- 02085A78 _ZN3GFX10bufferModeE
+- 02085B10 _ZN3GFX13activeWindowsE                           # what WindowCtrl::attach sets
+- 02085B18 _ZN3GFX9frameHookE
+- 02085B50 _ZN4Game17inverseViewMatrixE                      # MTX_Inverse43 of viewMatrix
+- 02085BC0 _ZN3GFX7bgModesE
+- 02085BC8 _ZN3GFX9bgCenterYE
+- 02085BD0 _ZN3GFX9bgCenterXE
+- 02085BDC _ZN3GFX10bgMatricesE
+- 02085BE4 _ZN3GFX3bgYE
+- 02085BF4 _ZN3GFX3bgXE
+- 02085C04 _ZN3GFX8bgShakeXE
+- 02085C14 _ZN3GFX8bgShakeYE
+main 020076AC _ZN5Fader16updateStaticMaskEl
+main 02007970 _ZN5Fader15setupStaticMaskEml
+main 02007AF8 _ZN5Fader16hBlankIrqHandlerEv                  # what setupStaticMask gives to OS_SetIrqFunction
+main 02007F70 _ZN5Fader6updateEv                             # every frame, for Game::activeFader
+ov000 020A3B24 _ZN3GFX11setLightingEm                        # by StageView::getLightType
+ov000 020A3C40 _ZN3GFX14setLightVectorEl4Vec3                       # by value: it normalizes its copy
+ov000 020C2544 _ZN3GFX13lightingTableE
+ov000 020CAA38 _ZN3GFX6cameraE                               # the last camera spawned
+ov000 020CAA3C _ZN3GFX11cameraScaleE                         # half of the width it shows / 128 pixels
+ov000 020CAA54 _ZN3GFX14cameraRotationE
+arm9b 02057B94 NNS_G3dRenderObjSetCallBack                   # stores cbFunc, ptrUserSbc, cbCmd and cbTiming
+main 02019398 _ZN13BlendModelAnmD0Ev                       # the table's second entry; frees the object
+main 02006EE8 _ZN3GFX13updateWindowsEv                       # WindowCtrl::update of activeWindows
+main 0200B358 _ZN3OAM8fillDataEmmP9GXOamAttrm               # stores the first two as whole words
+main 0200B580 _ZN3OAM13updateCounterEP9GXOamAttrPS1_llNS_12CounterFlagsE     # writes to its first parameter
+main 0202630C _ZN3OAM8emptyObjE                             # what reset fills the buffers with
+main 02026314 _ZN3OAM8objSizesE                             # width and height by size and shape
+- 0203AB68 _ZN3OAM12zoomSetFlipsE
+- 02087708 _ZN3OAM17lastAffineSetSlotE                      # reset copies affineSetSlot
+- 02087720 _ZN3OAM8zoomSetsE                                # Vec2[4]
+- 02087760 _ZN3OAM6layersE                                  # not matrices: list heads of the parameter called affineSet
+- 020877A0 _ZN3OAM9layersSubE
+ov011 0212F62C _ZN3OAM11fileEntriesE                            # setFilesUnloaded clears 28
+ov000 020CAEF8 _ZN5Stage12zoomMatricesE                      # 020ADB50 puts cameraZoom on their diagonals
+main 0200B39C _ZN3OAM4Anim7drawSubEllNS_5FlagsEhhPK4Vec2tPKsNS_8SettingsE   # here and below the angle is a u16: table index without a sign, passed on as 16 bits
+main 0200B3F4 _ZN3OAM4Anim10drawSpriteEllNS_5FlagsEhhPK4Vec2tPKsNS_8SettingsE
+main 0200B8C8 _ZN3OAM10drawMtxSubEPK9GXOamAttrllNS_5FlagsEhhPK7MtxFx22tPKsNS_8SettingsE
+main 0200C600 _ZN3OAM7drawSubEPK9GXOamAttrllNS_5FlagsEhhPK4Vec2tPKsNS_8SettingsE
+main 0200C7D4 _ZN3OAM7drawMtxEPK9GXOamAttrllNS_5FlagsEhhPK7MtxFx22ltPKsNS_8SettingsE
+main 0200D578 _ZN3OAM10drawSpriteEPK9GXOamAttrllNS_5FlagsEhhPK4Vec2tPKsNS_8SettingsE
+main 0200D87C _ZN3OAM4drawEPK9GXOamAttrllNS_5FlagsEhhPK4Vec2tPKsNS_8SettingsE
+main 0200B8A4 _ZN3OAM7copyMtxEPK7MtxFx22PS0_                  # only reads the first
+main 0203C554 _ZTV12RopePendulum                           # its functions at 0203C55C
+main 0203C568 _ZTV16StraightPendulum                       # at 0203C570
+main 0203C57C _ZTV8Pendulum                                # at 0203C584
+main 02019C18 _ZN16StraightPendulumD1Ev                     # one that swings around a point: its two ends by an angle
+main 02019C4C _ZN16StraightPendulumD0Ev
+main 02019C88 _ZN12RopePendulumD1Ev                         # three segments with an angle each
+main 02019CC4 _ZN12RopePendulumD0Ev
+main 02019D08 _ZN12RopePendulum8getAngleEv
+main 02019D10 _ZN16StraightPendulum8getAngleEv
+main 02019D18 _ZN8Pendulum8getAngleEv
+main 02019D20 _ZN12RopePendulum15moveControllersEv
+main 02019E18 _ZN12RopePendulum6updateEv
+main 02019EE8 _ZN12RopePendulum15getSegmentAngleEl
+main 02019EF4 _ZN12RopePendulum9setAnglesEsss
+main 02019F04 _ZN12RopePendulum10setLengthsElllPK4Vec3
+main 02019FB0 _ZN12RopePendulum4initEP10StageActorlllssshPK4Vec3hh
+main 0201A020 _ZN16StraightPendulum8setAngleEs
+main 0201A034 _ZN16StraightPendulum14moveControllerEP18PendulumController
+main 0201A0E4 _ZN16StraightPendulum15moveControllersEv
+main 0201A1FC _ZN16StraightPendulum6updateEv
+main 0201A2F8 _ZN16StraightPendulum4initEP10StageActorllllshPK4Vec3hh
+main 0201A3E4 _ZN8Pendulum6unlinkEv
+main 0201A448 _ZN8Pendulum4linkEv
+main 0201A4A0 _ZN8Pendulum10clearLinksEv
+main 0201A4BC _ZN8PendulumD2Ev
+main 0201A4DC _ZN8PendulumD0Ev
+main 0201A504 _ZN8PendulumD1Ev
+main 0201A524 _ZN8PendulumC1Ev
+main 0201A524 _ZN8PendulumC2Ev
+main 0201A544 _ZN18PendulumController8getAngleEv
+main 0201A5D4 _ZN18PendulumController5letGoEv
+main 0201A630 _ZN18PendulumController9climbRopeEl              # for Pendulum::type 1
+main 0201A6F0 _ZN18PendulumController13climbStraightEl         # for type 0
+main 0201A784 _ZN18PendulumController5climbEl
+main 0201A834 _ZN18PendulumController11tryGrabRopeEP8Pendulum
+main 0201AB20 _ZN18PendulumController15tryGrabStraightEP8Pendulum
+main 0201AE24 _ZN18PendulumController7tryGrabEP8Pendulum
+main 0201AEB4 _ZN18PendulumController6updateEv
+main 0201AED8 _ZN18PendulumController4grabEv
+main 0201AF68 _ZN18PendulumController4initEP10StageActorh
+main 0201AF74 _ZN18PendulumController5resetEv
+- 0208AE60 _ZN8Pendulum8listHeadE
+- 0208AE64 _ZN8Pendulum8listTailE
+main 02019C18 _ZN16StraightPendulumD2Ev
+main 02019C88 _ZN12RopePendulumD2Ev
+- 0208AE6C _ZZN18PendulumController5climbElE9functions
+- 0208AE7C _ZZN18PendulumController7tryGrabEP8PendulumE9functions
+main 02019B78 _ZN3G3D8shutdownEv                          # symbols.txt has the wrong length in the name
+main 0200761C _ZN3GFX12onBeginFrameEv                        # empty: beginFrame calls it
+arm9b 020446B0 _ZN3GFX6onInitEv                             # empty: the first thing GFX::init and the minigames' setup call
+ov011 0212EF14 _ZN11SpriteFiles10textWindowE        # these are what OAM::fileEntries leads to; the pictures were looked at with their tiles
+ov011 0212F344 _ZN11SpriteFiles6commonE
+ov011 0212EE94 _ZN11SpriteFiles6goombaE
+ov011 0212EED4 _ZN11SpriteFiles11koopaTroopaE
+ov011 0212EC90 _ZN11SpriteFiles18textWindowPicturesE
+ov009 020DB1A4 _ZN11SpriteFiles9titleLogoE
+ov009 020DB1C4 _ZN11SpriteFiles15titleLogoTiltedE
+ov009 020DBA4C _ZN11SpriteFiles17titleLogoPicturesE
+ov009 020DB198 _ZN11SpriteFiles23titleLogoTiltedPicturesE
+ov054 0216FB90 _ZN11SpriteFiles8worldMapE
+ov054 0216FBB0 _ZN11SpriteFiles10stageIntroE
+ov054 0216FD10 _ZN11SpriteFiles8gameOverE
+ov054 0216FBD0 _ZN11SpriteFiles8countersE
+ov054 0216FE94 _ZN11SpriteFiles12stageObjectsE
+ov054 0216FDD4 _ZN11SpriteFiles13marioMessagesE
+ov054 0216FE04 _ZN11SpriteFiles13luigiMessagesE
+ov054 0216FBF0 _ZN11SpriteFiles6bubbleE
+ov054 0216FC10 _ZN11SpriteFiles8lavaRockE
+ov054 0216FC90 _ZN11SpriteFiles13volcanoDebrisE
+ov054 0216FCF0 _ZN11SpriteFiles7podobooE         # the phantom hands' target has it too
+ov054 0216FB50 _ZN11SpriteFiles3booE
+ov054 0216FB70 _ZN11SpriteFiles15toadHouseBlocksE
+ov054 0216FC50 _ZN11SpriteFiles10pipeArrowsE
+ov054 0216FCB0 _ZN11SpriteFiles10hiddenDoorE
+ov054 0216FCD0 _ZN11SpriteFiles14toadHouseCardsE
+ov054 0216FD30 _ZN11SpriteFiles9mushroomsE
+ov054 0216F65C _ZN11SpriteFiles16gameOverPicturesE
+ov054 0216F6C4 _ZN11SpriteFiles13clearPicturesE
+ov054 0216F6E8 _ZN11SpriteFiles14timeUpPicturesE
+ov054 0216F714 _ZN11SpriteFiles14bubblePicturesE
+ov054 0216F718 _ZN11SpriteFiles16lavaRockPicturesE
+ov054 0216FC30 _ZN11SpriteFiles17pipeArrowPicturesE
+ov052 0215C4CC _ZN11SpriteFiles7vsIntroE
+ov052 0215C52C _ZN11SpriteFiles10vsCountersE
+ov052 0215C5D4 _ZN11SpriteFiles10vsMessagesE
+ov052 0215C574 _ZN11SpriteFiles12marioResultsE
+ov052 0215C5A4 _ZN11SpriteFiles12luigiResultsE
+ov052 0215C3D4 _ZN11SpriteFiles15vsIntroPicturesE
+ov052 0215C468 _ZN11SpriteFiles14vsNamePicturesE
+ov052 0215C438 _ZN11SpriteFiles18vsStarMarkPicturesE
+ov052 0215C824 _ZN11SpriteFiles13vsWinPicturesE
+ov052 0215C848 _ZN11SpriteFiles14vsLosePicturesE
+ov054 0216F0AC _ZN18StageIntroPictures3allE
+ov054 0216FC70 _ZN6Effect14debrisPicturesE
+ov011 0212EEF4 _ZN8Fireball8picturesE
+ov011 0212F3E4 _ZN11KoopaTroopa8picturesE

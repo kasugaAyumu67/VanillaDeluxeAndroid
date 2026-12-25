@@ -1,0 +1,31 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+arm9b 02046240 _ZN4Wifi2MB16connectFakeChildEm        # MB_FakeEntryToParent's index; returns whether it began
+arm9b 02047C90 _ZN4Wifi16indicateCallbackEPv          # WM's callback, its argument is a WMIndCallback
+- 0208B7D8 _ZN4Wifi2MB8fakeWorkE                      # memory for MB_FakeInit
+- 0208D8E0 _ZN4Wifi6wmWorkE                           # WM_Init's
+- 0208B82C _ZN4Wifi2MB13parentSegmentE                # MBP_RegistFile allocates it for MB_ReadSegment
+- 0208B7B0 _ZN4Wifi2MB10parentWorkE                   # MBP_Init allocates it for MB_Init
+main 0203AC68 _ZN3Net10gameInfoEUE                    # the European number; its text isn't finished
+main 0203ACE0 _ZN3Net10gameInfoUSE                    # the reference has this one for both
+main 0203ABB8 _ZN3Net15iconPalettePathE               # strings
+main 0203ABD4 _ZN3Net12iconCharPathE
+main 0203ABF0 _ZN3Net10gameNameJPE
+main 0203AC10 _ZN3Net10gameNameUSE
+main 0203AC3C _ZN3Net10gameNameEUE
+main 0203AD1C _ZN3Net18gameIntroductionJPE
+main 0203AD6C _ZN3Net18gameIntroductionEUE
+main 0203ADE8 _ZN3Net18gameIntroductionUSE
+main 0203BD9C _ZN3Net21signalStrength1BottomE         # order in signalStrengthGraphics
+main 0203BDDC _ZN3Net21signalStrength2BottomE
+main 0203BE1C _ZN3Net21signalStrength0BottomE
+main 0203BE5C _ZN3Net18signalStrength2TopE
+main 0203BE9C _ZN3Net18signalStrength3TopE
+main 0203BEDC _ZN3Net18signalStrength1TopE
+main 0203BF1C _ZN3Net18signalStrength0TopE
+main 0203BF5C _ZN3Net21signalStrength3BottomE
+main 0203BF9C _ZN3Net21signalStrengthPaletteE         # colors 9 to 15 are loaded
+main 0200ECB4 _ZN3Net4Core18selectFastTransferENS_18PacketTransferTypeE   # stored in packetTransType
+main 0200F098 _ZN3Net4Core15taskManagerProcEPv        # a thread's function
+main 0201097C _ZN3Net29onRenderSignalStrengthDefaultEmm       # its caller passes on two whole words
+main 020103BC _ZN3Net11setHandlersEPFvvES1_PFvmmE
+main 0201189C _ZN3Net21PacketSequenceBuilder10pushPacketEmhPKh

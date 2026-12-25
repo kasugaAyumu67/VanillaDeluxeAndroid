@@ -1,0 +1,22 @@
+ov027 0213BF00 _ZN5SwoopD1Ev  # made by the compiler
+ov027 0213BF78 _ZN5SwoopD0Ev
+ov027 0213BFF8 _ZN5Swoop4hurtER6Player
+ov027 0213C154 _ZN5Swoop8onRenderEv
+ov027 0213C2FC _ZN5Swoop10updateMainEv
+ov027 0213C32C _ZN5Swoop8onCreateEv
+ov027 0213C454 _ZN5Swoop18onPrepareResourcesEv
+ov027 0213C4FC _ZN5Swoop10leaveStateEv
+ov027 0213C5A0 _ZN5Swoop10swoopStateEv
+ov027 0213C73C _ZN5Swoop9dropStateEv
+ov027 0213C814 _ZN5Swoop9hangStateEv
+ov027 0213CA3C _ZN5Swoop9onStompedEv
+ov027 0213CA7C _ZN5Swoop12damagePlayerER14ActiveColliderR6Player
+ov027 0213CAFC _ZN5Swoop11updateStateEv
+ov027 0213CB38 _ZN5Swoop11switchStateEMS_FbvE
+ov027 0213CBD4 _ZN5Swoop13loadResourcesEv
+ov027 0213CC28 _ZN5Swoop9constructEv
+ov027 0213CC84 _ZN5Swoop11velocitiesXE
+ov027 0213CC8C _ZN5Swoop8acConfigE
+ov027 0213CCA8 _ZN5Swoop11bigAcConfigE
+ov027 0213CD18 _ZN5Swoop7profileE
+ov027 0213CD24 _ZTV5Swoop

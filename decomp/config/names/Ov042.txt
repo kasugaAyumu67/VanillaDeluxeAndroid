@@ -1,0 +1,138 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov042 02146C60 _ZN17BulletBillSpawnerD1Ev  # object 0x3A: no name was known; its table, the profile's constructor and loadResources
+ov042 02146CBC _ZN17BulletBillSpawnerD0Ev
+ov042 02146D20 _ZN17BulletBillSpawner8onUpdateEv  # in its table, as onCreate
+ov042 02146D3C _ZN17BulletBillSpawner13leaveWithViewEv
+ov042 02146DD4 _ZN17BulletBillSpawner8onCreateEv
+ov042 02146E48 _ZN17BulletBillSpawner13diagonalStateEv
+ov042 02146F7C _ZN17BulletBillSpawner13straightStateEv
+ov042 021470B0 _ZN17BulletBillSpawner9mainStateEv
+ov042 021471C4 _ZN17BulletBillSpawner15spawnBulletBillERK6Player
+ov042 021472C4 _ZNK17BulletBillSpawner8isInZoneERK6Player
+ov042 02147334 _ZN17BulletBillSpawner15isPlayerInRangeEv
+ov042 021473FC _ZN17BulletBillSpawner11updateStateEv
+ov042 02147444 _ZN17BulletBillSpawner11switchStateERKMS_FbvE
+ov042 021474D0 _ZN17BulletBillSpawner13loadResourcesEv
+ov042 021474E8 _ZN17BulletBillSpawner9constructEv
+ov042 0214863C _ZN17BulletBillBlaster11updateShootEv  # returns whether it shot: mainState() looks at it
+ov042 021491F8 _ZN17BanzaiBillBlaster9constructEv
+ov042 02149228 _ZN17BulletBillBlaster9constructEv
+ov042 0214A8F8 _ZN10BanzaiBill9constructEv
+ov042 0214A95C _ZN10BulletBill9constructEv
+ov042 0214AB14 _ZN14RotatingCannonD1Ev  # object 0x106: no name was known; its files are obj_rot_cannon_a and _b
+ov042 0214ABD8 _ZN14RotatingCannonD0Ev
+ov042 0214ACA4 _ZN14RotatingCannon10skipRenderEv
+ov042 0214ACCC _ZN14RotatingCannon9onDestroyEv
+ov042 0214ACE8 _ZN14RotatingCannon18onCleanupResourcesEv
+ov042 0214ACEC _ZN14RotatingCannon8onRenderEv
+ov042 0214AF98 _ZN14RotatingCannon10updateMainEv
+ov042 0214B024 _ZN14RotatingCannon13sideCollisionER10StageActorS1_  # the collider's callbacks
+ov042 0214B0CC _ZN14RotatingCannon12topCollisionER10StageActorS1_
+ov042 0214B174 _ZN14RotatingCannon8onCreateEv
+ov042 0214B39C _ZN14RotatingCannon11brokenStateEl
+ov042 0214B5C8 _ZN14RotatingCannon9turnStateEl
+ov042 0214B6D8 _ZN14RotatingCannon10shootStateEl
+ov042 0214BA64 _ZN14RotatingCannon11updateStateEl
+ov042 0214BAA4 _ZN14RotatingCannon11switchStateEMS_FblEl
+ov042 0214BB84 _ZN14RotatingCannon18onPrepareResourcesEv
+ov042 0214BBF8 _ZN14RotatingCannon13loadResourcesEv
+ov042 0214BC30 _ZN14RotatingCannon9constructEv
+ov042 0214D1E0 _ZN6BobOmb12pipeOutStateEPv  # the states, updateState() and switchState() hand on an argument, as Goomba's do
+ov042 0214D344 _ZN6BobOmb18montyTankHeldStateEPv
+ov042 0214D420 _ZN6BobOmb12explodeStateEPv
+ov042 0214D744 _ZN6BobOmb11bumpedStateEPv  # a state, and the function after it is setBumped
+ov042 0214D8C8 _ZN6BobOmb9setBumpedEv
+ov042 0214DB38 _ZN6BobOmb18groundPoundedStateEPv
+ov042 0214DD64 _ZN6BobOmb12tickingStateEPv
+ov042 0214DEFC _ZN6BobOmb9turnStateEPv
+ov042 0214E018 _ZN6BobOmb9walkStateEPv
+ov042 0214E114 _ZN6BobOmb11updateStateEPv
+ov042 0214E150 _ZN6BobOmb11switchStateEMS_FbPvES0_
+ov042 0214E2D0 _ZN6BobOmb9constructEv
+ov042 0214E308 _ZN5SpinyD1Ev  # objects 0x28 and 0x7B: no name was known; its files are togezo and togezo_shell, the Spiny's
+ov042 0214E390 _ZN5SpinyD0Ev
+ov042 0214E420 _ZN5Spiny5spawnERK4Vec3m
+ov042 0214E458 _ZN5Spiny10skipRenderEv
+ov042 0214E4D8 _ZN5Spiny10hurtPlayerER6Player
+ov042 0214E574 _ZN5Spiny13onGroundPoundEv
+ov042 0214E750 _ZN5Spiny12onMegaKickedEv
+ov042 0214E774 _ZN5Spiny9onMegaHitEv
+ov042 0214E798 _ZN5Spiny13onFireballHitEv
+ov042 0214E7BC _ZN5Spiny12onStarmanHitEv
+ov042 0214E7E0 _ZN5Spiny11onEntityHitEv
+ov042 0214E804 _ZN5Spiny6defeatElllh
+ov042 0214E894 _ZN5Spiny10onBlockHitEv
+ov042 0214E9C0 _ZN5Spiny15updateAnimationEv
+ov042 0214E9F8 _ZN5Spiny9onDestroyEv
+ov042 0214EA54 _ZN5Spiny18onCleanupResourcesEv
+ov042 0214EA58 _ZN5Spiny8onRenderEv
+ov042 0214EE40 _ZN5Spiny12damagePlayerER14ActiveColliderR6Player
+ov042 0214F074 _ZN5Spiny15entityCollisionER14ActiveColliderR10StageActor
+ov042 0214F130 _ZN5Spiny7comeOutEv
+ov042 0214F1C4 _ZN5Spiny10updateMainEv
+ov042 0214F384 _ZN5Spiny8onCreateEv
+ov042 0214F808 _ZN5Spiny9openStateEv
+ov042 0214F98C _ZN5Spiny11curlUpStateEv
+ov042 0214FC28 _ZN5Spiny9turnStateEv
+ov042 0214FF78 _ZN5Spiny10thrownStopEv
+ov042 0214FFB4 _ZN5Spiny6thrownEv
+ov042 02150020 _ZN5Spiny13updateCarriedEv
+ov042 0215014C _ZN5Spiny8releasedEv
+ov042 02150168 _ZN5Spiny7grabbedEv
+ov042 021501A4 _ZN5Spiny12shellStoppedEv
+ov042 0215023C _ZN5Spiny11shellKickedEv
+ov042 021502E0 _ZN5Spiny13updateRollingEv
+ov042 021503C8 _ZN5Spiny13updateDroppedEv
+ov042 0215042C _ZN5Spiny12shellStartedER6Player
+ov042 0215061C _ZN5Spiny12ceilingStateEv
+ov042 021509A4 _ZN5Spiny12inShellStateEv
+ov042 02150BA4 _ZN5Spiny16updateShellTimerEv
+ov042 02150C3C _ZN5Spiny9walkStateEv
+ov042 02150F18 _ZN5Spiny8eggStateEv
+ov042 02151358 _ZN5Spiny9heldStateEv
+ov042 021514E4 _ZN5Spiny11updateStateEv
+ov042 02151548 _ZN5Spiny11switchStateEMS_FbvE
+ov042 02151628 _ZN5Spiny18onPrepareResourcesEv
+ov042 021516F0 _ZN5Spiny13loadResourcesEv
+ov042 02151744 _ZN12CeilingSpiny9constructEv
+ov042 02151798 _ZN5Spiny9constructEv
+ov042 021517EC _ZN17BulletBillSpawner13spawnOffsetsXE
+ov042 0215180C _ZN17BulletBillSpawner13spawnOffsetsYE
+ov042 02151890 _ZN10BulletBill18bulletSmokeOffsetsE  # the names of these two were the wrong way round: mainState()
+ov042 02151898 _ZN10BulletBill18banzaiSmokeOffsetsE
+ov042 02151958 _ZN14RotatingCannon19directionRotationsYE
+ov042 0215195C _ZN14RotatingCannon16shardVelocitiesYE
+ov042 0215197C _ZN14RotatingCannon20shardRotationSpeedsYE
+ov042 0215199C _ZN14RotatingCannon20shardRotationSpeedsXE
+ov042 021519BC _ZN14RotatingCannon16shardVelocitiesXE
+ov042 02151A04 _ZN6BobOmb10sideSensorE
+ov042 02151A70 _ZN5Spiny19shellExitRotationsXE
+ov042 02151A74 _ZN5Spiny17ceilingRotationsYE  # the same two angles again at 02151A7C, for turnState()
+ov042 02151A78 _ZN5Spiny15rollVelocitiesXE
+ov042 02151A80 _ZN5Spiny14eggVelocitiesXE
+ov042 02151A84 _ZN5Spiny18turnRotationSpeedsE
+ov042 02151A8C _ZN5Spiny19eggBounceThresholdsE
+ov042 02151A94 _ZN5Spiny10eggBouncesE
+ov042 02151A9C _ZN5Spiny11velocitiesXE
+ov042 02151AA4 _ZN5Spiny16defaultTopSensorE
+ov042 02151AB0 _ZN5Spiny19defaultBottomSensorE
+ov042 02151ABC _ZN5Spiny17defaultSideSensorE
+ov042 02151AC8 _ZN5Spiny12eggTopSensorE
+ov042 02151AD4 _ZN5Spiny15eggBottomSensorE
+ov042 02151AE0 _ZN5Spiny13eggSideSensorE
+ov042 02151AEC _ZN5Spiny19fallingBottomSensorE
+ov042 02151AFC _ZN5Spiny15defaultAcConfigE
+ov042 02151C38 _ZN17BulletBillSpawner7profileE
+ov042 02151C44 _ZTV17BulletBillSpawner
+ov042 02152238 _ZN14RotatingCannon7profileE
+ov042 02152244 _ZTV14RotatingCannon
+ov042 0215246C _ZTV6BobOmb
+ov042 021526C0 _ZN5Spiny7profileE
+ov042 021526CC _ZN12CeilingSpiny7profileE
+ov042 021526D8 _ZTV5Spiny
+ov042 02152800 _ZN17BulletBillSpawner16straightFunctionE  # set at the start, like the next two
+ov042 02152808 _ZN17BulletBillSpawner12mainFunctionE
+ov042 02152810 _ZN17BulletBillSpawner16diagonalFunctionE
+ov042 02152818 _ZN17BulletBillBlaster10sDestroyedE
+ov042 02152820 _ZN17BulletBillBlaster5sMainE
+ov000 020C4ECC _ZN11StageEntity24rollingRotationYVelocityE  # between directionalRotationY and its speeds; Spiny::updateAnimation() uses it for a rolling shell

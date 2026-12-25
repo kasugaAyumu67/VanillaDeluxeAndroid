@@ -1,0 +1,35 @@
+ov004 020CC2E0 _ZN13GameOverScene8onUpdateEv
+ov004 020CC2E8 _ZN13GameOverScene8onRenderEv
+ov004 020CC2F0 _ZN13GameOverScene18onCleanupResourcesEv
+ov004 020CC2F4 _ZN13GameOverScene9onDestroyEv
+ov004 020CC31C _ZN13GameOverScene8onCreateEv
+ov004 020CC554 _ZN13GameOverSceneD0Ev
+ov004 020CC57C _ZN13GameOverSceneD1Ev
+ov004 020CC59C _ZN13GameOverSceneC1Ev  # made by the compiler
+ov004 020CC5BC _ZN13GameOverScene9constructEv
+ov004 020CC5E4 _ZN14GameOverLetter9restStateEv
+ov004 020CC5E8 _ZN14GameOverLetter9fallStateEv
+ov004 020CC6A8 _ZN14GameOverLetter10beginStateEv
+ov004 020CC720 _ZN14GameOverLetter11updateStateEv
+ov004 020CC774 _ZN14GameOverScreen8onUpdateEv
+ov004 020CC7AC _ZN14GameOverScreen14updateQuestionEv
+ov004 020CC89C _ZN14GameOverScreen13updateLettersEv
+ov004 020CC90C _ZN14GameOverLetter6renderEv
+ov004 020CC9AC _ZN14GameOverScreen8onRenderEv
+ov004 020CCA3C _ZN14GameOverScreen9onDestroyEv
+ov004 020CCA44 _ZN14GameOverScreen8onCreateEv
+ov004 020CCAF4 _ZN14GameOverLetterD1Ev
+ov004 020CCAF8 _ZN14GameOverLetterC1Ev
+ov004 020CCB0C _ZN14GameOverScreenD0Ev
+ov004 020CCB58 _ZN14GameOverScreenD1Ev
+ov004 020CCB9C _ZN14GameOverScreenC1Ev  # made by the compiler
+ov004 020CCBF0 _ZN14GameOverScreen9constructEv
+ov004 020CCC18 _ZN14GameOverLetter12bounceSpeedsE
+ov004 020CCC28 _ZN14GameOverLetter15bounceGravitiesE
+ov004 020CCC38 _ZN14GameOverLetter6startYE
+ov004 020CCCC0 _ZN13GameOverScene7profileE
+ov004 020CCCC8 _ZTV13GameOverScene
+ov004 020CCD30 _ZN14GameOverScreen7profileE
+ov004 020CCD3C _ZN14GameOverLetter8picturesE  # the pictures are StageSpriteFiles.cpp's
+ov004 020CCD5C _ZTV14GameOverScreen
+ov004 020CCDC0 _ZN14GameOverLetter14stateFunctionsE

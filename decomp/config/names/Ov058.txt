@@ -1,0 +1,4 @@
+# The Spike Bass and what sends it: MODULE ADDRESS NAME  # how it is known
+ov058 02173184 _ZN9SpikeBass9constructEv  # in the profile
+ov058 02173424 _ZN16SpikeBassSpawner5spawnERK6Player  # the reference has it without the player
+ov058 02173600 _ZN16SpikeBassSpawner9constructEv

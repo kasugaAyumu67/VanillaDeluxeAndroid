@@ -1,0 +1,60 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov035 02141E80 _ZN7SkeeterD1Ev  # object 0x51: its files are bomb_menbo_* (amenbo: a water strider); its table
+ov035 02141EF0 _ZN7SkeeterD0Ev
+ov035 02141F68 _ZN7Skeeter10onBlockHitEv  # in its table, as the other virtual ones
+ov035 02141F6C _ZN7Skeeter10skipRenderEv
+ov035 02141FE8 _ZN7Skeeter14onBlueShellHitEv
+ov035 021420CC _ZN7Skeeter9onMegaHitEv
+ov035 02142188 _ZN7Skeeter12onMegaKickedEv
+ov035 021421A4 _ZN7Skeeter12onStarmanHitEv
+ov035 02142288 _ZN7Skeeter11onEntityHitEv
+ov035 02142304 _ZN7Skeeter13onFireballHitEv
+ov035 021423AC _ZN7Skeeter9onStompedEv
+ov035 02142420 _ZN7Skeeter12damagePlayerER14ActiveColliderR6Player
+ov035 021424C4 _ZN7Skeeter13loadResourcesEv  # in its profile
+ov035 021424FC _ZN7Skeeter10findPlayerEPlS0_
+ov035 02142568 _ZN7Skeeter11attackStateEv  # the states: what they do
+ov035 021427B8 _ZN7Skeeter9turnStateEv
+ov035 02142944 _ZN7Skeeter10skateStateEv
+ov035 02142C08 _ZN7Skeeter10updateMainEv
+ov035 02142C74 _ZN7Skeeter8onRenderEv
+ov035 02142DB4 _ZN7Skeeter18onCleanupResourcesEv
+ov035 02142DD0 _ZN7Skeeter9onDestroyEv
+ov035 02142DD8 _ZN7Skeeter18onPrepareResourcesEv
+ov035 02142E30 _ZN7Skeeter8onCreateEv
+ov035 02142FBC _ZN7Skeeter11updateStateEv
+ov035 02142FF8 _ZN7Skeeter11switchStateEMS_FbvE
+ov035 02143094 _ZN7Skeeter9constructEv
+ov035 021430D8 _ZN11SkeeterBombD1Ev  # object 0x7A: its files are bakudan (bomb), and the Skeeter makes it; its table
+ov035 02143150 _ZN11SkeeterBombD0Ev
+ov035 021431D0 _ZN11SkeeterBomb9onDestroyEv
+ov035 021431D8 _ZN11SkeeterBomb18onCleanupResourcesEv
+ov035 021431E8 _ZN11SkeeterBomb8onRenderEv
+ov035 021432D0 _ZN11SkeeterBomb9preRenderEv
+ov035 021432EC _ZN11SkeeterBomb10updateMainEv
+ov035 0214332C _ZN11SkeeterBomb8onCreateEv
+ov035 02143428 _ZN11SkeeterBomb5burstEv
+ov035 02143484 _ZN11SkeeterBomb8slowDownEv
+ov035 021434AC _ZN11SkeeterBomb9fallStateEPv
+ov035 02143678 _ZN11SkeeterBomb11updateStateEPv
+ov035 021436B4 _ZN11SkeeterBomb11switchStateEMS_FbPvES0_
+ov035 021437A0 _ZN11SkeeterBomb14updateDefeatedEv
+ov035 0214380C _ZN11SkeeterBomb6defeatElllh
+ov035 02143818 _ZN11SkeeterBomb10onBlockHitEv
+ov035 02143840 _ZN11SkeeterBomb9onStompedEv
+ov035 02143860 _ZN11SkeeterBomb12damagePlayerER14ActiveColliderR6Player
+ov035 021438D8 _ZN11SkeeterBomb15entityCollisionER14ActiveColliderR10StageActor
+ov035 021438DC _ZN11SkeeterBomb18onPrepareResourcesEv
+ov035 0214397C _ZN11SkeeterBomb13loadResourcesEv
+ov035 021439BC _ZN11SkeeterBomb9constructEv
+ov035 02143A00 _ZN7Skeeter11velocitiesXE  # the tables: what the functions do with them
+ov035 02143A08 _ZN7Skeeter15fastVelocitiesXE
+ov035 02143A10 _ZN7Skeeter10sideSensorE
+ov035 02143A1C _ZN7Skeeter8acConfigE
+ov035 02143A38 _ZN11SkeeterBomb12bottomSensorE
+ov035 02143A48 _ZN11SkeeterBomb8acConfigE
+ov035 02143AF0 _ZN7Skeeter7profileE
+ov035 02143AFC _ZTV7Skeeter
+ov035 02143C18 _ZN11SkeeterBomb7profileE
+ov035 02143C24 _ZTV11SkeeterBomb
+ov000 020CA294 _ZN5Stage13exclusiveFlagE  # a Skeeter that attacks sets it and the others wait; VolcanoEruption goes when it is set

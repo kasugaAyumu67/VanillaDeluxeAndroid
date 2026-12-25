@@ -1,0 +1,242 @@
+ov000 020C0FA0 _ZN11OptionsMenu6renderEv                      # draws the layout UI_O_menu_option_d
+ov000 020C14E0 _ZN11OptionsMenu10restoreMapEv                 # called by the world map's scene
+ov000 020C153C _ZN11OptionsMenu12restoreStageEv
+ov000 020C15E8 _ZN11OptionsMenu4loadEv
+ov000 020C164C _ZN11OptionsMenu10slideHUDInEv
+ov000 020C1708 _ZN11OptionsMenu8slideOutEv
+ov000 020C17E4 _ZN11OptionsMenu4waitEv
+ov000 020C1850 _ZN11OptionsMenu9releaseOKEv
+ov000 020C189C _ZN11OptionsMenu7pressOKEv
+ov000 020C18F0 _ZN11OptionsMenu6updateEv
+ov000 020C1CD4 _ZN11OptionsMenu7slideInEv
+ov000 020C1DAC _ZN11OptionsMenu11slideHUDOutEv
+ov000 020C1F14 _ZN11OptionsMenu4openEv                        # called by the pause menu and by the world map
+ov000 020CA210 _ZN11OptionsMenu13arrowPicturesE
+ov000 020CA218 _ZN11OptionsMenu13groupPicturesE
+ov000 020CA220 _ZN11OptionsMenu14actionPicturesE
+ov000 020CA228 _ZN11OptionsMenu12groupObjectsE
+ov000 020CA230 _ZN11OptionsMenu17soundArrowObjectsE
+ov000 020CA238 _ZN11OptionsMenu20controlsArrowObjectsE
+ov000 020CA240 _ZN11OptionsMenu12soundObjectsE
+ov000 020CA24C _ZN11OptionsMenu13soundPicturesE
+ov000 020CA258 _ZN11OptionsMenu13actionObjectsE
+ov000 020CC2B4 _ZN11OptionsMenu10slideTimerE
+ov000 020CC2B8 _ZN11OptionsMenu3rowE
+ov000 020CC2BC _ZN11OptionsMenu7okTimerE
+ov000 020CC2C0 _ZN11OptionsMenu4stepE
+ov000 020CC2C4 _ZN11OptionsMenu4hudXE
+ov000 020CC2C8 _ZN11OptionsMenu5menuXE
+ov000 020CC2CC _ZN11OptionsMenu7okDepthE
+ov000 020CC2D0 _ZN11OptionsMenu9soundModeE
+ov000 020CC2D4 _ZN11OptionsMenu8controlsE
+ov000 020CC2D8 _ZN11OptionsMenu3okYE
+ov000 020CC2DC _ZN11OptionsMenu9controlsXE
+ov054 0216E3AC _ZN11OptionsMenu16leftArrowPictureE            # the pictures: seen with the tiles of UI_O_menu_option_o_d
+ov054 0216E3BC _ZN11OptionsMenu17rightArrowPictureE
+ov054 0216E3CC _ZN11OptionsMenu17soundLabelPictureE
+ov054 0216E3EC _ZN11OptionsMenu11jumpPictureE
+ov054 0216E40C _ZN11OptionsMenu14buttonsPictureE
+ov054 0216E42C _ZN11OptionsMenu11dashPictureE
+ov054 0216E44C _ZN11OptionsMenu13groupBPictureE
+ov054 0216E474 _ZN11OptionsMenu13groupXPictureE
+ov054 0216E49C _ZN11OptionsMenu20controlsLabelPictureE
+ov054 0216E4CC _ZN11OptionsMenu9okPictureE
+ov054 0216E504 _ZN11OptionsMenu17headphonesPictureE
+ov054 0216E544 _ZN11OptionsMenu13stereoPictureE
+ov054 0216E584 _ZN11OptionsMenu15surroundPictureE
+ov054 0216E5C4 _ZN11OptionsMenu17soundPanelPictureE
+ov054 0216E674 _ZN11OptionsMenu20controlsPanelPictureE
+
+ov000 020BD0FC _ZN12BottomScreen13renderOptionsEl
+ov000 020BD108 _ZN12BottomScreen10restoreHUDEl
+ov000 020BD130 _ZN12BottomScreen13updateOptionsEl
+ov000 020BD158 _ZN12BottomScreen11loadOptionsEl
+ov000 020BD180 _ZN12BottomScreen7slideInEl
+ov000 020BD1C0 _ZN12BottomScreen8slideOutEl
+ov000 020BD240 _ZN12BottomScreen15showMapGraphicsEv           # files UI_O_1P_course_select_d
+ov000 020BD2E0 _ZN12BottomScreen19showOptionsGraphicsEv       # files UI_O_menu_option_d
+ov000 020BD364 _ZN12BottomScreen17showStageGraphicsEv         # files UI_O_1P_game_in_d
+ov000 020BD3E8 _ZN12BottomScreen15loadMapGraphicsEv
+ov000 020BD474 _ZN12BottomScreen19loadOptionsGraphicsEv
+ov000 020BD504 _ZN12BottomScreen17loadStageGraphicsEv
+ov000 020BD594 _ZN12BottomScreen10loadForMapEv                # called by the world map's onCreate()
+ov000 020BD5AC _ZN12BottomScreen12loadForStageEv
+ov000 020BD5C4 _ZN12BottomScreen19loadSwappedPalettesEv       # file ..._game_in_o_ud_TEN, used while the screens are swapped
+ov000 020BD604 _ZN12BottomScreen16loadMenuPicturesEv          # files menu_common_o_d; called by the title's scene and by Mario vs. Luigi's
+ov000 020BD63C _ZN12BottomScreen18loadMenuBackgroundEv        # files menu_common_b_d
+ov000 020BD6A4 _ZN12BottomScreen9renderHUDEl
+ov000 020BD6B4 _ZN12BottomScreen6renderEv
+ov000 020BD870 _ZN12BottomScreen9updateHUDEl
+ov000 020BD8B0 _ZN12BottomScreen6updateEv
+ov000 020BDAEC _ZN12BottomScreen9createHUDEl
+ov000 020BDAFC _ZN12BottomScreen6createEv
+ov000 020BDC78 _ZN12BottomScreenD0Ev
+ov000 020BDCA4 _ZN12BottomScreenD1Ev
+ov000 020BDCC8 _ZN12BottomScreenC1Ev
+ov000 020C9FB4 _ZTV12BottomScreen
+ov000 020CBFC8 _ZN12BottomScreen9tilesSizeE
+ov000 020CBFCC _ZN12BottomScreen16optionsTilesSizeE
+ov000 020CBFD0 _ZN12BottomScreen19optionsPalettesSizeE
+ov000 020CBFD4 _ZN12BottomScreen5tilesE
+ov000 020CBFD8 _ZN12BottomScreen15optionsPalettesE
+ov000 020CBFDC _ZN12BottomScreen8palettesE
+ov000 020CBFE0 _ZN12BottomScreen12palettesSizeE
+ov000 020CBFE8 _ZN12BottomScreen15swappedPalettesE
+ov000 020CBFEC _ZN12BottomScreen19swappedPalettesSizeE
+ov000 020CBFF0 _ZN12BottomScreen12optionsTilesE
+ov000 020CC004 _ZN12BottomScreen5pagesE
+
+ov000 020BDCEC _ZN8StageHUD13updateBigStarEv
+ov000 020BDE28 _ZN8StageHUD12resetBigStarEv
+ov000 020BDE4C _ZN8StageHUD14updateFlagFallEv
+ov000 020BDEE8 _ZN8StageHUD16updateGhostHouseEv
+ov000 020BE084 _ZN8StageHUD16loadItemPalettesEv
+ov000 020BE144 _ZN8StageHUD10canUseItemEl
+ov000 020BE234 _ZN8StageHUD9loadThemeEv                       # files d_2d_UI_O_1P_game_in_kabe..._d_nsc
+ov000 020BE268 _ZN8StageHUD12sharpenThemeEv
+ov000 020BE2D4 _ZN8StageHUD11changeThemeEv
+ov000 020BE31C _ZN8StageHUD9blurThemeEv
+ov000 020BE378 _ZN8StageHUD11updateThemeEv
+ov000 020BE490 _ZN8StageHUD8getFlagXEv                        # CheckpointFlag::update() flies there
+ov000 020BE4CC _ZN8StageHUD12renderButtonEl
+ov000 020BE52C _ZN8StageHUD13renderBigStarEll
+ov000 020BE5AC _ZN8StageHUD12renderPlayerElll
+ov000 020BE674 _ZN8StageHUD20renderBattleProgressEll
+ov000 020BE7E8 _ZN8StageHUD12renderBattleEl
+ov000 020BE828 _ZN8StageHUD10renderItemEl
+ov000 020BEAC4 _ZN8StageHUD15renderStarCoinsEv
+ov000 020BEC0C _ZN8StageHUD11renderScoreEv
+ov000 020BEC60 _ZN8StageHUD11renderLivesEv
+ov000 020BECC4 _ZN8StageHUD14renderProgressEv
+ov000 020BEEF0 _ZN8StageHUD17renderStageNumberEv
+ov000 020BF0C8 _ZN8StageHUD18renderSinglePlayerEl
+ov000 020BF150 _ZN8StageHUD14giveCoinRewardEl                 # Game::addPlayerCoin() calls it in Mario vs. Luigi: an item, not a star
+ov000 020BF3CC _ZN8StageHUD13updateNumbersEl
+ov000 020BF50C _ZN8StageHUD10settleItemEl
+ov000 020BF530 _ZN8StageHUD9spawnItemEl
+ov000 020BF5F4 _ZN8StageHUD10letItemFlyEl
+ov000 020BF624 _ZN8StageHUD9readyItemEl
+ov000 020BF648 _ZN8StageHUD11releaseItemEl
+ov000 020BF668 _ZN8StageHUD8restItemEl
+ov000 020BF6E4 _ZN8StageHUD13showTouchHintEl
+ov000 020BF70C _ZN8StageHUD11advanceItemEl
+ov000 020BF734 _ZN8StageHUD17scaleSettlingItemEl
+ov000 020BF770 _ZN8StageHUD18scaleAppearingItemEl
+ov000 020BF7B8 _ZN8StageHUD14moveFlyingItemEl
+ov000 020BF828 _ZN8StageHUD14scaleReadyItemEl
+ov000 020BF850 _ZN8StageHUD17scaleReleasedItemEl
+ov000 020BF88C _ZN8StageHUD16scalePressedItemEl
+ov000 020BF8D8 _ZN8StageHUD16scaleRestingItemEl
+ov000 020BF958 _ZN8StageHUD10updateItemEl
+ov000 020BFC60 _ZN8StageHUD11countDigitsEm
+ov000 020BFC90 _ZN8StageHUD8toDigitsEm
+ov000 020BFD2C _ZN8StageHUD15renderMatchOverEl
+ov000 020BFD38 _ZN8StageHUD14renderNextGameEl
+ov000 020BFD60 _ZN8StageHUD14renderButtonUpEl
+ov000 020BFD88 _ZN8StageHUD16renderButtonDownEl
+ov000 020BFDB0 _ZN8StageHUD19renderButtonWaitingEl
+ov000 020BFDD8 _ZN8StageHUD18renderButtonComingEl
+ov000 020BFE00 _ZN8StageHUD17renderSlidingAwayEl
+ov000 020BFE5C _ZN8StageHUD13renderPlayingEl
+ov000 020BFE9C _ZN8StageHUD6renderEl
+ov000 020BFFDC _ZN8StageHUD8giveItemElh                       # the player's and the item's code in ov010 call it
+ov000 020C0088 _ZN8StageHUD15updateMatchOverEl
+ov000 020C00F0 _ZN8StageHUD14updateNextGameEl
+ov000 020C0140 _ZN8StageHUD14updateButtonUpEl
+ov000 020C0194 _ZN8StageHUD16updateButtonDownEl
+ov000 020C01F4 _ZN8StageHUD19updateButtonWaitingEl
+ov000 020C02D0 _ZN8StageHUD18updateButtonComingEl
+ov000 020C031C _ZN8StageHUD17updateSlidingAwayEl
+ov000 020C03C8 _ZN8StageHUD13updatePlayingEl
+ov000 020C07E4 _ZN8StageHUD6updateEl
+ov000 020C090C _ZN8StageHUD6createEl
+ov000 020C0E18 _ZN8StageHUDD0Ev
+ov000 020C0E88 _ZN8StageHUDD1Ev
+ov000 020C0EF0 _ZN8StageHUDC1Ev
+ov000 020CA124 _ZTV8StageHUD
+ov000 020C2D68 _ZN8StageHUD11windowTilesE
+ov000 020C2D70 _ZN8StageHUD13itemObjectIDsE
+ov000 020C2D7C _ZN8StageHUD15rewardObjectIDsE
+ov000 020C2D88 _ZN8StageHUD16flagBounceSpeedsE
+ov000 020C2D94 _ZN8StageHUD10themeFilesE
+ov000 020C2DA8 _ZN8StageHUD17itemSpawnSettingsE
+ov000 020C2DBC _ZN8StageHUD14rewardSettingsE
+ov000 020C2DD4 _ZN8StageHUD11evenChancesE
+ov000 020C2DEC _ZN8StageHUD11lightColorsE
+ov000 020C2E08 _ZN8StageHUD13aheadChances3E
+ov000 020C2E38 _ZN8StageHUD14behindChances3E
+ov000 020C2E68 _ZN8StageHUD13aheadChances5E
+ov000 020C2EB0 _ZN8StageHUD14aheadChances10E
+ov000 020C2EF8 _ZN8StageHUD14behindChances5E
+ov000 020C2F40 _ZN8StageHUD15behindChances10E
+ov000 020C2F88 _ZN8StageHUD12starCoinBeatE
+ov000 020C9FE4 _ZN8StageHUD13framePicturesE
+ov000 020CA00C _ZN8StageHUD13livesPicturesE
+ov000 020CA01C _ZN8StageHUD12frameObjectsE
+ov000 020CA05C _ZN8StageHUD18battleHeadPicturesE
+ov000 020CA104 _ZN8StageHUD12headPicturesE
+ov000 020CA134 _ZN8StageHUD11powersOfTenE
+ov000 020CA150 _ZN8StageHUD12itemPicturesE
+ov000 020CA180 _ZN8StageHUD11itemObjectsE
+ov000 020CA1B0 _ZN8StageHUD12nodePicturesE
+ov000 020CC0B4 _ZN8StageHUD5themeE                            # ov123 (a Toad house) sets it with bit 7
+ov000 020CC0B8 _ZN8StageHUD12newStarCoinsE                    # the star coins in ov054 set the bits
+ov000 020CC0D0 _ZN8StageHUD10itemAnglesE
+ov000 020CC0D4 _ZN8StageHUD11flagArrivesE                     # Checkpoint::onDestroy() sets it
+ov000 020CC0D8 _ZN8StageHUD11itemOffsetYE
+ov000 020CC0E0 _ZN8StageHUD10itemStatesE
+ov000 020CC0E8 _ZN8StageHUD10itemTimersE
+ov000 020CC0F0 _ZN8StageHUD12lastProgressE
+ov000 020CC14C _ZN8StageHUD10itemScalesE
+ov000 020CC164 _ZN8StageHUD17restingItemScalesE
+
+ov054 0216F134 _ZN13StagePictures12miniMushroomE              # the pictures: seen with the tiles of UI_O_1P_game_in_d
+ov054 0216F13C _ZN13StagePictures8starCoinE
+ov054 0216F144 _ZN13StagePictures13superMushroomE
+ov054 0216F14C _ZN13StagePictures9blueShellE
+ov054 0216F154 _ZN13StagePictures10fireFlowerE
+ov054 0216F15C _ZN13StagePictures12megaMushroomE
+ov054 0216F164 _ZN13StagePictures14checkpointFlagE
+ov054 0216F174 _ZN13StagePictures10ghostHouseE
+ov054 0216F184 _ZN13StagePictures10warpCannonE
+ov054 0216F194 _ZN13StagePictures5towerE
+ov054 0216F1C4 _ZN13StagePictures9challengeE
+ov054 0216F214 _ZN13StagePictures7letterAE
+ov054 0216F224 _ZN13StagePictures3twoE
+ov054 0216F244 _ZN13StagePictures8fortressE
+ov054 0216F264 _ZN13StagePictures4fourE
+ov054 0216F274 _ZN13StagePictures3sixE
+ov054 0216F284 _ZN13StagePictures11unknownNodeE
+ov054 0216F294 _ZN13StagePictures7letterBE
+ov054 0216F2A4 _ZN13StagePictures5sevenE
+ov054 0216F2B4 _ZN13StagePictures5eightE
+ov054 0216F2C4 _ZN13StagePictures6noItemE
+ov054 0216F2D4 _ZN13StagePictures6castleE
+ov054 0216F2E4 _ZN13StagePictures4fiveE
+ov054 0216F2F4 _ZN13StagePictures4pipeE
+ov054 0216F304 _ZN13StagePictures5threeE
+ov054 0216F314 _ZN13StagePictures7letterCE
+ov054 0216F324 _ZN13StagePictures3oneE
+ov054 0216F354 _ZN13StagePictures5worldE
+ov054 0216F374 _ZN13StagePictures5frameE
+ov054 0216F394 _ZN13StagePictures6tower2E
+ov054 0216F3B4 _ZN13StagePictures5touchE
+ov054 0216F3D4 _ZN13StagePictures9marioHeadE
+ov054 0216F3FC _ZN13StagePictures9luigiHeadE
+ov054 0216F424 _ZN13StagePictures10marioLivesE
+ov054 0216F474 _ZN13StagePictures10luigiLivesE
+ov054 0216F4C4 _ZN13StagePictures5scoreE
+ov054 0216F554 _ZN13StagePictures6digitsE
+
+ov052 0215C29C _ZN14BattlePictures10fireFlowerE               # the pictures: seen with the tiles of UI_O_2P_game_in_d
+ov052 0215C2A4 _ZN14BattlePictures12miniMushroomE
+ov052 0215C2AC _ZN14BattlePictures4starE
+ov052 0215C2B4 _ZN14BattlePictures13superMushroomE
+ov052 0215C2BC _ZN14BattlePictures12megaMushroomE
+ov052 0215C2C4 _ZN14BattlePictures9blueShellE
+ov052 0215C2CC _ZN14BattlePictures6noItemE
+ov052 0215C2DC _ZN14BattlePictures5frameE
+ov052 0215C2FC _ZN14BattlePictures5touchE
+ov052 0215C31C _ZN14BattlePictures9luigiHeadE
+ov052 0215C344 _ZN14BattlePictures9marioHeadE
+ov052 0215C36C _ZN14BattlePictures6buttonE

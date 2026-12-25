@@ -1,0 +1,3 @@
+ov022 0213C45C _ZN16PipeEnemySpawner13loadResourcesEv  # the names config/symbols.txt doesn't have
+ov022 0213C490 _ZN16PipeEnemySpawner9constructEv
+ov022 0213C4E8 _ZN16PipeEnemySpawner14goombaOffsetsYE

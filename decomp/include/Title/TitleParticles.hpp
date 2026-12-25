@@ -1,0 +1,18 @@
+#pragma once
+
+// The particles of the title screen's demo, by their number in the file of the cutscenes.
+enum TitleParticle {
+    PARTICLE_TITLE_CASTLE_SMOKE,
+    PARTICLE_TITLE_CLOUD_1,             // the thundercloud is nothing but these two
+    PARTICLE_TITLE_CLOUD_2,
+    PARTICLE_TITLE_LANDING,
+    PARTICLE_TITLE_HIT_GLOW,
+    PARTICLE_TITLE_HIT_STAR,
+    PARTICLE_TITLE_BRAKE_DUST,
+    PARTICLE_TITLE_RUN_DUST,
+    PARTICLE_TITLE_LIGHTNING_GLOW,
+    PARTICLE_TITLE_LIGHTNING_BOLT,
+    PARTICLE_TITLE_LIGHTNING_FLASH,
+    PARTICLE_TITLE_LIGHTNING_SPARKS,
+    PARTICLE_TITLE_LIGHTNING_SMOKE
+};

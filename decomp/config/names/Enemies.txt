@@ -1,0 +1,98 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov010 02121784 _ZN11KoopaTroopa15defaultAcConfigE              # the reference's has a typo
+ov010 020DE770 _ZN11KoopaTroopa12checkDamagedER6Player         # hands its parameter to dealDamage()'s player
+ov010 020DFE60 _ZN11KoopaTroopa12flyTurnStateEv                # a state: ends with the state before it
+ov010 020E0638 _ZN15KoopaParatroopa9constructEv                # in the object's profile
+ov010 020E0668 _ZN11KoopaTroopa9constructEv
+ov011 0212F018 _ZN11KoopaTroopa10animationsE                   # what its states give OAM::Anim::init()
+ov000 020C1F3C _ZN11StageEntity18groundPoundedSpeedE           # a shell's, by direction; Koopas, Bob-ombs and another enemy
+ov000 020C1FA8 _ZN11StageEntity17shellBottomSensorE            # in shellKicked() of the same ones
+ov010 020E2448 _ZN6Goomba11updateStateEPv                      # hands its parameter to the state
+ov010 020E257C _ZN10MiniGoomba9constructEv                     # in the object's profile, like the next two
+ov010 020E25B8 _ZN10Paragoomba9constructEv
+ov010 020E25F4 _ZN6Goomba9constructEv
+ov011 0212F2BC _ZN6Goomba8picturesE                            # onRender(): a picture for each spriteFrameID, 14 further with wings
+ov010 02121870 _ZN13AnimatedTiles14brickDurationsE              # frames, in update()
+ov010 02121874 _ZN13AnimatedTiles22questionBlockDurationsE
+ov011 0212ED10 _ZN8Fireball10animationsE                       # Fireball::create() and the trail's effect
+ov010 020E3D90 _ZN9Fireballs19spawnPlayerFireballEaRK4Vec3h    # its first parameter goes on to spawn()'s s8 as it is
+ov010 020E4DCC _ZN6Effect8initStarEv                           # in create()'s table, like the four below
+ov010 020E4EB8 _ZN6Effect9initShineEv
+ov010 020E5424 _ZN6Effect8initCardEv
+ov010 020E553C _ZN6Effect11initGlitterEv
+ov010 020E57C0 _ZN6Effect13initRedNumberEv
+ov010 021219AC _ZN6Effect16glitterDurationsE                   # updateGlitter()
+ov010 021219B4 _ZN6Effect18glitterFrameCountsE
+ov010 021219BC _ZN6Effect22droppedStarVelocitiesXE             # updateDroppedStar()
+ov010 021219C4 _ZN6Effect17redNumberPalettesE                  # updateRedNumber()
+ov010 021219CC _ZN6Effect20pipeShardVelocitiesXE               # initPipeShards()
+ov010 021219DC _ZN6Effect24volcanoDebrisVelocitiesXE           # initVolcanoDebris()
+ov010 021219EC _ZN6Effect10starPlacesE                         # updateStarCollect()
+ov010 02121A0C _ZN6Effect20volcanoDebrisOffsetsE               # initVolcanoDebris()
+ov010 02121A2C _ZN6Effect13glitterFramesE                      # updateGlitter()
+ov010 02121A54 _ZN6Effect20pipeShardVelocitiesYE               # initPipeShards()
+ov010 02121A94 _ZN6Effect15bigBrickPieces1E                    # by the table below
+ov010 02121B34 _ZN6Effect15bigBrickPieces2E
+ov010 02121BD4 _ZN6Effect12brickPieces1E
+ov010 02121C74 _ZN6Effect12brickPieces2E
+ov010 02126A14 _ZN6Effect11brickPiecesE                        # initBricks()
+ov011 0212EA58 _ZN6Effect17pipeShardPicturesE                  # the pictures: the kind's render function
+ov011 0212ED70 _ZN6Effect12starPicturesE
+ov011 0212EE5C _ZN6Effect13shinePicturesE
+ov011 0212EE74 _ZN6Effect17redNumberPicturesE
+ov011 0212F08C _ZN6Effect15glitterPicturesE
+ov011 0212F23C _ZN6Effect13brickPicturesE
+ov052 0215C4A8 _ZN6Effect11cardPictureE
+ov054 0216FA18 _ZN6Effect21volcanoDebrisPicturesE
+ov054 0216FD50 _ZN6Effect14pointsPicturesE
+ov010 020E9120 _ZN10BlendColor12blendChannelERsss             # all three signed: it compares them so
+ov010 020E9258 _ZN14MultiCoinTimerD1Ev                        # object 0x13: a block with many coins asks it for the time left
+ov010 020E9284 _ZN14MultiCoinTimerD0Ev
+ov010 020E92B8 _ZN14MultiCoinTimer9onDestroyEv
+ov010 020E92C0 _ZN14MultiCoinTimer18onCleanupResourcesEv
+ov010 020E92C4 _ZN14MultiCoinTimer8onRenderEv
+ov010 020E92CC _ZN14MultiCoinTimer8onUpdateEv
+ov010 020E92E8 _ZN14MultiCoinTimer8onCreateEv
+ov010 020E9310 _ZN14MultiCoinTimer9constructEv
+ov010 02126B7C _ZN14MultiCoinTimer7profileE
+ov010 02126B88 _ZTV14MultiCoinTimer
+ov010 020E933C _ZN7Actor229constructEv
+ov010 020E9428 _ZN11WeighedLiftD0Ev                           # the base of object 0xB0: a lift that adds up where the players stand
+ov010 020E94CC _ZN11WeighedLiftD1Ev
+ov010 020E9568 _ZNK11WeighedLift13isAnyPlayerOnEv
+ov010 020E9598 _ZN11WeighedLift9onDestroyEv
+ov010 020E95CC _ZN11WeighedLift8onRenderEv
+ov010 020E9604 _ZN11WeighedLift10updateMainEv
+ov010 020E9620 _ZN11WeighedLift8onCreateEv
+ov010 020E9770 _ZN11WeighedLift10weighStateEPv
+ov010 020E980C _ZN11WeighedLift12updateWeightEv
+ov010 020E9890 _ZN11WeighedLift11updateStateEPv
+ov010 020E98CC _ZN11WeighedLift11switchStateEMS_FbPvES0_
+ov010 020E99B0 _ZN11WeighedLift6renderEv
+ov010 020E9A3C _ZN11WeighedLift18onPrepareResourcesEv
+ov010 02126D10 _ZTV11WeighedLift
+ov010 020E9A54 _ZN11BalanceLift13loadResourcesEv               # object 0xB0; ov106 (object 0xAC, the balance) calls it too
+ov010 020E9A74 _ZN11BalanceLiftD1Ev
+ov010 020E9B1C _ZN11BalanceLiftD0Ev
+ov010 020E9BCC _ZN11BalanceLift10startSwingEv
+ov010 020E9BFC _ZN11BalanceLift10updateMainEv
+ov010 020E9C24 _ZN11BalanceLift8onCreateEv
+ov010 020E9C8C _ZN11BalanceLift9fallStateEPv
+ov010 020E9D0C _ZN11BalanceLift9hangStateEPv
+ov010 020E9D28 _ZN11BalanceLift11updateSwingEv
+ov010 020E9D90 _ZN11BalanceLift10updateHangEPv
+ov010 020E9DCC _ZN11BalanceLift10switchHangEMS_FbPvES0_
+ov010 020E9EB0 _ZN11BalanceLift9constructEv
+ov010 02126E2C _ZN11BalanceLift7profileE
+ov010 02126E38 _ZTV11BalanceLift
+ov010 020E9F24 _ZNK17BalanceLiftHandle11getPositionEv          # ov106 has two of these, at 0x4A4 of object 0xAC
+ov010 020E9F38 _ZNK17BalanceLiftHandle10isPlayerOnEl
+ov010 020E9F50 _ZNK17BalanceLiftHandle13isAnyPlayerOnEv
+ov010 020E9F7C _ZN17BalanceLiftHandle4dropEv
+ov010 020E9FB0 _ZN17BalanceLiftHandle10startSwingEv
+ov010 020E9FD4 _ZN17BalanceLiftHandle4setYEl
+ov010 020E9FE4 _ZN17BalanceLiftHandle7destroyEv
+ov010 020EA008 _ZN17BalanceLiftHandle3setEP5Actor
+ov010 020E5AC4 _ZN6Effect6createEaRK4Vec3msam               # settingB is signed: how it is read here and in the handler
+ov010 020E653C _ZN7Effects5spawnEaRK4Vec3msam
+ov010 020E6764 _ZN13EffectHandler5spawnEaRK4Vec3msam

@@ -1,0 +1,44 @@
+# The Crowber (enemy/crow in the files) and what sends it: MODULE ADDRESS NAME  # how it is known
+ov038 02141E80 _ZN7CrowberD1Ev
+ov038 02141EF0 _ZN7CrowberD0Ev
+ov038 02141F68 _ZN7Crowber9onDestroyEv  # by its place in the table, like all virtual functions here
+ov038 02141F70 _ZN7Crowber18onCleanupResourcesEv
+ov038 02141F74 _ZN7Crowber8onRenderEv
+ov038 02142064 _ZN7Crowber13onGroundPoundEv
+ov038 021420D8 _ZN7Crowber9onStompedEv
+ov038 02142120 _ZN7Crowber6defeatElllh
+ov038 0214219C _ZN7Crowber12damagePlayerER14ActiveColliderR6Player
+ov038 02142244 _ZN7Crowber10updateMainEv
+ov038 02142264 _ZN7Crowber8onCreateEv
+ov038 02142388 _ZN7Crowber18onPrepareResourcesEv
+ov038 021423E0 _ZN7Crowber13loadResourcesEv  # in the profile
+ov038 02142414 _ZN7Crowber10leaveStateEv
+ov038 021425B4 _ZN7Crowber9riseStateEv
+ov038 0214270C _ZN7Crowber9diveStateEv
+ov038 021429CC _ZN7Crowber9turnStateEv
+ov038 02142C00 _ZN7Crowber13approachStateEv
+ov038 02142D28 _ZN7Crowber11updateStateEv
+ov038 02142D64 _ZN7Crowber11switchStateEMS_FbvE
+ov038 02142E10 _ZN7Crowber9constructEv
+ov038 021432CC _ZN7Crowber10rotationsYE
+ov038 021432D0 _ZN7Crowber15riseVelocitiesXE
+ov038 021432D8 _ZN7Crowber19approachVelocitiesXE
+ov038 021432E0 _ZN7Crowber14turnVelocitiesE
+ov038 021432E8 _ZN7Crowber15diveVelocitiesYE
+ov038 021432F8 _ZN7Crowber14diveTurnSpeedsE
+ov038 02143308 _ZN7Crowber10diveSpeedsE
+ov038 02143318 _ZN7Crowber8acConfigE
+ov038 02143368 _ZN7Crowber7profileE
+ov038 02143374 _ZTV7Crowber
+ov038 02142E54 _ZN14CrowberSpawnerD1Ev
+ov038 02142EB0 _ZN14CrowberSpawnerD0Ev
+ov038 02142F14 _ZN14CrowberSpawner8onUpdateEv
+ov038 02142F2C _ZN14CrowberSpawner8onCreateEv
+ov038 02142F6C _ZN14CrowberSpawner9mainStateEv
+ov038 021430A4 _ZN14CrowberSpawner5spawnERK6Player
+ov038 02143190 _ZN14CrowberSpawner11updateStateEv
+ov038 021431C4 _ZN14CrowberSpawner11switchStateEMS_FbvE
+ov038 02143284 _ZN14CrowberSpawner13loadResourcesEv
+ov038 0214329C _ZN14CrowberSpawner9constructEv
+ov038 02143490 _ZN14CrowberSpawner7profileE
+ov038 0214349C _ZTV14CrowberSpawner

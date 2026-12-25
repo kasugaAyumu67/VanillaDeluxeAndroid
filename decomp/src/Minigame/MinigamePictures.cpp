@@ -1,0 +1,3355 @@
+#include "Graphics/SpriteList.hpp"
+#include "Minigame/MenuSprites.hpp"
+
+static GXOamAttr menuSprite54[] = {
+    LAST_SPRITE(-32, -24, SPRITE_64X32, 115, 0)
+};
+
+static GXOamAttr menuSprite8[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 74, 0)
+};
+
+static GXOamAttr menuSprite19[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 85, 0)
+};
+
+static GXOamAttr menuSprite9[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 75, 0)
+};
+
+static GXOamAttr menuSprite14[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 80, 0)
+};
+
+static GXOamAttr menuSprite17[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 83, 0)
+};
+
+static GXOamAttr menuSprite20[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 86, 0)
+};
+
+static GXOamAttr menuSprite21[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 87, 0)
+};
+
+static GXOamAttr menuSprite41[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 87, 3)
+};
+
+static GXOamAttr menuSprite5[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 71, 0)
+};
+
+static GXOamAttr menuSprite30[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 76, 3)
+};
+
+static GXOamAttr menuSprite12[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 78, 0)
+};
+
+static GXOamAttr menuSprite22[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 88, 0)
+};
+
+static GXOamAttr menuSprite52[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 110, 0)
+};
+
+static GXOamAttr menuSprite13[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 79, 0)
+};
+
+static GXOamAttr menuSprite25[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 71, 3)
+};
+
+static GXOamAttr menuSprite6[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 72, 0)
+};
+
+static GXOamAttr menuSprite46[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X8, 92, 0)
+};
+
+static GXOamAttr menuSprite42[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 88, 3)
+};
+
+static GXOamAttr menuSprite39[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 85, 3)
+};
+
+static GXOamAttr menuSprite27[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 73, 3)
+};
+
+static GXOamAttr menuSprite23[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 89, 0)
+};
+
+static GXOamAttr menuSprite43[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 89, 3)
+};
+
+static GXOamAttr menuSprite36[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 82, 3)
+};
+
+static GXOamAttr menuSprite228[] = {
+    LAST_SPRITE(-16, -10, SPRITE_32X16, 962, 3)
+};
+
+static GXOamAttr menuSprite18[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 84, 0)
+};
+
+static GXOamAttr menuSprite33[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 79, 3)
+};
+
+static GXOamAttr menuSprite10[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 76, 0)
+};
+
+static GXOamAttr menuSprite15[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 81, 0)
+};
+
+static GXOamAttr menuSprite227[] = {
+    LAST_SPRITE(-16, -10, SPRITE_32X16, 960, 3)
+};
+
+static GXOamAttr menuSprite44[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 90, 3)
+};
+
+static GXOamAttr menuSprite34[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 80, 3)
+};
+
+static GXOamAttr menuSprite226[] = {
+    LAST_SPRITE(-16, -10, SPRITE_32X16, 958, 3)
+};
+
+static GXOamAttr menuSprite53[] = {
+    LAST_SPRITE(-16, -16, SPRITE_32X32, 111, 0)
+};
+
+static GXOamAttr menuSprite40[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 86, 3)
+};
+
+static GXOamAttr menuSprite32[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 78, 3)
+};
+
+static GXOamAttr menuSprite26[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 72, 3)
+};
+
+static GXOamAttr menuSprite11[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 77, 0)
+};
+
+static GXOamAttr menuSprite16[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 82, 0)
+};
+
+static GXOamAttr menuSprite24[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 90, 0)
+};
+
+static GXOamAttr menuSprite48[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 94, 0)
+};
+
+static GXOamAttr menuSprite61[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 161, 0)
+};
+
+static GXOamAttr menuSprite45[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X8, 91, 0)
+};
+
+static GXOamAttr menuSprite28[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 74, 3)
+};
+
+static GXOamAttr menuSprite225[] = {
+    LAST_SPRITE(-16, -10, SPRITE_32X16, 956, 3)
+};
+
+static GXOamAttr menuSprite31[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 77, 3)
+};
+
+static GXOamAttr menuSprite29[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 75, 3)
+};
+
+static GXOamAttr menuSprite35[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 81, 3)
+};
+
+static GXOamAttr menuSprite38[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 84, 3)
+};
+
+static GXOamAttr menuSprite47[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 93, 3)
+};
+
+static GXOamAttr menuSprite7[] = {
+    LAST_SPRITE(0, -8, SPRITE_8X16, 73, 0)
+};
+
+static GXOamAttr menuSprite37[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 83, 3)
+};
+
+static GXOamAttr menuSprite72[] = {
+    SPRITE(-14, -12, SPRITE_32X32, 199, 2),
+    LAST_SPRITE(-13, -11, SPRITE_32X32, 199, 5)
+};
+
+static GXOamAttr menuSprite158[] = {
+    SPRITE(-16, -14, SPRITE_32X32, 199, 2),
+    LAST_SPRITE(-13, -11, SPRITE_32X32, 199, 14)
+};
+
+static GXOamAttr menuSprite56[] = {
+    SPRITE(-32, -8, SPRITE_32X16, 127, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 129, 0)
+};
+
+static GXOamAttr menuSprite76[] = {
+    SPRITE(-20, -10, SPRITE_32X32 | SPRITE_FLIP_H, 203, 4),
+    LAST_SPRITE(-7, -9, SPRITE_32X32, 207, 3)
+};
+
+static GXOamAttr menuSprite73[] = {
+    SPRITE(-10, -12, SPRITE_32X32, 203, 3),
+    LAST_SPRITE(-7, -9, SPRITE_32X32, 207, 3)
+};
+
+static GXOamAttr menuSprite75[] = {
+    SPRITE(-22, -12, SPRITE_32X32 | SPRITE_FLIP_H, 203, 3),
+    LAST_SPRITE(-7, -9, SPRITE_32X32, 207, 3)
+};
+
+static GXOamAttr menuSprite74[] = {
+    SPRITE(-8, -10, SPRITE_32X32, 203, 4),
+    LAST_SPRITE(-7, -9, SPRITE_32X32, 207, 3)
+};
+
+static GXOamAttr menuSprite55[] = {
+    SPRITE(-32, -8, SPRITE_32X16, 123, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 125, 0)
+};
+
+static GXOamAttr menuSprite57[] = {
+    SPRITE(-32, -8, SPRITE_32X16, 131, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 133, 0)
+};
+
+static GXOamAttr menuSprite49[] = {
+    SPRITE(-5, 6, SPRITE_16X16, 95, 0),
+    LAST_SPRITE(-16, -16, SPRITE_32X32, 96, 0)
+};
+
+static GXOamAttr menuSprite230[] = {
+    SPRITE(-8, -16, SPRITE_16X16, 978, 1),
+    LAST_SPRITE(-8, 0, SPRITE_16X8, 979, 1)
+};
+
+static GXOamAttr menuSprite71[] = {
+    SPRITE(-16, -14, SPRITE_32X32, 199, 1),
+    LAST_SPRITE(-13, -11, SPRITE_32X32, 199, 5)
+};
+
+static GXOamAttr menuSprite159[] = {
+    SPRITE(-14, -12, SPRITE_32X32, 199, 2),
+    LAST_SPRITE(-13, -11, SPRITE_32X32, 199, 14)
+};
+
+static GXOamAttr menuSprite50[] = {
+    SPRITE(-7, 4, SPRITE_16X16, 95, 0),
+    LAST_SPRITE(-16, -16, SPRITE_32X32, 100, 0)
+};
+
+static GXOamAttr menuSprite220[] = {
+    SPRITE(-40, -8, SPRITE_32X16, 226, 0),
+    SPRITE(-8, -8, SPRITE_32X16, 228, 0),
+    LAST_SPRITE(24, -8, SPRITE_16X16, 230, 0)
+};
+
+static GXOamAttr menuSprite221[] = {
+    SPRITE(-40, -8, SPRITE_32X16, 241, 0),
+    SPRITE(-8, -8, SPRITE_32X16, 243, 0),
+    LAST_SPRITE(24, -8, SPRITE_16X16, 245, 0)
+};
+
+static GXOamAttr menuSprite222[] = {
+    SPRITE(-40, -8, SPRITE_32X16, 256, 0),
+    SPRITE(-8, -8, SPRITE_32X16, 258, 0),
+    LAST_SPRITE(24, -8, SPRITE_16X16, 260, 0)
+};
+
+static GXOamAttr menuSprite223[] = {
+    SPRITE(-96, -16, SPRITE_64X32, 908, 0),
+    SPRITE(-32, -16, SPRITE_64X32, 916, 0),
+    LAST_SPRITE(32, -16, SPRITE_64X32, 924, 0)
+};
+
+static GXOamAttr menuSprite224[] = {
+    SPRITE(-96, -16, SPRITE_64X32, 932, 0),
+    SPRITE(-32, -16, SPRITE_64X32, 940, 0),
+    LAST_SPRITE(32, -16, SPRITE_64X32, 948, 0)
+};
+
+static GXOamAttr menuSprite58[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 135, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 137, 0),
+    LAST_SPRITE(16, -8, SPRITE_32X16, 139, 0)
+};
+
+static GXOamAttr menuSprite63[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 168, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 170, 0),
+    LAST_SPRITE(16, -8, SPRITE_32X16, 172, 0)
+};
+
+static GXOamAttr menuSprite62[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 162, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 164, 0),
+    LAST_SPRITE(16, -8, SPRITE_32X16, 166, 0)
+};
+
+static GXOamAttr menuSprite219[] = {
+    SPRITE(-40, -8, SPRITE_32X16, 211, 0),
+    SPRITE(-8, -8, SPRITE_32X16, 213, 0),
+    LAST_SPRITE(24, -8, SPRITE_16X16, 215, 0)
+};
+
+static GXOamAttr menuSprite68[] = {
+    SPRITE(5, 5, SPRITE_32X32 | SPRITE_FLIP_H | SPRITE_FLIP_V, 195, 1),
+    SPRITE(-37, 5, SPRITE_32X32 | SPRITE_FLIP_V, 195, 1),
+    SPRITE(5, -37, SPRITE_32X32 | SPRITE_FLIP_H, 195, 1),
+    LAST_SPRITE(-37, -37, SPRITE_32X32, 195, 1)
+};
+
+static GXOamAttr menuSprite156[] = {
+    SPRITE(-48, -16, SPRITE_64X32, 792, 0),
+    SPRITE(16, -16, SPRITE_32X32, 800, 0),
+    SPRITE(-45, -13, SPRITE_64X32, 792, 5),
+    LAST_SPRITE(19, -13, SPRITE_32X32, 800, 5)
+};
+
+static GXOamAttr menuSprite151[] = {
+    SPRITE(0, -8, SPRITE_32X16, 743, 0),
+    SPRITE(32, -8, SPRITE_32X16, 745, 0),
+    SPRITE(-56, -8, SPRITE_32X16, 747, 3),
+    LAST_SPRITE(-24, -8, SPRITE_32X16, 749, 3)
+};
+
+static GXOamAttr menuSprite69[] = {
+    SPRITE(3, 3, SPRITE_32X32 | SPRITE_FLIP_H | SPRITE_FLIP_V, 195, 1),
+    SPRITE(-35, 3, SPRITE_32X32 | SPRITE_FLIP_V, 195, 1),
+    SPRITE(3, -35, SPRITE_32X32 | SPRITE_FLIP_H, 195, 1),
+    LAST_SPRITE(-35, -35, SPRITE_32X32, 195, 1)
+};
+
+static GXOamAttr menuSprite70[] = {
+    SPRITE(0, 0, SPRITE_32X32 | SPRITE_FLIP_H | SPRITE_FLIP_V, 195, 1),
+    SPRITE(-32, 0, SPRITE_32X32 | SPRITE_FLIP_V, 195, 1),
+    SPRITE(0, -32, SPRITE_32X32 | SPRITE_FLIP_H, 195, 1),
+    LAST_SPRITE(-32, -32, SPRITE_32X32, 195, 1)
+};
+
+static GXOamAttr menuSprite153[] = {
+    SPRITE(-48, -16, SPRITE_64X32, 756, 3),
+    SPRITE(16, -16, SPRITE_32X32, 764, 3),
+    SPRITE(-45, -13, SPRITE_64X32, 756, 5),
+    LAST_SPRITE(19, -13, SPRITE_32X32, 764, 5)
+};
+
+static GXOamAttr menuSprite154[] = {
+    SPRITE(-48, -16, SPRITE_64X32, 768, 0),
+    SPRITE(16, -16, SPRITE_32X32, 776, 0),
+    SPRITE(-45, -13, SPRITE_64X32, 768, 5),
+    LAST_SPRITE(19, -13, SPRITE_32X32, 776, 5)
+};
+
+static GXOamAttr menuSprite155[] = {
+    SPRITE(-48, -16, SPRITE_64X32, 780, 0),
+    SPRITE(16, -16, SPRITE_32X32, 788, 0),
+    SPRITE(-45, -13, SPRITE_64X32, 780, 5),
+    LAST_SPRITE(19, -13, SPRITE_32X32, 788, 5)
+};
+
+static GXOamAttr menuSprite51[] = {
+    SPRITE(5, -1, SPRITE_16X16, 104, 0),
+    SPRITE(-88, -8, SPRITE_32X16, 105, 0),
+    SPRITE(-56, -8, SPRITE_32X16, 107, 0),
+    LAST_SPRITE(-24, -8, SPRITE_16X16, 109, 0)
+};
+
+static GXOamAttr menuSprite59[] = {
+    SPRITE(-80, -8, SPRITE_32X16, 141, 0),
+    SPRITE(-48, -8, SPRITE_32X16, 143, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 145, 0),
+    SPRITE(16, -8, SPRITE_32X16, 147, 0),
+    LAST_SPRITE(48, -8, SPRITE_32X16, 149, 0)
+};
+
+static GXOamAttr menuSprite60[] = {
+    SPRITE(-80, -8, SPRITE_32X16, 151, 0),
+    SPRITE(-48, -8, SPRITE_32X16, 153, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 155, 0),
+    SPRITE(16, -8, SPRITE_32X16, 157, 0),
+    LAST_SPRITE(48, -8, SPRITE_32X16, 159, 0)
+};
+
+static GXOamAttr menuSprite64[] = {
+    SPRITE(-16, -16, SPRITE_16X8, 6, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 174, 3),
+    SPRITE(8, -8, SPRITE_8X16, 176, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 177, 3),
+    SPRITE(8, -16, SPRITE_8X8, 178, 3),
+    LAST_SPRITE(11, -13, SPRITE_8X32, 179, 5)
+};
+
+static GXOamAttr menuSprite65[] = {
+    SPRITE(-16, -16, SPRITE_16X8, 26, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 180, 3),
+    SPRITE(8, -8, SPRITE_8X16, 182, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 183, 3),
+    SPRITE(8, -16, SPRITE_8X8, 184, 3),
+    LAST_SPRITE(11, -13, SPRITE_8X32, 179, 5)
+};
+
+static GXOamAttr menuSprite212[] = {
+    SPRITE(-56, -8, SPRITE_16X8, 847, 3),
+    SPRITE(-88, -8, SPRITE_32X8, 848, 3),
+    SPRITE(-88, -8, SPRITE_32X16, 849, 9),
+    SPRITE(-56, -8, SPRITE_16X16, 851, 9),
+    SPRITE(-88, 8, SPRITE_32X8, 852, 9),
+    LAST_SPRITE(-56, 8, SPRITE_16X8, 853, 9)
+};
+
+static GXOamAttr menuSprite213[] = {
+    SPRITE(-56, -8, SPRITE_16X8, 854, 3),
+    SPRITE(-88, -8, SPRITE_32X8, 855, 3),
+    SPRITE(-88, -8, SPRITE_32X16, 856, 10),
+    SPRITE(-56, -8, SPRITE_16X16, 858, 10),
+    SPRITE(-88, 8, SPRITE_32X8, 859, 10),
+    LAST_SPRITE(-56, 8, SPRITE_16X8, 860, 10)
+};
+
+static GXOamAttr menuSprite214[] = {
+    SPRITE(-56, -8, SPRITE_16X8, 861, 3),
+    SPRITE(-88, -8, SPRITE_32X8, 862, 3),
+    SPRITE(-88, -8, SPRITE_32X16, 863, 11),
+    SPRITE(-56, -8, SPRITE_16X16, 865, 11),
+    SPRITE(-88, 8, SPRITE_32X8, 866, 11),
+    LAST_SPRITE(-56, 8, SPRITE_16X8, 867, 11)
+};
+
+static GXOamAttr menuSprite66[] = {
+    SPRITE(-16, -16, SPRITE_16X8, 43, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 185, 3),
+    SPRITE(8, -8, SPRITE_8X16, 187, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 188, 3),
+    SPRITE(8, -16, SPRITE_8X8, 189, 3),
+    LAST_SPRITE(11, -13, SPRITE_8X32, 179, 5)
+};
+
+static GXOamAttr menuSprite67[] = {
+    SPRITE(-16, -16, SPRITE_16X8, 60, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 190, 3),
+    SPRITE(8, -8, SPRITE_8X16, 192, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 193, 3),
+    SPRITE(8, -16, SPRITE_8X8, 194, 3),
+    LAST_SPRITE(11, -13, SPRITE_8X32, 179, 5)
+};
+
+static GXOamAttr menuSprite152[] = {
+    SPRITE(-8, 0, SPRITE_32X16, 105, 0),
+    SPRITE(24, 0, SPRITE_32X16, 107, 0),
+    SPRITE(56, 0, SPRITE_16X16, 109, 0),
+    SPRITE(-56, -16, SPRITE_32X16, 751, 0),
+    SPRITE(-24, -16, SPRITE_32X16, 753, 0),
+    LAST_SPRITE(8, -16, SPRITE_16X16, 755, 0)
+};
+
+static GXOamAttr menuSprite215[] = {
+    SPRITE(-56, -8, SPRITE_16X8, 868, 3),
+    SPRITE(-88, -8, SPRITE_32X8, 869, 3),
+    SPRITE(-88, -8, SPRITE_32X16, 870, 12),
+    SPRITE(-56, -8, SPRITE_16X16, 872, 12),
+    SPRITE(-88, 8, SPRITE_32X8, 873, 12),
+    LAST_SPRITE(-56, 8, SPRITE_16X8, 874, 12)
+};
+
+static GXOamAttr menuSprite229[] = {
+    SPRITE(-112, -8, SPRITE_32X16, 964, 0),
+    SPRITE(-80, -8, SPRITE_32X16, 966, 0),
+    SPRITE(-48, -8, SPRITE_32X16, 968, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 970, 0),
+    SPRITE(16, -8, SPRITE_32X16, 972, 0),
+    SPRITE(48, -8, SPRITE_32X16, 974, 0),
+    LAST_SPRITE(80, -8, SPRITE_32X16, 976, 0)
+};
+
+static GXOamAttr menuSprite173[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 345, 7),
+    SPRITE(0, -6, SPRITE_32X16, 347, 7),
+    SPRITE(24, -24, SPRITE_16X32, 812, 0),
+    SPRITE(24, 8, SPRITE_16X16, 814, 0),
+    SPRITE(-8, -24, SPRITE_32X32, 815, 0),
+    SPRITE(-8, 8, SPRITE_32X16, 819, 0),
+    SPRITE(-40, -24, SPRITE_32X32, 821, 0),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 825, 0)
+};
+
+static GXOamAttr menuSprite172[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 323, 7),
+    SPRITE(0, -6, SPRITE_32X16, 325, 7),
+    SPRITE(24, -24, SPRITE_16X32, 812, 0),
+    SPRITE(24, 8, SPRITE_16X16, 814, 0),
+    SPRITE(-8, -24, SPRITE_32X32, 815, 0),
+    SPRITE(-8, 8, SPRITE_32X16, 819, 0),
+    SPRITE(-40, -24, SPRITE_32X32, 821, 0),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 825, 0)
+};
+
+static GXOamAttr menuSprite218[] = {
+    SPRITE(-64, 0, SPRITE_32X16, 892, 0),
+    SPRITE(-32, 0, SPRITE_32X16, 894, 0),
+    SPRITE(0, 0, SPRITE_32X16, 896, 0),
+    SPRITE(32, 0, SPRITE_32X16, 898, 0),
+    SPRITE(-64, -24, SPRITE_32X16, 900, 0),
+    SPRITE(-32, -24, SPRITE_32X16, 902, 0),
+    SPRITE(0, -24, SPRITE_32X16, 904, 0),
+    LAST_SPRITE(32, -24, SPRITE_32X16, 906, 0)
+};
+
+static GXOamAttr menuSprite170[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 266, 7),
+    SPRITE(0, -6, SPRITE_32X16, 268, 7),
+    SPRITE(24, -24, SPRITE_16X32, 812, 0),
+    SPRITE(24, 8, SPRITE_16X16, 814, 0),
+    SPRITE(-8, -24, SPRITE_32X32, 815, 0),
+    SPRITE(-8, 8, SPRITE_32X16, 819, 0),
+    SPRITE(-40, -24, SPRITE_32X32, 821, 0),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 825, 0)
+};
+
+static GXOamAttr menuSprite171[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 301, 7),
+    SPRITE(0, -6, SPRITE_32X16, 303, 7),
+    SPRITE(24, -24, SPRITE_16X32, 812, 0),
+    SPRITE(24, 8, SPRITE_16X16, 814, 0),
+    SPRITE(-8, -24, SPRITE_32X32, 815, 0),
+    SPRITE(-8, 8, SPRITE_32X16, 819, 0),
+    SPRITE(-40, -24, SPRITE_32X32, 821, 0),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 825, 0)
+};
+
+static GXOamAttr menuSprite121[] = {
+    SPRITE(-32, -12, SPRITE_32X16, 453, 3),
+    SPRITE(0, -12, SPRITE_32X16, 455, 3),
+    SPRITE(0, -16, SPRITE_32X16, 457, 1),
+    SPRITE(0, 0, SPRITE_32X8, 459, 1),
+    SPRITE(-32, -16, SPRITE_32X16, 460, 1),
+    SPRITE(-32, 0, SPRITE_32X8, 462, 1),
+    SPRITE(3, -13, SPRITE_32X16, 457, 5),
+    SPRITE(3, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-29, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite122[] = {
+    SPRITE(-30, -10, SPRITE_32X16, 453, 0),
+    SPRITE(2, -10, SPRITE_32X16, 455, 0),
+    SPRITE(2, -14, SPRITE_32X16, 463, 1),
+    SPRITE(2, 2, SPRITE_32X8, 465, 1),
+    SPRITE(-30, -14, SPRITE_32X16, 466, 1),
+    SPRITE(-30, 2, SPRITE_32X8, 468, 1),
+    SPRITE(3, -13, SPRITE_32X16, 457, 5),
+    SPRITE(3, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-29, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite93[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 345, 7),
+    SPRITE(0, -6, SPRITE_32X16, 347, 7),
+    SPRITE(24, -24, SPRITE_16X8, 270, 7),
+    SPRITE(-8, -24, SPRITE_32X8, 271, 7),
+    SPRITE(-40, -24, SPRITE_32X8, 272, 7),
+    SPRITE(24, -16, SPRITE_16X32, 273, 3),
+    SPRITE(24, 16, SPRITE_16X8, 275, 3),
+    SPRITE(-8, -16, SPRITE_32X32, 276, 3),
+    SPRITE(-8, 16, SPRITE_32X8, 280, 3),
+    SPRITE(-40, -16, SPRITE_32X32, 281, 3),
+    LAST_SPRITE(-40, 16, SPRITE_32X8, 285, 3)
+};
+
+static GXOamAttr menuSprite80[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 226, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 228, 2),
+    SPRITE(26, -3, SPRITE_16X16, 230, 2),
+    SPRITE(42, -14, SPRITE_16X32, 231, 2),
+    SPRITE(10, -14, SPRITE_32X32, 233, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 233, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 237, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite94[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 345, 3),
+    SPRITE(0, -6, SPRITE_32X16, 347, 3),
+    SPRITE(24, -24, SPRITE_16X16, 286, 7),
+    SPRITE(-8, -24, SPRITE_32X16, 287, 7),
+    SPRITE(-40, -24, SPRITE_32X16, 289, 7),
+    SPRITE(24, -8, SPRITE_16X16, 291, 7),
+    SPRITE(-8, -8, SPRITE_32X16, 292, 7),
+    SPRITE(-40, -8, SPRITE_32X16, 294, 7),
+    SPRITE(24, 8, SPRITE_16X16, 296, 7),
+    SPRITE(-8, 8, SPRITE_32X16, 297, 7),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 299, 7)
+};
+
+static GXOamAttr menuSprite92[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 323, 3),
+    SPRITE(0, -6, SPRITE_32X16, 325, 3),
+    SPRITE(24, 8, SPRITE_16X16, 330, 1),
+    SPRITE(-8, 8, SPRITE_32X16, 331, 1),
+    SPRITE(-40, 8, SPRITE_32X16, 333, 1),
+    SPRITE(24, -8, SPRITE_16X16, 335, 1),
+    SPRITE(-8, -8, SPRITE_32X16, 336, 1),
+    SPRITE(-40, -8, SPRITE_32X16, 338, 1),
+    SPRITE(24, -24, SPRITE_16X16, 340, 1),
+    SPRITE(-8, -24, SPRITE_32X16, 341, 1),
+    LAST_SPRITE(-40, -24, SPRITE_32X16, 343, 1)
+};
+
+static GXOamAttr menuSprite88[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 266, 3),
+    SPRITE(0, -6, SPRITE_32X16, 268, 3),
+    SPRITE(24, -24, SPRITE_16X16, 286, 1),
+    SPRITE(-8, -24, SPRITE_32X16, 287, 1),
+    SPRITE(-40, -24, SPRITE_32X16, 289, 1),
+    SPRITE(24, -8, SPRITE_16X16, 291, 1),
+    SPRITE(-8, -8, SPRITE_32X16, 292, 1),
+    SPRITE(-40, -8, SPRITE_32X16, 294, 1),
+    SPRITE(24, 8, SPRITE_16X16, 296, 1),
+    SPRITE(-8, 8, SPRITE_32X16, 297, 1),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 299, 1)
+};
+
+static GXOamAttr menuSprite89[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 301, 7),
+    SPRITE(0, -6, SPRITE_32X16, 303, 7),
+    SPRITE(24, -24, SPRITE_16X8, 305, 1),
+    SPRITE(-8, -24, SPRITE_32X8, 306, 1),
+    SPRITE(-40, -24, SPRITE_32X8, 307, 1),
+    SPRITE(24, -16, SPRITE_16X32, 273, 3),
+    SPRITE(24, 16, SPRITE_16X8, 275, 3),
+    SPRITE(-8, -16, SPRITE_32X32, 276, 3),
+    SPRITE(-8, 16, SPRITE_32X8, 280, 3),
+    SPRITE(-40, -16, SPRITE_32X32, 281, 3),
+    LAST_SPRITE(-40, 16, SPRITE_32X8, 285, 3)
+};
+
+static GXOamAttr menuSprite84[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 256, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 258, 2),
+    SPRITE(26, -3, SPRITE_16X16, 260, 2),
+    SPRITE(42, -14, SPRITE_16X32, 216, 8),
+    SPRITE(10, -14, SPRITE_32X32, 218, 8),
+    SPRITE(-22, -14, SPRITE_32X32, 218, 8),
+    SPRITE(-54, -14, SPRITE_32X32, 222, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite85[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 261, 0),
+    SPRITE(-8, -5, SPRITE_32X16, 263, 0),
+    SPRITE(24, -5, SPRITE_16X16, 265, 0),
+    SPRITE(40, -16, SPRITE_16X32, 231, 7),
+    SPRITE(8, -16, SPRITE_32X32, 233, 7),
+    SPRITE(-24, -16, SPRITE_32X32, 233, 7),
+    SPRITE(-56, -16, SPRITE_32X32, 237, 7),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite86[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 261, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 263, 2),
+    SPRITE(26, -3, SPRITE_16X16, 265, 2),
+    SPRITE(42, -14, SPRITE_16X32, 231, 8),
+    SPRITE(10, -14, SPRITE_32X32, 233, 8),
+    SPRITE(-22, -14, SPRITE_32X32, 233, 8),
+    SPRITE(-54, -14, SPRITE_32X32, 237, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite77[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 211, 0),
+    SPRITE(-8, -5, SPRITE_32X16, 213, 0),
+    SPRITE(24, -5, SPRITE_16X16, 215, 0),
+    SPRITE(40, -16, SPRITE_16X32, 216, 1),
+    SPRITE(8, -16, SPRITE_32X32, 218, 1),
+    SPRITE(-24, -16, SPRITE_32X32, 218, 1),
+    SPRITE(-56, -16, SPRITE_32X32, 222, 1),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite78[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 211, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 213, 2),
+    SPRITE(26, -3, SPRITE_16X16, 215, 2),
+    SPRITE(42, -14, SPRITE_16X32, 216, 2),
+    SPRITE(10, -14, SPRITE_32X32, 218, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 218, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 222, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite79[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 226, 0),
+    SPRITE(-8, -5, SPRITE_32X16, 228, 0),
+    SPRITE(24, -5, SPRITE_16X16, 230, 0),
+    SPRITE(40, -16, SPRITE_16X32, 231, 1),
+    SPRITE(8, -16, SPRITE_32X32, 233, 1),
+    SPRITE(-24, -16, SPRITE_32X32, 233, 1),
+    SPRITE(-56, -16, SPRITE_32X32, 237, 1),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite81[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 241, 0),
+    SPRITE(-8, -5, SPRITE_32X16, 243, 0),
+    SPRITE(24, -5, SPRITE_16X16, 245, 0),
+    SPRITE(40, -16, SPRITE_16X32, 246, 1),
+    SPRITE(8, -16, SPRITE_32X32, 248, 1),
+    SPRITE(-24, -16, SPRITE_32X32, 248, 1),
+    SPRITE(-56, -16, SPRITE_32X32, 252, 1),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite82[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 241, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 243, 2),
+    SPRITE(26, -3, SPRITE_16X16, 245, 2),
+    SPRITE(42, -14, SPRITE_16X32, 246, 2),
+    SPRITE(10, -14, SPRITE_32X32, 248, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 248, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 252, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite83[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 256, 0),
+    SPRITE(-8, -5, SPRITE_32X16, 258, 0),
+    SPRITE(24, -5, SPRITE_16X16, 260, 0),
+    SPRITE(40, -16, SPRITE_16X32, 216, 7),
+    SPRITE(8, -16, SPRITE_32X32, 218, 7),
+    SPRITE(-24, -16, SPRITE_32X32, 218, 7),
+    SPRITE(-56, -16, SPRITE_32X32, 222, 7),
+    SPRITE(43, -13, SPRITE_16X32, 216, 5),
+    SPRITE(11, -13, SPRITE_32X32, 218, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 5),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 5)
+};
+
+static GXOamAttr menuSprite160[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 211, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 213, 2),
+    SPRITE(24, -5, SPRITE_16X16, 215, 2),
+    SPRITE(40, -16, SPRITE_16X32, 216, 2),
+    SPRITE(8, -16, SPRITE_32X32, 218, 2),
+    SPRITE(-24, -16, SPRITE_32X32, 218, 2),
+    SPRITE(-56, -16, SPRITE_32X32, 222, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite87[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 266, 7),
+    SPRITE(0, -6, SPRITE_32X16, 268, 7),
+    SPRITE(24, -24, SPRITE_16X8, 270, 1),
+    SPRITE(-8, -24, SPRITE_32X8, 271, 1),
+    SPRITE(-40, -24, SPRITE_32X8, 272, 1),
+    SPRITE(24, -16, SPRITE_16X32, 273, 3),
+    SPRITE(24, 16, SPRITE_16X8, 275, 3),
+    SPRITE(-8, -16, SPRITE_32X32, 276, 3),
+    SPRITE(-8, 16, SPRITE_32X8, 280, 3),
+    SPRITE(-40, -16, SPRITE_32X32, 281, 3),
+    LAST_SPRITE(-40, 16, SPRITE_32X8, 285, 3)
+};
+
+static GXOamAttr menuSprite161[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 211, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 213, 2),
+    SPRITE(26, -3, SPRITE_16X16, 215, 2),
+    SPRITE(42, -14, SPRITE_16X32, 216, 2),
+    SPRITE(10, -14, SPRITE_32X32, 218, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 218, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 222, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite162[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 226, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 228, 2),
+    SPRITE(24, -5, SPRITE_16X16, 230, 2),
+    SPRITE(40, -16, SPRITE_16X32, 231, 2),
+    SPRITE(8, -16, SPRITE_32X32, 233, 2),
+    SPRITE(-24, -16, SPRITE_32X32, 233, 2),
+    SPRITE(-56, -16, SPRITE_32X32, 237, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite90[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 301, 3),
+    SPRITE(0, -6, SPRITE_32X16, 303, 3),
+    SPRITE(24, 8, SPRITE_16X16, 308, 1),
+    SPRITE(-8, 8, SPRITE_32X16, 309, 1),
+    SPRITE(-40, 8, SPRITE_32X16, 311, 1),
+    SPRITE(24, -8, SPRITE_16X16, 313, 1),
+    SPRITE(-8, -8, SPRITE_32X16, 314, 1),
+    SPRITE(-40, -8, SPRITE_32X16, 316, 1),
+    SPRITE(24, -24, SPRITE_16X16, 318, 1),
+    SPRITE(-8, -24, SPRITE_32X16, 319, 1),
+    LAST_SPRITE(-40, -24, SPRITE_32X16, 321, 1)
+};
+
+static GXOamAttr menuSprite91[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 323, 7),
+    SPRITE(0, -6, SPRITE_32X16, 325, 7),
+    SPRITE(24, -24, SPRITE_16X8, 327, 1),
+    SPRITE(-8, -24, SPRITE_32X8, 328, 1),
+    SPRITE(-40, -24, SPRITE_32X8, 329, 1),
+    SPRITE(24, -16, SPRITE_16X32, 273, 3),
+    SPRITE(24, 16, SPRITE_16X8, 275, 3),
+    SPRITE(-8, -16, SPRITE_32X32, 276, 3),
+    SPRITE(-8, 16, SPRITE_32X8, 280, 3),
+    SPRITE(-40, -16, SPRITE_32X32, 281, 3),
+    LAST_SPRITE(-40, 16, SPRITE_32X8, 285, 3)
+};
+
+static GXOamAttr menuSprite163[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 226, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 228, 2),
+    SPRITE(26, -3, SPRITE_16X16, 230, 2),
+    SPRITE(42, -14, SPRITE_16X32, 231, 2),
+    SPRITE(10, -14, SPRITE_32X32, 233, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 233, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 237, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite164[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 241, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 243, 2),
+    SPRITE(24, -5, SPRITE_16X16, 245, 2),
+    SPRITE(40, -16, SPRITE_16X32, 246, 2),
+    SPRITE(8, -16, SPRITE_32X32, 248, 2),
+    SPRITE(-24, -16, SPRITE_32X32, 248, 2),
+    SPRITE(-56, -16, SPRITE_32X32, 252, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite95[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 349, 7),
+    SPRITE(0, -6, SPRITE_32X16, 351, 7),
+    SPRITE(24, -24, SPRITE_16X8, 270, 7),
+    SPRITE(-8, -24, SPRITE_32X8, 271, 7),
+    SPRITE(-40, -24, SPRITE_32X8, 272, 7),
+    SPRITE(24, -16, SPRITE_16X32, 273, 3),
+    SPRITE(24, 16, SPRITE_16X8, 275, 3),
+    SPRITE(-8, -16, SPRITE_32X32, 276, 3),
+    SPRITE(-8, 16, SPRITE_32X8, 280, 3),
+    SPRITE(-40, -16, SPRITE_32X32, 281, 3),
+    LAST_SPRITE(-40, 16, SPRITE_32X8, 285, 3)
+};
+
+static GXOamAttr menuSprite165[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 241, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 243, 2),
+    SPRITE(26, -3, SPRITE_16X16, 245, 2),
+    SPRITE(42, -14, SPRITE_16X32, 246, 2),
+    SPRITE(10, -14, SPRITE_32X32, 248, 2),
+    SPRITE(-22, -14, SPRITE_32X32, 248, 2),
+    SPRITE(-54, -14, SPRITE_32X32, 252, 2),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite96[] = {
+    SPRITE(-32, -6, SPRITE_32X16, 349, 3),
+    SPRITE(0, -6, SPRITE_32X16, 351, 3),
+    SPRITE(24, -24, SPRITE_16X16, 286, 7),
+    SPRITE(-8, -24, SPRITE_32X16, 287, 7),
+    SPRITE(-40, -24, SPRITE_32X16, 289, 7),
+    SPRITE(24, -8, SPRITE_16X16, 291, 7),
+    SPRITE(-8, -8, SPRITE_32X16, 292, 7),
+    SPRITE(-40, -8, SPRITE_32X16, 294, 7),
+    SPRITE(24, 8, SPRITE_16X16, 296, 7),
+    SPRITE(-8, 8, SPRITE_32X16, 297, 7),
+    LAST_SPRITE(-40, 8, SPRITE_32X16, 299, 7)
+};
+
+static GXOamAttr menuSprite166[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 256, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 258, 2),
+    SPRITE(24, -5, SPRITE_16X16, 260, 2),
+    SPRITE(40, -16, SPRITE_16X32, 216, 8),
+    SPRITE(8, -16, SPRITE_32X32, 218, 8),
+    SPRITE(-24, -16, SPRITE_32X32, 218, 8),
+    SPRITE(-56, -16, SPRITE_32X32, 222, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite167[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 256, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 258, 2),
+    SPRITE(26, -3, SPRITE_16X16, 260, 2),
+    SPRITE(42, -14, SPRITE_16X32, 216, 8),
+    SPRITE(10, -14, SPRITE_32X32, 218, 8),
+    SPRITE(-22, -14, SPRITE_32X32, 218, 8),
+    SPRITE(-54, -14, SPRITE_32X32, 222, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite168[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 261, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 263, 2),
+    SPRITE(24, -5, SPRITE_16X16, 265, 2),
+    SPRITE(40, -16, SPRITE_16X32, 231, 8),
+    SPRITE(8, -16, SPRITE_32X32, 233, 8),
+    SPRITE(-24, -16, SPRITE_32X32, 233, 8),
+    SPRITE(-56, -16, SPRITE_32X32, 237, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite169[] = {
+    SPRITE(-38, -3, SPRITE_32X16, 261, 2),
+    SPRITE(-6, -3, SPRITE_32X16, 263, 2),
+    SPRITE(26, -3, SPRITE_16X16, 265, 2),
+    SPRITE(42, -14, SPRITE_16X32, 231, 8),
+    SPRITE(10, -14, SPRITE_32X32, 233, 8),
+    SPRITE(-22, -14, SPRITE_32X32, 233, 8),
+    SPRITE(-54, -14, SPRITE_32X32, 237, 8),
+    SPRITE(43, -13, SPRITE_16X32, 216, 14),
+    SPRITE(11, -13, SPRITE_32X32, 218, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 218, 14),
+    LAST_SPRITE(-53, -13, SPRITE_32X32, 222, 14)
+};
+
+static GXOamAttr menuSprite204[] = {
+    SPRITE(-32, -12, SPRITE_32X16, 828, 0),
+    SPRITE(0, -12, SPRITE_32X16, 830, 0),
+    SPRITE(24, 0, SPRITE_16X8, 832, 1),
+    SPRITE(-8, 0, SPRITE_32X8, 833, 1),
+    SPRITE(-40, 0, SPRITE_32X8, 462, 1),
+    SPRITE(24, -16, SPRITE_16X16, 834, 1),
+    SPRITE(-8, -16, SPRITE_32X16, 835, 1),
+    SPRITE(-40, -16, SPRITE_32X16, 460, 1),
+    SPRITE(35, -13, SPRITE_8X16, 837, 5),
+    SPRITE(27, 3, SPRITE_16X8, 832, 5),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite111[] = {
+    SPRITE(-32, -8, SPRITE_32X16, 415, 0),
+    SPRITE(0, -8, SPRITE_32X16, 417, 0),
+    SPRITE(56, -16, SPRITE_16X32, 419, 7),
+    SPRITE(24, -16, SPRITE_32X32, 421, 7),
+    SPRITE(-8, -16, SPRITE_32X32, 421, 7),
+    SPRITE(-40, -16, SPRITE_32X32, 421, 7),
+    SPRITE(-72, -16, SPRITE_32X32, 425, 7),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite112[] = {
+    SPRITE(-30, -6, SPRITE_32X16, 415, 2),
+    SPRITE(2, -6, SPRITE_32X16, 417, 2),
+    SPRITE(58, -14, SPRITE_16X32, 419, 8),
+    SPRITE(26, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-6, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-38, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-70, -14, SPRITE_32X32, 425, 8),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite205[] = {
+    SPRITE(-30, -10, SPRITE_32X16, 828, 2),
+    SPRITE(2, -10, SPRITE_32X16, 830, 2),
+    SPRITE(26, 2, SPRITE_16X8, 832, 2),
+    SPRITE(-6, 2, SPRITE_32X8, 833, 2),
+    SPRITE(-38, 2, SPRITE_32X8, 462, 2),
+    SPRITE(26, -14, SPRITE_16X16, 834, 2),
+    SPRITE(-6, -14, SPRITE_32X16, 835, 2),
+    SPRITE(-38, -14, SPRITE_32X16, 460, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 5),
+    SPRITE(27, 3, SPRITE_16X8, 832, 5),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite207[] = {
+    SPRITE(-30, -10, SPRITE_32X16, 838, 2),
+    SPRITE(2, -10, SPRITE_32X16, 840, 2),
+    SPRITE(26, -14, SPRITE_16X16, 842, 2),
+    SPRITE(26, 2, SPRITE_16X8, 843, 2),
+    SPRITE(-6, -14, SPRITE_32X16, 844, 2),
+    SPRITE(-6, 2, SPRITE_32X8, 846, 2),
+    SPRITE(-38, -14, SPRITE_32X16, 466, 2),
+    SPRITE(-38, 2, SPRITE_32X8, 468, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 5),
+    SPRITE(27, 3, SPRITE_16X8, 832, 5),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite206[] = {
+    SPRITE(-32, -12, SPRITE_32X16, 838, 0),
+    SPRITE(0, -12, SPRITE_32X16, 840, 0),
+    SPRITE(24, -16, SPRITE_16X16, 842, 1),
+    SPRITE(24, 0, SPRITE_16X8, 843, 1),
+    SPRITE(-8, -16, SPRITE_32X16, 844, 1),
+    SPRITE(-8, 0, SPRITE_32X8, 846, 1),
+    SPRITE(-40, -16, SPRITE_32X16, 466, 1),
+    SPRITE(-40, 0, SPRITE_32X8, 468, 1),
+    SPRITE(35, -13, SPRITE_8X16, 837, 5),
+    SPRITE(27, 3, SPRITE_16X8, 832, 5),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 5),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 5)
+};
+
+static GXOamAttr menuSprite208[] = {
+    SPRITE(-32, -12, SPRITE_32X16, 828, 2),
+    SPRITE(0, -12, SPRITE_32X16, 830, 2),
+    SPRITE(24, 0, SPRITE_16X8, 832, 2),
+    SPRITE(-8, 0, SPRITE_32X8, 833, 2),
+    SPRITE(-40, 0, SPRITE_32X8, 462, 2),
+    SPRITE(24, -16, SPRITE_16X16, 834, 2),
+    SPRITE(-8, -16, SPRITE_32X16, 835, 2),
+    SPRITE(-40, -16, SPRITE_32X16, 460, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 14),
+    SPRITE(27, 3, SPRITE_16X8, 832, 14),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 14),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 14)
+};
+
+static GXOamAttr menuSprite209[] = {
+    SPRITE(-30, -10, SPRITE_32X16, 828, 2),
+    SPRITE(2, -10, SPRITE_32X16, 830, 2),
+    SPRITE(26, 2, SPRITE_16X8, 832, 2),
+    SPRITE(-6, 2, SPRITE_32X8, 833, 2),
+    SPRITE(-38, 2, SPRITE_32X8, 462, 2),
+    SPRITE(26, -14, SPRITE_16X16, 834, 2),
+    SPRITE(-6, -14, SPRITE_32X16, 835, 2),
+    SPRITE(-38, -14, SPRITE_32X16, 460, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 14),
+    SPRITE(27, 3, SPRITE_16X8, 832, 14),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 14),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 14)
+};
+
+static GXOamAttr menuSprite210[] = {
+    SPRITE(-32, -12, SPRITE_32X16, 838, 2),
+    SPRITE(0, -12, SPRITE_32X16, 840, 2),
+    SPRITE(24, -16, SPRITE_16X16, 842, 2),
+    SPRITE(24, 0, SPRITE_16X8, 843, 2),
+    SPRITE(-8, -16, SPRITE_32X16, 844, 2),
+    SPRITE(-8, 0, SPRITE_32X8, 846, 2),
+    SPRITE(-40, -16, SPRITE_32X16, 466, 2),
+    SPRITE(-40, 0, SPRITE_32X8, 468, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 14),
+    SPRITE(27, 3, SPRITE_16X8, 832, 14),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 14),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 14)
+};
+
+static GXOamAttr menuSprite211[] = {
+    SPRITE(-30, -10, SPRITE_32X16, 838, 2),
+    SPRITE(2, -10, SPRITE_32X16, 840, 2),
+    SPRITE(26, -14, SPRITE_16X16, 842, 2),
+    SPRITE(26, 2, SPRITE_16X8, 843, 2),
+    SPRITE(-6, -14, SPRITE_32X16, 844, 2),
+    SPRITE(-6, 2, SPRITE_32X8, 846, 2),
+    SPRITE(-38, -14, SPRITE_32X16, 466, 2),
+    SPRITE(-38, 2, SPRITE_32X8, 468, 2),
+    SPRITE(35, -13, SPRITE_8X16, 837, 14),
+    SPRITE(27, 3, SPRITE_16X8, 832, 14),
+    SPRITE(-5, 3, SPRITE_32X8, 459, 14),
+    LAST_SPRITE(-37, 3, SPRITE_32X8, 462, 14)
+};
+
+static GXOamAttr menuSprite188[] = {
+    SPRITE(-32, -8, SPRITE_32X16, 415, 2),
+    SPRITE(0, -8, SPRITE_32X16, 417, 2),
+    SPRITE(56, -16, SPRITE_16X32, 419, 8),
+    SPRITE(24, -16, SPRITE_32X32, 421, 8),
+    SPRITE(-8, -16, SPRITE_32X32, 421, 8),
+    SPRITE(-40, -16, SPRITE_32X32, 421, 8),
+    SPRITE(-72, -16, SPRITE_32X32, 425, 8),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite189[] = {
+    SPRITE(-30, -6, SPRITE_32X16, 415, 2),
+    SPRITE(2, -6, SPRITE_32X16, 417, 2),
+    SPRITE(58, -14, SPRITE_16X32, 419, 8),
+    SPRITE(26, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-6, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-38, -14, SPRITE_32X32, 421, 8),
+    SPRITE(-70, -14, SPRITE_32X32, 425, 8),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite143[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 0, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 2, 0),
+    SPRITE(16, -4, SPRITE_32X16, 4, 0),
+    SPRITE(40, -16, SPRITE_16X32, 714, 3),
+    SPRITE(8, -16, SPRITE_32X32, 716, 3),
+    SPRITE(-24, -16, SPRITE_32X32, 716, 3),
+    SPRITE(-56, -16, SPRITE_32X32, 720, 3),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite144[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 0, 0),
+    SPRITE(-14, -2, SPRITE_32X16, 2, 0),
+    SPRITE(18, -2, SPRITE_32X16, 4, 0),
+    SPRITE(42, -14, SPRITE_16X32, 714, 4),
+    SPRITE(10, -14, SPRITE_32X32, 716, 4),
+    SPRITE(-22, -14, SPRITE_32X32, 716, 4),
+    SPRITE(-54, -14, SPRITE_32X32, 720, 4),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite109[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 399, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 401, 0),
+    SPRITE(16, -8, SPRITE_32X16, 403, 0),
+    SPRITE(56, -16, SPRITE_16X32, 405, 1),
+    SPRITE(24, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-8, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-40, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-72, -16, SPRITE_32X32, 411, 1),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite110[] = {
+    SPRITE(-46, -6, SPRITE_32X16, 399, 2),
+    SPRITE(-14, -6, SPRITE_32X16, 401, 2),
+    SPRITE(18, -6, SPRITE_32X16, 403, 2),
+    SPRITE(58, -14, SPRITE_16X32, 405, 2),
+    SPRITE(26, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-6, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-38, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-70, -14, SPRITE_32X32, 411, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite113[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 162, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 164, 0),
+    SPRITE(16, -8, SPRITE_32X16, 166, 0),
+    SPRITE(56, -16, SPRITE_16X32, 419, 1),
+    SPRITE(24, -16, SPRITE_32X32, 421, 1),
+    SPRITE(-8, -16, SPRITE_32X32, 421, 1),
+    SPRITE(-40, -16, SPRITE_32X32, 421, 1),
+    SPRITE(-72, -16, SPRITE_32X32, 425, 1),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite114[] = {
+    SPRITE(-46, -6, SPRITE_32X16, 162, 2),
+    SPRITE(-14, -6, SPRITE_32X16, 164, 2),
+    SPRITE(18, -6, SPRITE_32X16, 166, 2),
+    SPRITE(58, -14, SPRITE_16X32, 419, 2),
+    SPRITE(26, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-6, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-38, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-70, -14, SPRITE_32X32, 425, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 5),
+    SPRITE(27, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite117[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 440, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 442, 0),
+    SPRITE(16, -8, SPRITE_32X16, 444, 0),
+    SPRITE(48, -16, SPRITE_32X32, 436, 1),
+    SPRITE(16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-48, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-80, -16, SPRITE_32X32, 411, 1),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite118[] = {
+    SPRITE(-46, -6, SPRITE_32X16, 440, 2),
+    SPRITE(-14, -6, SPRITE_32X16, 442, 2),
+    SPRITE(18, -6, SPRITE_32X16, 444, 2),
+    SPRITE(50, -14, SPRITE_32X32, 436, 2),
+    SPRITE(18, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-14, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-46, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-78, -14, SPRITE_32X32, 411, 2),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite186[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 399, 2),
+    SPRITE(-16, -8, SPRITE_32X16, 401, 2),
+    SPRITE(16, -8, SPRITE_32X16, 403, 2),
+    SPRITE(56, -16, SPRITE_16X32, 405, 2),
+    SPRITE(24, -16, SPRITE_32X32, 407, 2),
+    SPRITE(-8, -16, SPRITE_32X32, 407, 2),
+    SPRITE(-40, -16, SPRITE_32X32, 407, 2),
+    SPRITE(-72, -16, SPRITE_32X32, 411, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite187[] = {
+    SPRITE(-46, -6, SPRITE_32X16, 399, 2),
+    SPRITE(-14, -6, SPRITE_32X16, 401, 2),
+    SPRITE(18, -6, SPRITE_32X16, 403, 2),
+    SPRITE(58, -14, SPRITE_16X32, 405, 2),
+    SPRITE(26, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-6, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-38, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-70, -14, SPRITE_32X32, 411, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite190[] = {
+    SPRITE(-48, -8, SPRITE_32X16, 162, 2),
+    SPRITE(-16, -8, SPRITE_32X16, 164, 2),
+    SPRITE(16, -8, SPRITE_32X16, 166, 2),
+    SPRITE(56, -16, SPRITE_16X32, 419, 2),
+    SPRITE(24, -16, SPRITE_32X32, 421, 2),
+    SPRITE(-8, -16, SPRITE_32X32, 421, 2),
+    SPRITE(-40, -16, SPRITE_32X32, 421, 2),
+    SPRITE(-72, -16, SPRITE_32X32, 425, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite191[] = {
+    SPRITE(-46, -6, SPRITE_32X16, 162, 2),
+    SPRITE(-14, -6, SPRITE_32X16, 164, 2),
+    SPRITE(18, -6, SPRITE_32X16, 166, 2),
+    SPRITE(58, -14, SPRITE_16X32, 419, 2),
+    SPRITE(26, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-6, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-38, -14, SPRITE_32X32, 421, 2),
+    SPRITE(-70, -14, SPRITE_32X32, 425, 2),
+    SPRITE(59, -13, SPRITE_16X32, 405, 14),
+    SPRITE(27, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-5, -13, SPRITE_32X32, 407, 14),
+    SPRITE(-37, -13, SPRITE_32X32, 407, 14),
+    LAST_SPRITE(-69, -13, SPRITE_32X32, 411, 14)
+};
+
+static GXOamAttr menuSprite115[] = {
+    SPRITE(-56, -8, SPRITE_32X16, 429, 0),
+    SPRITE(-24, -8, SPRITE_32X16, 431, 0),
+    SPRITE(8, -8, SPRITE_32X16, 433, 0),
+    SPRITE(40, -8, SPRITE_16X16, 435, 0),
+    SPRITE(48, -16, SPRITE_32X32, 436, 1),
+    SPRITE(16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-48, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-80, -16, SPRITE_32X32, 411, 1),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite116[] = {
+    SPRITE(-54, -6, SPRITE_32X16, 429, 2),
+    SPRITE(-22, -6, SPRITE_32X16, 431, 2),
+    SPRITE(10, -6, SPRITE_32X16, 433, 2),
+    SPRITE(42, -6, SPRITE_16X16, 435, 2),
+    SPRITE(50, -14, SPRITE_32X32, 436, 2),
+    SPRITE(18, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-14, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-46, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-78, -14, SPRITE_32X32, 411, 2),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite120[] = {
+    SPRITE(-54, -6, SPRITE_32X16, 446, 2),
+    SPRITE(-22, -6, SPRITE_32X16, 448, 2),
+    SPRITE(10, -6, SPRITE_32X16, 450, 2),
+    SPRITE(42, -6, SPRITE_16X16, 452, 2),
+    SPRITE(50, -14, SPRITE_32X32, 436, 2),
+    SPRITE(18, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-14, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-46, -14, SPRITE_32X32, 407, 2),
+    SPRITE(-78, -14, SPRITE_32X32, 411, 2),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite119[] = {
+    SPRITE(-56, -8, SPRITE_32X16, 446, 0),
+    SPRITE(-24, -8, SPRITE_32X16, 448, 0),
+    SPRITE(8, -8, SPRITE_32X16, 450, 0),
+    SPRITE(40, -8, SPRITE_16X16, 452, 0),
+    SPRITE(48, -16, SPRITE_32X32, 436, 1),
+    SPRITE(16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-16, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-48, -16, SPRITE_32X32, 407, 1),
+    SPRITE(-80, -16, SPRITE_32X32, 411, 1),
+    SPRITE(-77, -13, SPRITE_32X32, 411, 5),
+    SPRITE(51, -13, SPRITE_32X32, 407, 5),
+    SPRITE(19, -13, SPRITE_32X32, 407, 5),
+    SPRITE(-13, -13, SPRITE_32X32, 407, 5),
+    LAST_SPRITE(-45, -13, SPRITE_32X32, 411, 5)
+};
+
+static GXOamAttr menuSprite1[] = {
+    SPRITE(-40, -3, SPRITE_32X16, 0, 0),
+    SPRITE(-8, -3, SPRITE_32X16, 2, 0),
+    SPRITE(24, -3, SPRITE_32X16, 4, 0),
+    SPRITE(-80, -15, SPRITE_16X8, 6, 3),
+    SPRITE(72, -16, SPRITE_16X32, 7, 3),
+    SPRITE(40, -16, SPRITE_32X32, 9, 3),
+    SPRITE(8, -16, SPRITE_32X32, 9, 3),
+    SPRITE(-24, -16, SPRITE_32X32, 9, 3),
+    SPRITE(-56, -16, SPRITE_32X32, 9, 3),
+    SPRITE(-88, -16, SPRITE_32X32, 13, 3),
+    SPRITE(75, -13, SPRITE_16X32, 17, 5),
+    SPRITE(43, 11, SPRITE_32X8, 19, 5),
+    SPRITE(11, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-21, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-53, 11, SPRITE_32X8, 19, 5),
+    LAST_SPRITE(-85, 11, SPRITE_32X8, 19, 5)
+};
+
+static GXOamAttr menuSprite2[] = {
+    SPRITE(-40, -3, SPRITE_32X16, 20, 0),
+    SPRITE(-8, -3, SPRITE_32X16, 22, 0),
+    SPRITE(24, -3, SPRITE_32X16, 24, 0),
+    SPRITE(-80, -15, SPRITE_16X8, 26, 3),
+    SPRITE(72, -16, SPRITE_16X32, 27, 3),
+    SPRITE(40, -16, SPRITE_32X32, 29, 3),
+    SPRITE(8, -16, SPRITE_32X32, 29, 3),
+    SPRITE(-24, -16, SPRITE_32X32, 29, 3),
+    SPRITE(-56, -16, SPRITE_32X32, 29, 3),
+    SPRITE(-88, -16, SPRITE_32X32, 33, 3),
+    SPRITE(75, -13, SPRITE_16X32, 17, 5),
+    SPRITE(43, 11, SPRITE_32X8, 19, 5),
+    SPRITE(11, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-21, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-53, 11, SPRITE_32X8, 19, 5),
+    LAST_SPRITE(-85, 11, SPRITE_32X8, 19, 5)
+};
+
+static GXOamAttr menuSprite3[] = {
+    SPRITE(-40, -3, SPRITE_32X16, 37, 0),
+    SPRITE(-8, -3, SPRITE_32X16, 39, 0),
+    SPRITE(24, -3, SPRITE_32X16, 41, 0),
+    SPRITE(-80, -15, SPRITE_16X8, 43, 3),
+    SPRITE(72, -16, SPRITE_16X32, 44, 3),
+    SPRITE(40, -16, SPRITE_32X32, 46, 3),
+    SPRITE(8, -16, SPRITE_32X32, 46, 3),
+    SPRITE(-24, -16, SPRITE_32X32, 46, 3),
+    SPRITE(-56, -16, SPRITE_32X32, 46, 3),
+    SPRITE(-88, -16, SPRITE_32X32, 50, 3),
+    SPRITE(75, -13, SPRITE_16X32, 17, 5),
+    SPRITE(43, 11, SPRITE_32X8, 19, 5),
+    SPRITE(11, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-21, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-53, 11, SPRITE_32X8, 19, 5),
+    LAST_SPRITE(-85, 11, SPRITE_32X8, 19, 5)
+};
+
+static GXOamAttr menuSprite4[] = {
+    SPRITE(-40, -3, SPRITE_32X16, 54, 0),
+    SPRITE(-8, -3, SPRITE_32X16, 56, 0),
+    SPRITE(24, -3, SPRITE_32X16, 58, 0),
+    SPRITE(-80, -15, SPRITE_16X8, 60, 3),
+    SPRITE(72, -16, SPRITE_16X32, 61, 3),
+    SPRITE(40, -16, SPRITE_32X32, 63, 3),
+    SPRITE(8, -16, SPRITE_32X32, 63, 3),
+    SPRITE(-24, -16, SPRITE_32X32, 63, 3),
+    SPRITE(-56, -16, SPRITE_32X32, 63, 3),
+    SPRITE(-88, -16, SPRITE_32X32, 67, 3),
+    SPRITE(75, -13, SPRITE_16X32, 17, 5),
+    SPRITE(43, 11, SPRITE_32X8, 19, 5),
+    SPRITE(11, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-21, 11, SPRITE_32X8, 19, 5),
+    SPRITE(-53, 11, SPRITE_32X8, 19, 5),
+    LAST_SPRITE(-85, 11, SPRITE_32X8, 19, 5)
+};
+
+static GXOamAttr menuSprite108[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 393, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 395, 2),
+    SPRITE(18, -2, SPRITE_32X16, 397, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite174[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 353, 2),
+    SPRITE(-16, -3, SPRITE_32X16, 355, 2),
+    SPRITE(16, -3, SPRITE_32X16, 357, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite175[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 353, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 355, 2),
+    SPRITE(18, -1, SPRITE_32X16, 357, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite176[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 369, 2),
+    SPRITE(-16, -3, SPRITE_32X16, 371, 2),
+    SPRITE(16, -3, SPRITE_32X16, 373, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite177[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 369, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 371, 2),
+    SPRITE(18, -1, SPRITE_32X16, 373, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite178[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 375, 2),
+    SPRITE(-16, -3, SPRITE_32X16, 377, 2),
+    SPRITE(16, -3, SPRITE_32X16, 379, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite179[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 375, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 377, 2),
+    SPRITE(18, -1, SPRITE_32X16, 379, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite180[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 381, 2),
+    SPRITE(-16, -4, SPRITE_32X16, 383, 2),
+    SPRITE(16, -4, SPRITE_32X16, 385, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite181[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 381, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 383, 2),
+    SPRITE(18, -2, SPRITE_32X16, 385, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite182[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 387, 2),
+    SPRITE(-16, -4, SPRITE_32X16, 389, 2),
+    SPRITE(16, -4, SPRITE_32X16, 391, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite183[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 387, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 389, 2),
+    SPRITE(18, -2, SPRITE_32X16, 391, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite184[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 393, 2),
+    SPRITE(-16, -4, SPRITE_32X16, 395, 2),
+    SPRITE(16, -4, SPRITE_32X16, 397, 2),
+    SPRITE(48, -8, SPRITE_32X16, 359, 4),
+    SPRITE(48, 8, SPRITE_32X8, 361, 4),
+    SPRITE(16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 4),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 4),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 4),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite185[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 393, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 395, 2),
+    SPRITE(18, -2, SPRITE_32X16, 397, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 14),
+    SPRITE(51, 11, SPRITE_32X8, 361, 14),
+    SPRITE(19, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 14),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 14),
+    LAST_SPRITE(75, -5, SPRITE_8X16, 827, 14)
+};
+
+static GXOamAttr menuSprite97[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 353, 0),
+    SPRITE(-16, -3, SPRITE_32X16, 355, 0),
+    SPRITE(16, -3, SPRITE_32X16, 357, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite98[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 353, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 355, 2),
+    SPRITE(18, -1, SPRITE_32X16, 357, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite99[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 369, 0),
+    SPRITE(-16, -3, SPRITE_32X16, 371, 0),
+    SPRITE(16, -3, SPRITE_32X16, 373, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite100[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 369, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 371, 2),
+    SPRITE(18, -1, SPRITE_32X16, 373, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite101[] = {
+    SPRITE(-48, -3, SPRITE_32X16, 375, 0),
+    SPRITE(-16, -3, SPRITE_32X16, 377, 0),
+    SPRITE(16, -3, SPRITE_32X16, 379, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite102[] = {
+    SPRITE(-46, -1, SPRITE_32X16, 375, 2),
+    SPRITE(-14, -1, SPRITE_32X16, 377, 2),
+    SPRITE(18, -1, SPRITE_32X16, 379, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite103[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 381, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 383, 0),
+    SPRITE(16, -4, SPRITE_32X16, 385, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite104[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 381, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 383, 2),
+    SPRITE(18, -2, SPRITE_32X16, 385, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite105[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 387, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 389, 0),
+    SPRITE(16, -4, SPRITE_32X16, 391, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite106[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 387, 2),
+    SPRITE(-14, -2, SPRITE_32X16, 389, 2),
+    SPRITE(18, -2, SPRITE_32X16, 391, 2),
+    SPRITE(50, -6, SPRITE_32X16, 359, 4),
+    SPRITE(50, 10, SPRITE_32X8, 361, 4),
+    SPRITE(18, -6, SPRITE_32X16, 362, 4),
+    SPRITE(18, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-14, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-14, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-46, -6, SPRITE_32X16, 362, 4),
+    SPRITE(-46, 10, SPRITE_32X8, 364, 4),
+    SPRITE(-78, -6, SPRITE_32X16, 365, 4),
+    SPRITE(-78, 10, SPRITE_32X8, 367, 4),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite107[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 393, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 395, 0),
+    SPRITE(16, -4, SPRITE_32X16, 397, 0),
+    SPRITE(48, -8, SPRITE_32X16, 359, 3),
+    SPRITE(48, 8, SPRITE_32X8, 361, 3),
+    SPRITE(16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-16, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-16, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-48, -8, SPRITE_32X16, 362, 3),
+    SPRITE(-48, 8, SPRITE_32X8, 364, 3),
+    SPRITE(-80, -8, SPRITE_32X16, 365, 3),
+    SPRITE(-80, 8, SPRITE_32X8, 367, 3),
+    SPRITE(-77, 11, SPRITE_32X8, 364, 5),
+    SPRITE(51, 11, SPRITE_32X8, 361, 5),
+    SPRITE(19, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-13, 11, SPRITE_32X8, 364, 5),
+    SPRITE(-45, 11, SPRITE_32X8, 364, 5),
+    LAST_SPRITE(67, -5, SPRITE_16X16, 368, 5)
+};
+
+static GXOamAttr menuSprite145[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 20, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 22, 0),
+    SPRITE(16, -4, SPRITE_32X16, 24, 0),
+    SPRITE(8, -16, SPRITE_32X8, 726, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 726, 3),
+    SPRITE(-56, -16, SPRITE_32X8, 727, 3),
+    SPRITE(40, -16, SPRITE_16X8, 728, 3),
+    SPRITE(40, -8, SPRITE_16X16, 729, 3),
+    SPRITE(40, 8, SPRITE_16X8, 730, 3),
+    SPRITE(8, -8, SPRITE_32X16, 731, 3),
+    SPRITE(8, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 731, 3),
+    SPRITE(-24, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-56, -8, SPRITE_32X16, 734, 3),
+    SPRITE(-56, 8, SPRITE_32X8, 736, 3),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite146[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 20, 0),
+    SPRITE(-14, -2, SPRITE_32X16, 22, 0),
+    SPRITE(18, -2, SPRITE_32X16, 24, 0),
+    SPRITE(10, -14, SPRITE_32X8, 726, 4),
+    SPRITE(-22, -14, SPRITE_32X8, 726, 4),
+    SPRITE(-54, -14, SPRITE_32X8, 727, 4),
+    SPRITE(42, -14, SPRITE_16X8, 728, 4),
+    SPRITE(42, -6, SPRITE_16X16, 729, 4),
+    SPRITE(42, 10, SPRITE_16X8, 730, 4),
+    SPRITE(10, -6, SPRITE_32X16, 731, 4),
+    SPRITE(10, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-22, -6, SPRITE_32X16, 731, 4),
+    SPRITE(-22, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-54, -6, SPRITE_32X16, 734, 4),
+    SPRITE(-54, 10, SPRITE_32X8, 736, 4),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite147[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 37, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 39, 0),
+    SPRITE(16, -4, SPRITE_32X16, 41, 0),
+    SPRITE(40, -8, SPRITE_16X16, 729, 3),
+    SPRITE(40, 8, SPRITE_16X8, 730, 3),
+    SPRITE(8, -8, SPRITE_32X16, 731, 3),
+    SPRITE(8, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 731, 3),
+    SPRITE(-24, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-56, -8, SPRITE_32X16, 734, 3),
+    SPRITE(-56, 8, SPRITE_32X8, 736, 3),
+    SPRITE(40, -16, SPRITE_16X8, 737, 3),
+    SPRITE(8, -16, SPRITE_32X8, 738, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 738, 3),
+    SPRITE(-56, -16, SPRITE_32X8, 739, 3),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite148[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 37, 0),
+    SPRITE(-14, -2, SPRITE_32X16, 39, 0),
+    SPRITE(18, -2, SPRITE_32X16, 41, 0),
+    SPRITE(42, -6, SPRITE_16X16, 729, 4),
+    SPRITE(42, 10, SPRITE_16X8, 730, 4),
+    SPRITE(10, -6, SPRITE_32X16, 731, 4),
+    SPRITE(10, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-22, -6, SPRITE_32X16, 731, 4),
+    SPRITE(-22, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-54, -6, SPRITE_32X16, 734, 4),
+    SPRITE(-54, 10, SPRITE_32X8, 736, 4),
+    SPRITE(42, -14, SPRITE_16X8, 737, 4),
+    SPRITE(10, -14, SPRITE_32X8, 738, 4),
+    SPRITE(-22, -14, SPRITE_32X8, 738, 4),
+    SPRITE(-54, -14, SPRITE_32X8, 739, 4),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite149[] = {
+    SPRITE(-48, -4, SPRITE_32X16, 54, 0),
+    SPRITE(-16, -4, SPRITE_32X16, 56, 0),
+    SPRITE(16, -4, SPRITE_32X16, 58, 0),
+    SPRITE(40, -8, SPRITE_16X16, 729, 3),
+    SPRITE(40, 8, SPRITE_16X8, 730, 3),
+    SPRITE(8, -8, SPRITE_32X16, 731, 3),
+    SPRITE(8, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-24, -8, SPRITE_32X16, 731, 3),
+    SPRITE(-24, 8, SPRITE_32X8, 733, 3),
+    SPRITE(-56, -8, SPRITE_32X16, 734, 3),
+    SPRITE(-56, 8, SPRITE_32X8, 736, 3),
+    SPRITE(40, -16, SPRITE_16X8, 740, 3),
+    SPRITE(8, -16, SPRITE_32X8, 741, 3),
+    SPRITE(-24, -16, SPRITE_32X8, 741, 3),
+    SPRITE(-56, -16, SPRITE_32X8, 742, 3),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite150[] = {
+    SPRITE(-46, -2, SPRITE_32X16, 54, 0),
+    SPRITE(-14, -2, SPRITE_32X16, 56, 0),
+    SPRITE(18, -2, SPRITE_32X16, 58, 0),
+    SPRITE(42, -6, SPRITE_16X16, 729, 4),
+    SPRITE(42, 10, SPRITE_16X8, 730, 4),
+    SPRITE(10, -6, SPRITE_32X16, 731, 4),
+    SPRITE(10, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-22, -6, SPRITE_32X16, 731, 4),
+    SPRITE(-22, 10, SPRITE_32X8, 733, 4),
+    SPRITE(-54, -6, SPRITE_32X16, 734, 4),
+    SPRITE(-54, 10, SPRITE_32X8, 736, 4),
+    SPRITE(42, -14, SPRITE_16X8, 740, 4),
+    SPRITE(10, -14, SPRITE_32X8, 741, 4),
+    SPRITE(-22, -14, SPRITE_32X8, 741, 4),
+    SPRITE(-54, -14, SPRITE_32X8, 742, 4),
+    SPRITE(11, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 5),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 5),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 5),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 5)
+};
+
+static GXOamAttr menuSprite157[] = {
+    SPRITE(-40, -5, SPRITE_32X16, 256, 2),
+    SPRITE(-8, -5, SPRITE_32X16, 258, 2),
+    SPRITE(24, -5, SPRITE_16X16, 260, 2),
+    SPRITE(40, -16, SPRITE_16X8, 804, 4),
+    SPRITE(8, -16, SPRITE_32X8, 805, 4),
+    SPRITE(-24, -16, SPRITE_32X8, 805, 4),
+    SPRITE(-56, -16, SPRITE_32X8, 806, 4),
+    SPRITE(40, -8, SPRITE_16X16, 807, 4),
+    SPRITE(40, 8, SPRITE_16X8, 275, 4),
+    SPRITE(8, -8, SPRITE_32X16, 808, 4),
+    SPRITE(8, 8, SPRITE_32X8, 280, 4),
+    SPRITE(-24, -8, SPRITE_32X16, 808, 4),
+    SPRITE(-24, 8, SPRITE_32X8, 280, 4),
+    SPRITE(-56, -8, SPRITE_32X16, 810, 4),
+    SPRITE(-56, 8, SPRITE_32X8, 285, 4),
+    SPRITE(11, -13, SPRITE_32X32, 716, 14),
+    SPRITE(-21, -13, SPRITE_32X32, 716, 14),
+    SPRITE(-53, 3, SPRITE_32X16 | SPRITE_FLIP_H, 724, 14),
+    SPRITE(43, -13, SPRITE_16X16 | SPRITE_FLIP_V, 296, 14),
+    LAST_SPRITE(43, 3, SPRITE_16X16, 296, 14)
+};
+
+static GXOamAttr menuSprite216[] = {
+    SPRITE(-64, -7, SPRITE_32X16, 875, 3),
+    SPRITE(-32, -7, SPRITE_32X16, 877, 3),
+    SPRITE(0, -7, SPRITE_32X16, 879, 3),
+    SPRITE(32, -7, SPRITE_32X16, 881, 3),
+    SPRITE(56, 0, SPRITE_16X16, 368, 1),
+    SPRITE(56, -16, SPRITE_16X16, 834, 1),
+    SPRITE(24, 0, SPRITE_32X16, 883, 1),
+    SPRITE(24, -16, SPRITE_32X16, 835, 1),
+    SPRITE(-8, 0, SPRITE_32X16, 883, 1),
+    SPRITE(-8, -16, SPRITE_32X16, 835, 1),
+    SPRITE(-40, 0, SPRITE_32X16, 883, 1),
+    SPRITE(-40, -16, SPRITE_32X16, 835, 1),
+    SPRITE(-72, 0, SPRITE_32X16, 885, 1),
+    SPRITE(-72, -16, SPRITE_32X16, 460, 1),
+    SPRITE(59, 3, SPRITE_16X16, 368, 5),
+    SPRITE(59, -13, SPRITE_16X16, 834, 5),
+    SPRITE(27, 3, SPRITE_32X16, 883, 5),
+    SPRITE(-5, 3, SPRITE_32X16, 883, 5),
+    SPRITE(-37, 3, SPRITE_32X16, 883, 5),
+    LAST_SPRITE(-69, 3, SPRITE_32X16, 885, 5)
+};
+
+static GXOamAttr menuSprite217[] = {
+    SPRITE(-62, -5, SPRITE_32X16, 875, 0),
+    SPRITE(-30, -5, SPRITE_32X16, 877, 0),
+    SPRITE(2, -5, SPRITE_32X16, 879, 0),
+    SPRITE(34, -5, SPRITE_32X16, 881, 0),
+    SPRITE(58, 2, SPRITE_16X16, 887, 1),
+    SPRITE(58, -14, SPRITE_16X16, 842, 1),
+    SPRITE(26, 2, SPRITE_32X16, 888, 1),
+    SPRITE(26, -14, SPRITE_32X16, 844, 1),
+    SPRITE(-6, 2, SPRITE_32X16, 888, 1),
+    SPRITE(-6, -14, SPRITE_32X16, 844, 1),
+    SPRITE(-38, 2, SPRITE_32X16, 888, 1),
+    SPRITE(-38, -14, SPRITE_32X16, 844, 1),
+    SPRITE(-70, 2, SPRITE_32X16, 890, 1),
+    SPRITE(-70, -14, SPRITE_32X16, 466, 1),
+    SPRITE(59, 3, SPRITE_16X16, 368, 5),
+    SPRITE(59, -13, SPRITE_16X16, 834, 5),
+    SPRITE(27, 3, SPRITE_32X16, 883, 5),
+    SPRITE(-5, 3, SPRITE_32X16, 883, 5),
+    SPRITE(-37, 3, SPRITE_32X16, 883, 5),
+    LAST_SPRITE(-69, 3, SPRITE_32X16, 885, 5)
+};
+
+static GXOamAttr menuSprite131[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 626, 0),
+    SPRITE(-32, -6, SPRITE_32X16, 628, 0),
+    SPRITE(0, -6, SPRITE_32X16, 630, 0),
+    SPRITE(32, -6, SPRITE_32X16, 632, 0),
+    SPRITE(48, -32, SPRITE_32X32, 634, 1),
+    SPRITE(48, 0, SPRITE_32X16, 638, 1),
+    SPRITE(48, 16, SPRITE_32X8, 640, 1),
+    SPRITE(16, -32, SPRITE_32X32, 595, 1),
+    SPRITE(16, 0, SPRITE_32X16, 599, 1),
+    SPRITE(16, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 1),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 1),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 1),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite132[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 626, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 628, 2),
+    SPRITE(2, -4, SPRITE_32X16, 630, 2),
+    SPRITE(34, -4, SPRITE_32X16, 632, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 2),
+    SPRITE(50, 2, SPRITE_32X16, 638, 2),
+    SPRITE(50, 18, SPRITE_32X8, 640, 2),
+    SPRITE(18, -30, SPRITE_32X32, 595, 2),
+    SPRITE(18, 2, SPRITE_32X16, 599, 2),
+    SPRITE(18, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 2),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 2),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite133[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 643, 0),
+    SPRITE(-32, -6, SPRITE_32X16, 645, 0),
+    SPRITE(0, -6, SPRITE_32X16, 647, 0),
+    SPRITE(32, -6, SPRITE_32X16, 649, 0),
+    SPRITE(48, -32, SPRITE_32X32, 634, 7),
+    SPRITE(48, 0, SPRITE_32X16, 638, 7),
+    SPRITE(48, 16, SPRITE_32X8, 640, 7),
+    SPRITE(16, -32, SPRITE_32X32, 595, 7),
+    SPRITE(16, 0, SPRITE_32X16, 599, 7),
+    SPRITE(16, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 7),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 7),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 7),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite134[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 643, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 645, 2),
+    SPRITE(2, -4, SPRITE_32X16, 647, 2),
+    SPRITE(34, -4, SPRITE_32X16, 649, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 8),
+    SPRITE(50, 2, SPRITE_32X16, 638, 8),
+    SPRITE(50, 18, SPRITE_32X8, 640, 8),
+    SPRITE(18, -30, SPRITE_32X32, 595, 8),
+    SPRITE(18, 2, SPRITE_32X16, 599, 8),
+    SPRITE(18, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 8),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 8),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite139[] = {
+    SPRITE(-64, -7, SPRITE_32X16, 698, 0),
+    SPRITE(-32, -7, SPRITE_32X16, 700, 0),
+    SPRITE(0, -7, SPRITE_32X16, 702, 0),
+    SPRITE(32, -7, SPRITE_32X16, 704, 0),
+    SPRITE(48, -32, SPRITE_32X32, 634, 1),
+    SPRITE(48, 0, SPRITE_32X16, 638, 1),
+    SPRITE(48, 16, SPRITE_32X8, 640, 1),
+    SPRITE(16, -32, SPRITE_32X32, 595, 1),
+    SPRITE(16, 0, SPRITE_32X16, 599, 1),
+    SPRITE(16, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 1),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 1),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 1),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite140[] = {
+    SPRITE(-62, -5, SPRITE_32X16, 698, 2),
+    SPRITE(-30, -5, SPRITE_32X16, 700, 2),
+    SPRITE(2, -5, SPRITE_32X16, 702, 2),
+    SPRITE(34, -5, SPRITE_32X16, 704, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 2),
+    SPRITE(50, 2, SPRITE_32X16, 638, 2),
+    SPRITE(50, 18, SPRITE_32X8, 640, 2),
+    SPRITE(18, -30, SPRITE_32X32, 595, 2),
+    SPRITE(18, 2, SPRITE_32X16, 599, 2),
+    SPRITE(18, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 2),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 2),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite141[] = {
+    SPRITE(-64, -7, SPRITE_32X16, 706, 0),
+    SPRITE(-32, -7, SPRITE_32X16, 708, 0),
+    SPRITE(0, -7, SPRITE_32X16, 710, 0),
+    SPRITE(32, -7, SPRITE_32X16, 712, 0),
+    SPRITE(48, -32, SPRITE_32X32, 634, 7),
+    SPRITE(48, 0, SPRITE_32X16, 638, 7),
+    SPRITE(48, 16, SPRITE_32X8, 640, 7),
+    SPRITE(16, -32, SPRITE_32X32, 595, 7),
+    SPRITE(16, 0, SPRITE_32X16, 599, 7),
+    SPRITE(16, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 7),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 7),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 7),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite142[] = {
+    SPRITE(-62, -5, SPRITE_32X16, 706, 2),
+    SPRITE(-30, -5, SPRITE_32X16, 708, 2),
+    SPRITE(2, -5, SPRITE_32X16, 710, 2),
+    SPRITE(34, -5, SPRITE_32X16, 712, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 8),
+    SPRITE(50, 2, SPRITE_32X16, 638, 8),
+    SPRITE(50, 18, SPRITE_32X8, 640, 8),
+    SPRITE(18, -30, SPRITE_32X32, 595, 8),
+    SPRITE(18, 2, SPRITE_32X16, 599, 8),
+    SPRITE(18, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 8),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 8),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 5),
+    SPRITE(75, -13, SPRITE_8X32, 642, 5),
+    SPRITE(51, 19, SPRITE_32X8, 640, 5),
+    SPRITE(19, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite192[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 626, 2),
+    SPRITE(-32, -6, SPRITE_32X16, 628, 2),
+    SPRITE(0, -6, SPRITE_32X16, 630, 2),
+    SPRITE(32, -6, SPRITE_32X16, 632, 2),
+    SPRITE(48, -32, SPRITE_32X32, 634, 2),
+    SPRITE(48, 0, SPRITE_32X16, 638, 2),
+    SPRITE(48, 16, SPRITE_32X8, 640, 2),
+    SPRITE(16, -32, SPRITE_32X32, 595, 2),
+    SPRITE(16, 0, SPRITE_32X16, 599, 2),
+    SPRITE(16, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 2),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 2),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 2),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 2),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 2),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 2),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite193[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 626, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 628, 2),
+    SPRITE(2, -4, SPRITE_32X16, 630, 2),
+    SPRITE(34, -4, SPRITE_32X16, 632, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 2),
+    SPRITE(50, 2, SPRITE_32X16, 638, 2),
+    SPRITE(50, 18, SPRITE_32X8, 640, 2),
+    SPRITE(18, -30, SPRITE_32X32, 595, 2),
+    SPRITE(18, 2, SPRITE_32X16, 599, 2),
+    SPRITE(18, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 2),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 2),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite194[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 643, 2),
+    SPRITE(-32, -6, SPRITE_32X16, 645, 2),
+    SPRITE(0, -6, SPRITE_32X16, 647, 2),
+    SPRITE(32, -6, SPRITE_32X16, 649, 2),
+    SPRITE(48, -32, SPRITE_32X32, 634, 8),
+    SPRITE(48, 0, SPRITE_32X16, 638, 8),
+    SPRITE(48, 16, SPRITE_32X8, 640, 8),
+    SPRITE(16, -32, SPRITE_32X32, 595, 8),
+    SPRITE(16, 0, SPRITE_32X16, 599, 8),
+    SPRITE(16, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 8),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 8),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 8),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 8),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 8),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 8),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite195[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 643, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 645, 2),
+    SPRITE(2, -4, SPRITE_32X16, 647, 2),
+    SPRITE(34, -4, SPRITE_32X16, 649, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 8),
+    SPRITE(50, 2, SPRITE_32X16, 638, 8),
+    SPRITE(50, 18, SPRITE_32X8, 640, 8),
+    SPRITE(18, -30, SPRITE_32X32, 595, 8),
+    SPRITE(18, 2, SPRITE_32X16, 599, 8),
+    SPRITE(18, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 8),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 8),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite200[] = {
+    SPRITE(-64, -7, SPRITE_32X16, 698, 2),
+    SPRITE(-32, -7, SPRITE_32X16, 700, 2),
+    SPRITE(0, -7, SPRITE_32X16, 702, 2),
+    SPRITE(32, -7, SPRITE_32X16, 704, 2),
+    SPRITE(48, -32, SPRITE_32X32, 634, 2),
+    SPRITE(48, 0, SPRITE_32X16, 638, 2),
+    SPRITE(48, 16, SPRITE_32X8, 640, 2),
+    SPRITE(16, -32, SPRITE_32X32, 595, 2),
+    SPRITE(16, 0, SPRITE_32X16, 599, 2),
+    SPRITE(16, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 2),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 2),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 2),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 2),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 2),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 2),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 2),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite201[] = {
+    SPRITE(-62, -5, SPRITE_32X16, 698, 2),
+    SPRITE(-30, -5, SPRITE_32X16, 700, 2),
+    SPRITE(2, -5, SPRITE_32X16, 702, 2),
+    SPRITE(34, -5, SPRITE_32X16, 704, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 2),
+    SPRITE(50, 2, SPRITE_32X16, 638, 2),
+    SPRITE(50, 18, SPRITE_32X8, 640, 2),
+    SPRITE(18, -30, SPRITE_32X32, 595, 2),
+    SPRITE(18, 2, SPRITE_32X16, 599, 2),
+    SPRITE(18, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 2),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 2),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 2),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite202[] = {
+    SPRITE(-64, -7, SPRITE_32X16, 706, 2),
+    SPRITE(-32, -7, SPRITE_32X16, 708, 2),
+    SPRITE(0, -7, SPRITE_32X16, 710, 2),
+    SPRITE(32, -7, SPRITE_32X16, 712, 2),
+    SPRITE(48, -32, SPRITE_32X32, 634, 8),
+    SPRITE(48, 0, SPRITE_32X16, 638, 8),
+    SPRITE(48, 16, SPRITE_32X8, 640, 8),
+    SPRITE(16, -32, SPRITE_32X32, 595, 8),
+    SPRITE(16, 0, SPRITE_32X16, 599, 8),
+    SPRITE(16, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-16, -32, SPRITE_32X32, 595, 8),
+    SPRITE(-16, 0, SPRITE_32X16, 599, 8),
+    SPRITE(-16, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-48, -32, SPRITE_32X32, 595, 8),
+    SPRITE(-48, 0, SPRITE_32X16, 599, 8),
+    SPRITE(-48, 16, SPRITE_32X8, 601, 8),
+    SPRITE(-80, 0, SPRITE_32X16, 606, 8),
+    SPRITE(-80, 16, SPRITE_32X8, 608, 8),
+    SPRITE(-80, -32, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite203[] = {
+    SPRITE(-62, -5, SPRITE_32X16, 706, 2),
+    SPRITE(-30, -5, SPRITE_32X16, 708, 2),
+    SPRITE(2, -5, SPRITE_32X16, 710, 2),
+    SPRITE(34, -5, SPRITE_32X16, 712, 2),
+    SPRITE(50, -30, SPRITE_32X32, 634, 8),
+    SPRITE(50, 2, SPRITE_32X16, 638, 8),
+    SPRITE(50, 18, SPRITE_32X8, 640, 8),
+    SPRITE(18, -30, SPRITE_32X32, 595, 8),
+    SPRITE(18, 2, SPRITE_32X16, 599, 8),
+    SPRITE(18, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-14, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-14, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-14, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-46, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-46, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-46, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-78, 2, SPRITE_32X16, 606, 8),
+    SPRITE(-78, 18, SPRITE_32X8, 608, 8),
+    SPRITE(-78, -30, SPRITE_32X32, 602, 8),
+    SPRITE(75, -29, SPRITE_8X16, 641, 14),
+    SPRITE(75, -13, SPRITE_8X32, 642, 14),
+    SPRITE(51, 19, SPRITE_32X8, 640, 14),
+    SPRITE(19, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-13, 19, SPRITE_32X8, 601, 14),
+    SPRITE(-45, 19, SPRITE_32X8, 601, 14),
+    LAST_SPRITE(-77, 19, SPRITE_32X8, 608, 14)
+};
+
+static GXOamAttr menuSprite137[] = {
+    SPRITE(-48, -6, SPRITE_32X16, 683, 0),
+    SPRITE(-16, -6, SPRITE_32X16, 685, 0),
+    SPRITE(16, -6, SPRITE_32X16, 687, 0),
+    SPRITE(48, -6, SPRITE_32X16, 689, 0),
+    SPRITE(-88, -16, SPRITE_8X16, 660, 1),
+    SPRITE(-88, 0, SPRITE_8X8, 661, 1),
+    SPRITE(-96, -8, SPRITE_32X16, 680, 1),
+    SPRITE(-96, 8, SPRITE_32X8, 682, 1),
+    SPRITE(-96, -24, SPRITE_32X16, 691, 1),
+    SPRITE(64, 8, SPRITE_32X8, 668, 1),
+    SPRITE(-96, -24, SPRITE_32X32, 693, 1),
+    SPRITE(-96, 8, SPRITE_32X8, 697, 1),
+    SPRITE(32, 8, SPRITE_32X8, 675, 1),
+    SPRITE(0, 8, SPRITE_32X8, 675, 1),
+    SPRITE(-32, 8, SPRITE_32X8, 675, 1),
+    SPRITE(-64, 8, SPRITE_32X8, 675, 1),
+    SPRITE(64, -24, SPRITE_32X32, 662, 1),
+    SPRITE(32, -24, SPRITE_32X32, 669, 1),
+    SPRITE(0, -24, SPRITE_32X32, 669, 1),
+    SPRITE(-32, -24, SPRITE_32X32, 669, 1),
+    SPRITE(-64, -24, SPRITE_32X32, 669, 1),
+    SPRITE(-93, 11, SPRITE_32X8, 682, 5),
+    SPRITE(67, -21, SPRITE_32X32, 662, 5),
+    SPRITE(67, 11, SPRITE_32X8, 668, 5),
+    SPRITE(35, 11, SPRITE_32X8, 675, 5),
+    SPRITE(3, 11, SPRITE_32X8, 675, 5),
+    SPRITE(-29, 11, SPRITE_32X8, 675, 5),
+    LAST_SPRITE(-61, 11, SPRITE_32X8, 675, 5)
+};
+
+static GXOamAttr menuSprite138[] = {
+    SPRITE(-46, -4, SPRITE_32X16, 683, 2),
+    SPRITE(-14, -4, SPRITE_32X16, 685, 2),
+    SPRITE(18, -4, SPRITE_32X16, 687, 2),
+    SPRITE(50, -4, SPRITE_32X16, 689, 2),
+    SPRITE(-86, -14, SPRITE_8X16, 660, 2),
+    SPRITE(-86, 2, SPRITE_8X8, 661, 2),
+    SPRITE(-94, -6, SPRITE_32X16, 680, 2),
+    SPRITE(-94, 10, SPRITE_32X8, 682, 2),
+    SPRITE(-94, -22, SPRITE_32X16, 691, 2),
+    SPRITE(66, 10, SPRITE_32X8, 668, 2),
+    SPRITE(-94, -22, SPRITE_32X32, 693, 2),
+    SPRITE(-94, 10, SPRITE_32X8, 697, 2),
+    SPRITE(34, 10, SPRITE_32X8, 675, 2),
+    SPRITE(2, 10, SPRITE_32X8, 675, 2),
+    SPRITE(-30, 10, SPRITE_32X8, 675, 2),
+    SPRITE(-62, 10, SPRITE_32X8, 675, 2),
+    SPRITE(66, -22, SPRITE_32X32, 662, 2),
+    SPRITE(34, -22, SPRITE_32X32, 669, 2),
+    SPRITE(2, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-30, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-62, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-93, 11, SPRITE_32X8, 682, 5),
+    SPRITE(67, -21, SPRITE_32X32, 662, 5),
+    SPRITE(67, 11, SPRITE_32X8, 668, 5),
+    SPRITE(35, 11, SPRITE_32X8, 675, 5),
+    SPRITE(3, 11, SPRITE_32X8, 675, 5),
+    SPRITE(-29, 11, SPRITE_32X8, 675, 5),
+    LAST_SPRITE(-61, 11, SPRITE_32X8, 675, 5)
+};
+
+static GXOamAttr menuSprite198[] = {
+    SPRITE(-48, -6, SPRITE_32X16, 683, 2),
+    SPRITE(-16, -6, SPRITE_32X16, 685, 2),
+    SPRITE(16, -6, SPRITE_32X16, 687, 2),
+    SPRITE(48, -6, SPRITE_32X16, 689, 2),
+    SPRITE(-88, -16, SPRITE_8X16, 660, 2),
+    SPRITE(-88, 0, SPRITE_8X8, 661, 2),
+    SPRITE(-96, -8, SPRITE_32X16, 680, 2),
+    SPRITE(-96, 8, SPRITE_32X8, 682, 2),
+    SPRITE(-96, -24, SPRITE_32X16, 691, 2),
+    SPRITE(64, 8, SPRITE_32X8, 668, 2),
+    SPRITE(-96, -24, SPRITE_32X32, 693, 2),
+    SPRITE(-96, 8, SPRITE_32X8, 697, 2),
+    SPRITE(32, 8, SPRITE_32X8, 675, 2),
+    SPRITE(0, 8, SPRITE_32X8, 675, 2),
+    SPRITE(-32, 8, SPRITE_32X8, 675, 2),
+    SPRITE(-64, 8, SPRITE_32X8, 675, 2),
+    SPRITE(64, -24, SPRITE_32X32, 662, 2),
+    SPRITE(32, -24, SPRITE_32X32, 669, 2),
+    SPRITE(0, -24, SPRITE_32X32, 669, 2),
+    SPRITE(-32, -24, SPRITE_32X32, 669, 2),
+    SPRITE(-64, -24, SPRITE_32X32, 669, 2),
+    SPRITE(-93, 11, SPRITE_32X8, 682, 14),
+    SPRITE(67, -21, SPRITE_32X32, 662, 14),
+    SPRITE(67, 11, SPRITE_32X8, 668, 14),
+    SPRITE(35, 11, SPRITE_32X8, 675, 14),
+    SPRITE(3, 11, SPRITE_32X8, 675, 14),
+    SPRITE(-29, 11, SPRITE_32X8, 675, 14),
+    LAST_SPRITE(-61, 11, SPRITE_32X8, 675, 14)
+};
+
+static GXOamAttr menuSprite199[] = {
+    SPRITE(-46, -4, SPRITE_32X16, 683, 2),
+    SPRITE(-14, -4, SPRITE_32X16, 685, 2),
+    SPRITE(18, -4, SPRITE_32X16, 687, 2),
+    SPRITE(50, -4, SPRITE_32X16, 689, 2),
+    SPRITE(-86, -14, SPRITE_8X16, 660, 2),
+    SPRITE(-86, 2, SPRITE_8X8, 661, 2),
+    SPRITE(-94, -6, SPRITE_32X16, 680, 2),
+    SPRITE(-94, 10, SPRITE_32X8, 682, 2),
+    SPRITE(-94, -22, SPRITE_32X16, 691, 2),
+    SPRITE(66, 10, SPRITE_32X8, 668, 2),
+    SPRITE(-94, -22, SPRITE_32X32, 693, 2),
+    SPRITE(-94, 10, SPRITE_32X8, 697, 2),
+    SPRITE(34, 10, SPRITE_32X8, 675, 2),
+    SPRITE(2, 10, SPRITE_32X8, 675, 2),
+    SPRITE(-30, 10, SPRITE_32X8, 675, 2),
+    SPRITE(-62, 10, SPRITE_32X8, 675, 2),
+    SPRITE(66, -22, SPRITE_32X32, 662, 2),
+    SPRITE(34, -22, SPRITE_32X32, 669, 2),
+    SPRITE(2, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-30, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-62, -22, SPRITE_32X32, 669, 2),
+    SPRITE(-93, 11, SPRITE_32X8, 682, 14),
+    SPRITE(67, -21, SPRITE_32X32, 662, 14),
+    SPRITE(67, 11, SPRITE_32X8, 668, 14),
+    SPRITE(35, 11, SPRITE_32X8, 675, 14),
+    SPRITE(3, 11, SPRITE_32X8, 675, 14),
+    SPRITE(-29, 11, SPRITE_32X8, 675, 14),
+    LAST_SPRITE(-61, 11, SPRITE_32X8, 675, 14)
+};
+
+static GXOamAttr menuSprite126[] = {
+    SPRITE(-70, 18, SPRITE_32X16, 523, 2),
+    SPRITE(-38, 18, SPRITE_32X16, 525, 2),
+    SPRITE(-6, 18, SPRITE_32X16, 527, 2),
+    SPRITE(26, 18, SPRITE_32X16, 529, 2),
+    SPRITE(66, -22, SPRITE_16X32, 531, 13),
+    SPRITE(50, -22, SPRITE_16X32, 531, 13),
+    SPRITE(34, -22, SPRITE_16X32, 531, 13),
+    SPRITE(-78, -22, SPRITE_64X32, 533, 13),
+    SPRITE(-14, -22, SPRITE_32X32, 541, 13),
+    SPRITE(18, -22, SPRITE_16X32, 531, 13),
+    SPRITE(82, -22, SPRITE_8X32, 545, 4),
+    SPRITE(-86, -22, SPRITE_8X32, 546, 3),
+    SPRITE(74, 10, SPRITE_16X32, 547, 4),
+    SPRITE(42, 10, SPRITE_32X32, 549, 4),
+    SPRITE(10, 10, SPRITE_32X32, 549, 4),
+    SPRITE(-22, 10, SPRITE_32X32, 549, 4),
+    SPRITE(-54, 10, SPRITE_32X32, 549, 4),
+    SPRITE(-86, 10, SPRITE_32X32, 553, 4),
+    SPRITE(74, -38, SPRITE_16X16, 557, 4),
+    SPRITE(42, -38, SPRITE_32X16, 558, 4),
+    SPRITE(10, -38, SPRITE_32X16, 558, 4),
+    SPRITE(-22, -38, SPRITE_32X16, 558, 4),
+    SPRITE(-54, -38, SPRITE_32X16, 558, 4),
+    SPRITE(-86, -38, SPRITE_32X16, 560, 4),
+    SPRITE(83, -21, SPRITE_8X32, 483, 5),
+    SPRITE(75, -37, SPRITE_16X16, 515, 5),
+    SPRITE(75, 11, SPRITE_16X32, 503, 5),
+    SPRITE(43, 27, SPRITE_32X16, 519, 5),
+    SPRITE(11, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-21, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-53, 27, SPRITE_32X16, 519, 5),
+    LAST_SPRITE(-85, 27, SPRITE_32X16, 521, 5)
+};
+
+static GXOamAttr menuSprite125[] = {
+    SPRITE(-72, 16, SPRITE_32X16, 523, 0),
+    SPRITE(-40, 16, SPRITE_32X16, 525, 0),
+    SPRITE(-8, 16, SPRITE_32X16, 527, 0),
+    SPRITE(24, 16, SPRITE_32X16, 529, 0),
+    SPRITE(64, -24, SPRITE_16X32, 531, 9),
+    SPRITE(48, -24, SPRITE_16X32, 531, 9),
+    SPRITE(32, -24, SPRITE_16X32, 531, 9),
+    SPRITE(-80, -24, SPRITE_64X32, 533, 9),
+    SPRITE(-16, -24, SPRITE_32X32, 541, 9),
+    SPRITE(16, -24, SPRITE_16X32, 531, 9),
+    SPRITE(80, -24, SPRITE_8X32, 545, 3),
+    SPRITE(-88, -24, SPRITE_8X32, 546, 3),
+    SPRITE(72, 8, SPRITE_16X32, 547, 3),
+    SPRITE(40, 8, SPRITE_32X32, 549, 3),
+    SPRITE(8, 8, SPRITE_32X32, 549, 3),
+    SPRITE(-24, 8, SPRITE_32X32, 549, 3),
+    SPRITE(-56, 8, SPRITE_32X32, 549, 3),
+    SPRITE(-88, 8, SPRITE_32X32, 553, 3),
+    SPRITE(72, -40, SPRITE_16X16, 557, 3),
+    SPRITE(40, -40, SPRITE_32X16, 558, 3),
+    SPRITE(8, -40, SPRITE_32X16, 558, 3),
+    SPRITE(-24, -40, SPRITE_32X16, 558, 3),
+    SPRITE(-56, -40, SPRITE_32X16, 558, 3),
+    SPRITE(-88, -40, SPRITE_32X16, 560, 3),
+    SPRITE(83, -21, SPRITE_8X32, 483, 5),
+    SPRITE(75, -37, SPRITE_16X16, 515, 5),
+    SPRITE(75, -21, SPRITE_8X32, 518, 5),
+    SPRITE(75, 11, SPRITE_16X32, 503, 5),
+    SPRITE(43, 27, SPRITE_32X16, 519, 5),
+    SPRITE(11, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-21, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-53, 27, SPRITE_32X16, 519, 5),
+    LAST_SPRITE(-85, 27, SPRITE_32X16, 521, 5)
+};
+
+static GXOamAttr menuSprite135[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 651, 0),
+    SPRITE(-32, -6, SPRITE_32X16, 653, 0),
+    SPRITE(0, -6, SPRITE_32X16, 655, 0),
+    SPRITE(32, -6, SPRITE_32X16, 657, 0),
+    SPRITE(64, -6, SPRITE_16X16, 659, 0),
+    SPRITE(-88, -16, SPRITE_8X16, 660, 1),
+    SPRITE(-88, 0, SPRITE_8X8, 661, 1),
+    SPRITE(64, -32, SPRITE_32X32, 662, 1),
+    SPRITE(64, 0, SPRITE_32X16, 666, 1),
+    SPRITE(64, 16, SPRITE_32X8, 668, 1),
+    SPRITE(32, -32, SPRITE_32X32, 669, 1),
+    SPRITE(32, 0, SPRITE_32X16, 673, 1),
+    SPRITE(32, 16, SPRITE_32X8, 675, 1),
+    SPRITE(0, -32, SPRITE_32X32, 669, 1),
+    SPRITE(0, 0, SPRITE_32X16, 673, 1),
+    SPRITE(0, 16, SPRITE_32X8, 675, 1),
+    SPRITE(-32, -32, SPRITE_32X32, 669, 1),
+    SPRITE(-32, 0, SPRITE_32X16, 673, 1),
+    SPRITE(-32, 16, SPRITE_32X8, 675, 1),
+    SPRITE(-64, -32, SPRITE_32X32, 669, 1),
+    SPRITE(-64, 0, SPRITE_32X16, 673, 1),
+    SPRITE(-64, 16, SPRITE_32X8, 675, 1),
+    SPRITE(-96, -32, SPRITE_32X32, 676, 1),
+    SPRITE(-96, 0, SPRITE_32X16, 680, 1),
+    SPRITE(-96, 16, SPRITE_32X8, 682, 1),
+    SPRITE(67, -29, SPRITE_32X32, 662, 5),
+    SPRITE(67, 3, SPRITE_32X16, 666, 5),
+    SPRITE(67, 19, SPRITE_32X8, 668, 5),
+    SPRITE(35, 19, SPRITE_32X8, 675, 5),
+    SPRITE(3, 19, SPRITE_32X8, 675, 5),
+    SPRITE(-29, 19, SPRITE_32X8, 675, 5),
+    SPRITE(-61, 19, SPRITE_32X8, 675, 5),
+    LAST_SPRITE(-93, 19, SPRITE_32X8, 682, 5)
+};
+
+static GXOamAttr menuSprite136[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 651, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 653, 2),
+    SPRITE(2, -4, SPRITE_32X16, 655, 2),
+    SPRITE(34, -4, SPRITE_32X16, 657, 2),
+    SPRITE(66, -4, SPRITE_16X16, 659, 2),
+    SPRITE(-86, -14, SPRITE_8X16, 660, 2),
+    SPRITE(-86, 2, SPRITE_8X8, 661, 2),
+    SPRITE(66, -30, SPRITE_32X32, 662, 2),
+    SPRITE(66, 2, SPRITE_32X16, 666, 2),
+    SPRITE(66, 18, SPRITE_32X8, 668, 2),
+    SPRITE(34, -30, SPRITE_32X32, 669, 2),
+    SPRITE(34, 2, SPRITE_32X16, 673, 2),
+    SPRITE(34, 18, SPRITE_32X8, 675, 2),
+    SPRITE(2, -30, SPRITE_32X32, 669, 2),
+    SPRITE(2, 2, SPRITE_32X16, 673, 2),
+    SPRITE(2, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-30, -30, SPRITE_32X32, 669, 2),
+    SPRITE(-30, 2, SPRITE_32X16, 673, 2),
+    SPRITE(-30, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-62, -30, SPRITE_32X32, 669, 2),
+    SPRITE(-62, 2, SPRITE_32X16, 673, 2),
+    SPRITE(-62, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-94, -30, SPRITE_32X32, 676, 2),
+    SPRITE(-94, 2, SPRITE_32X16, 680, 2),
+    SPRITE(-94, 18, SPRITE_32X8, 682, 2),
+    SPRITE(67, -29, SPRITE_32X32, 662, 5),
+    SPRITE(67, 3, SPRITE_32X16, 666, 5),
+    SPRITE(67, 19, SPRITE_32X8, 668, 5),
+    SPRITE(35, 19, SPRITE_32X8, 675, 5),
+    SPRITE(3, 19, SPRITE_32X8, 675, 5),
+    SPRITE(-29, 19, SPRITE_32X8, 675, 5),
+    SPRITE(-61, 19, SPRITE_32X8, 675, 5),
+    LAST_SPRITE(-93, 19, SPRITE_32X8, 682, 5)
+};
+
+static GXOamAttr menuSprite196[] = {
+    SPRITE(-64, -6, SPRITE_32X16, 651, 2),
+    SPRITE(-32, -6, SPRITE_32X16, 653, 2),
+    SPRITE(0, -6, SPRITE_32X16, 655, 2),
+    SPRITE(32, -6, SPRITE_32X16, 657, 2),
+    SPRITE(64, -6, SPRITE_16X16, 659, 2),
+    SPRITE(-88, -16, SPRITE_8X16, 660, 2),
+    SPRITE(-88, 0, SPRITE_8X8, 661, 2),
+    SPRITE(64, -32, SPRITE_32X32, 662, 2),
+    SPRITE(64, 0, SPRITE_32X16, 666, 2),
+    SPRITE(64, 16, SPRITE_32X8, 668, 2),
+    SPRITE(32, -32, SPRITE_32X32, 669, 2),
+    SPRITE(32, 0, SPRITE_32X16, 673, 2),
+    SPRITE(32, 16, SPRITE_32X8, 675, 2),
+    SPRITE(0, -32, SPRITE_32X32, 669, 2),
+    SPRITE(0, 0, SPRITE_32X16, 673, 2),
+    SPRITE(0, 16, SPRITE_32X8, 675, 2),
+    SPRITE(-32, -32, SPRITE_32X32, 669, 2),
+    SPRITE(-32, 0, SPRITE_32X16, 673, 2),
+    SPRITE(-32, 16, SPRITE_32X8, 675, 2),
+    SPRITE(-64, -32, SPRITE_32X32, 669, 2),
+    SPRITE(-64, 0, SPRITE_32X16, 673, 2),
+    SPRITE(-64, 16, SPRITE_32X8, 675, 2),
+    SPRITE(-96, -32, SPRITE_32X32, 676, 2),
+    SPRITE(-96, 0, SPRITE_32X16, 680, 2),
+    SPRITE(-96, 16, SPRITE_32X8, 682, 2),
+    SPRITE(67, -29, SPRITE_32X32, 662, 14),
+    SPRITE(67, 3, SPRITE_32X16, 666, 14),
+    SPRITE(67, 19, SPRITE_32X8, 668, 14),
+    SPRITE(35, 19, SPRITE_32X8, 675, 14),
+    SPRITE(3, 19, SPRITE_32X8, 675, 14),
+    SPRITE(-29, 19, SPRITE_32X8, 675, 14),
+    SPRITE(-61, 19, SPRITE_32X8, 675, 14),
+    LAST_SPRITE(-93, 19, SPRITE_32X8, 682, 14)
+};
+
+static GXOamAttr menuSprite197[] = {
+    SPRITE(-62, -4, SPRITE_32X16, 651, 2),
+    SPRITE(-30, -4, SPRITE_32X16, 653, 2),
+    SPRITE(2, -4, SPRITE_32X16, 655, 2),
+    SPRITE(34, -4, SPRITE_32X16, 657, 2),
+    SPRITE(66, -4, SPRITE_16X16, 659, 2),
+    SPRITE(-86, -14, SPRITE_8X16, 660, 2),
+    SPRITE(-86, 2, SPRITE_8X8, 661, 2),
+    SPRITE(66, -30, SPRITE_32X32, 662, 2),
+    SPRITE(66, 2, SPRITE_32X16, 666, 2),
+    SPRITE(66, 18, SPRITE_32X8, 668, 2),
+    SPRITE(34, -30, SPRITE_32X32, 669, 2),
+    SPRITE(34, 2, SPRITE_32X16, 673, 2),
+    SPRITE(34, 18, SPRITE_32X8, 675, 2),
+    SPRITE(2, -30, SPRITE_32X32, 669, 2),
+    SPRITE(2, 2, SPRITE_32X16, 673, 2),
+    SPRITE(2, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-30, -30, SPRITE_32X32, 669, 2),
+    SPRITE(-30, 2, SPRITE_32X16, 673, 2),
+    SPRITE(-30, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-62, -30, SPRITE_32X32, 669, 2),
+    SPRITE(-62, 2, SPRITE_32X16, 673, 2),
+    SPRITE(-62, 18, SPRITE_32X8, 675, 2),
+    SPRITE(-94, -30, SPRITE_32X32, 676, 2),
+    SPRITE(-94, 2, SPRITE_32X16, 680, 2),
+    SPRITE(-94, 18, SPRITE_32X8, 682, 2),
+    SPRITE(67, -29, SPRITE_32X32, 662, 14),
+    SPRITE(67, 3, SPRITE_32X16, 666, 14),
+    SPRITE(67, 19, SPRITE_32X8, 668, 14),
+    SPRITE(35, 19, SPRITE_32X8, 675, 14),
+    SPRITE(3, 19, SPRITE_32X8, 675, 14),
+    SPRITE(-29, 19, SPRITE_32X8, 675, 14),
+    SPRITE(-61, 19, SPRITE_32X8, 675, 14),
+    LAST_SPRITE(-93, 19, SPRITE_32X8, 682, 14)
+};
+
+static GXOamAttr menuSprite123[] = {
+    SPRITE(-88, 16, SPRITE_32X16, 469, 0),
+    SPRITE(-56, 16, SPRITE_32X16, 471, 0),
+    SPRITE(-24, 16, SPRITE_32X16, 473, 0),
+    SPRITE(8, 16, SPRITE_32X16, 475, 0),
+    SPRITE(-96, -24, SPRITE_32X32, 477, 9),
+    SPRITE(-64, -24, SPRITE_16X32, 481, 9),
+    SPRITE(96, -24, SPRITE_8X32, 483, 1),
+    SPRITE(-104, -24, SPRITE_8X32, 484, 1),
+    SPRITE(48, -24, SPRITE_32X32, 485, 12),
+    SPRITE(80, -24, SPRITE_16X32, 489, 12),
+    SPRITE(0, -24, SPRITE_32X32, 491, 11),
+    SPRITE(32, -24, SPRITE_16X32, 495, 11),
+    SPRITE(-48, -24, SPRITE_32X32, 497, 10),
+    SPRITE(-16, -24, SPRITE_16X32, 501, 10),
+    SPRITE(88, 8, SPRITE_16X32, 503, 1),
+    SPRITE(56, 8, SPRITE_32X32, 505, 1),
+    SPRITE(24, 8, SPRITE_32X32, 505, 1),
+    SPRITE(-8, 8, SPRITE_32X32, 505, 1),
+    SPRITE(-40, 8, SPRITE_32X32, 505, 1),
+    SPRITE(-72, 8, SPRITE_32X32, 505, 1),
+    SPRITE(-104, 8, SPRITE_32X32, 509, 1),
+    SPRITE(-104, -40, SPRITE_32X16, 513, 1),
+    SPRITE(88, -40, SPRITE_16X16, 515, 1),
+    SPRITE(56, -40, SPRITE_32X16, 516, 1),
+    SPRITE(24, -40, SPRITE_32X16, 516, 1),
+    SPRITE(-8, -40, SPRITE_32X16, 516, 1),
+    SPRITE(-40, -40, SPRITE_32X16, 516, 1),
+    SPRITE(-72, -40, SPRITE_32X16, 516, 1),
+    SPRITE(99, -21, SPRITE_8X32, 483, 5),
+    SPRITE(91, -37, SPRITE_16X16, 515, 5),
+    SPRITE(91, -21, SPRITE_8X32, 518, 5),
+    SPRITE(91, 11, SPRITE_16X32, 503, 5),
+    SPRITE(59, 27, SPRITE_32X16, 519, 5),
+    SPRITE(27, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-5, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-37, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-69, 27, SPRITE_32X16, 519, 5),
+    LAST_SPRITE(-101, 27, SPRITE_32X16, 521, 5)
+};
+
+static GXOamAttr menuSprite124[] = {
+    SPRITE(-86, 18, SPRITE_32X16, 469, 2),
+    SPRITE(-54, 18, SPRITE_32X16, 471, 2),
+    SPRITE(-22, 18, SPRITE_32X16, 473, 2),
+    SPRITE(10, 18, SPRITE_32X16, 475, 2),
+    SPRITE(-94, -22, SPRITE_32X32, 477, 13),
+    SPRITE(-62, -22, SPRITE_16X32, 481, 13),
+    SPRITE(-102, -22, SPRITE_8X32, 484, 2),
+    SPRITE(98, -22, SPRITE_8X32, 483, 2),
+    SPRITE(50, -22, SPRITE_32X32, 485, 13),
+    SPRITE(82, -22, SPRITE_16X32, 489, 13),
+    SPRITE(2, -22, SPRITE_32X32, 491, 13),
+    SPRITE(34, -22, SPRITE_16X32, 495, 13),
+    SPRITE(-46, -22, SPRITE_32X32, 497, 13),
+    SPRITE(-14, -22, SPRITE_16X32, 501, 13),
+    SPRITE(-102, -38, SPRITE_32X16, 513, 2),
+    SPRITE(90, 10, SPRITE_16X32, 503, 2),
+    SPRITE(58, 10, SPRITE_32X32, 505, 2),
+    SPRITE(26, 10, SPRITE_32X32, 505, 2),
+    SPRITE(-6, 10, SPRITE_32X32, 505, 2),
+    SPRITE(-38, 10, SPRITE_32X32, 505, 2),
+    SPRITE(-70, 10, SPRITE_32X32, 505, 2),
+    SPRITE(-102, 10, SPRITE_32X32, 509, 2),
+    SPRITE(90, -38, SPRITE_16X16, 515, 2),
+    SPRITE(58, -38, SPRITE_32X16, 516, 2),
+    SPRITE(26, -38, SPRITE_32X16, 516, 2),
+    SPRITE(-6, -38, SPRITE_32X16, 516, 2),
+    SPRITE(-38, -38, SPRITE_32X16, 516, 2),
+    SPRITE(-70, -38, SPRITE_32X16, 516, 2),
+    SPRITE(99, -21, SPRITE_8X32, 483, 5),
+    SPRITE(91, -37, SPRITE_16X16, 515, 5),
+    SPRITE(91, -21, SPRITE_8X32, 518, 5),
+    SPRITE(91, 11, SPRITE_16X32, 503, 5),
+    SPRITE(59, 27, SPRITE_32X16, 519, 5),
+    SPRITE(27, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-5, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-37, 27, SPRITE_32X16, 519, 5),
+    SPRITE(-69, 27, SPRITE_32X16, 519, 5),
+    LAST_SPRITE(-101, 27, SPRITE_32X16, 521, 5)
+};
+
+static GXOamAttr menuSprite129[] = {
+    SPRITE(83, -26, SPRITE_32X32, 609, 3),
+    SPRITE(83, 6, SPRITE_32X8, 613, 3),
+    SPRITE(51, -18, SPRITE_32X32, 614, 3),
+    SPRITE(-92, -8, SPRITE_32X16, 618, 1),
+    SPRITE(-60, -8, SPRITE_32X16, 620, 1),
+    SPRITE(-28, -8, SPRITE_32X16, 622, 1),
+    SPRITE(4, -8, SPRITE_32X16, 624, 1),
+    SPRITE(-116, -8, SPRITE_16X16, 576, 0),
+    SPRITE(104, -32, SPRITE_16X32, 577, 7),
+    SPRITE(104, 0, SPRITE_16X16, 579, 7),
+    SPRITE(104, 16, SPRITE_16X8, 580, 7),
+    SPRITE(72, -32, SPRITE_32X32, 581, 7),
+    SPRITE(72, 0, SPRITE_32X16, 585, 7),
+    SPRITE(72, 16, SPRITE_32X8, 587, 7),
+    SPRITE(40, -32, SPRITE_32X32, 588, 7),
+    SPRITE(40, 0, SPRITE_32X16, 592, 7),
+    SPRITE(40, 16, SPRITE_32X8, 594, 7),
+    SPRITE(8, -32, SPRITE_32X32, 595, 7),
+    SPRITE(8, 0, SPRITE_32X16, 599, 7),
+    SPRITE(8, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-24, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-24, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-24, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-56, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-56, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-56, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-88, -32, SPRITE_32X32, 595, 7),
+    SPRITE(-88, 0, SPRITE_32X16, 599, 7),
+    SPRITE(-88, 16, SPRITE_32X8, 601, 7),
+    SPRITE(-120, -32, SPRITE_32X32, 602, 7),
+    SPRITE(-120, 0, SPRITE_32X16, 606, 7),
+    SPRITE(-120, 16, SPRITE_32X8, 608, 7),
+    SPRITE(107, -29, SPRITE_16X32, 577, 5),
+    SPRITE(107, 3, SPRITE_16X16, 579, 5),
+    SPRITE(107, 19, SPRITE_16X8, 580, 5),
+    SPRITE(75, 19, SPRITE_32X8, 587, 5),
+    SPRITE(43, 19, SPRITE_32X8, 594, 5),
+    SPRITE(11, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-21, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-53, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-85, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-117, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite130[] = {
+    SPRITE(85, -24, SPRITE_32X32, 609, 4),
+    SPRITE(85, 8, SPRITE_32X8, 613, 4),
+    SPRITE(53, -16, SPRITE_32X32, 614, 4),
+    SPRITE(-90, -6, SPRITE_32X16, 618, 2),
+    SPRITE(-58, -6, SPRITE_32X16, 620, 2),
+    SPRITE(-26, -6, SPRITE_32X16, 622, 2),
+    SPRITE(6, -6, SPRITE_32X16, 624, 2),
+    SPRITE(-114, -6, SPRITE_16X16, 576, 2),
+    SPRITE(106, -30, SPRITE_16X32, 577, 8),
+    SPRITE(106, 2, SPRITE_16X16, 579, 8),
+    SPRITE(106, 18, SPRITE_16X8, 580, 8),
+    SPRITE(74, -30, SPRITE_32X32, 581, 8),
+    SPRITE(74, 2, SPRITE_32X16, 585, 8),
+    SPRITE(74, 18, SPRITE_32X8, 587, 8),
+    SPRITE(42, -30, SPRITE_32X32, 588, 8),
+    SPRITE(42, 2, SPRITE_32X16, 592, 8),
+    SPRITE(42, 18, SPRITE_32X8, 594, 8),
+    SPRITE(10, -30, SPRITE_32X32, 595, 8),
+    SPRITE(10, 2, SPRITE_32X16, 599, 8),
+    SPRITE(10, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-22, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-22, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-22, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-54, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-54, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-54, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-86, -30, SPRITE_32X32, 595, 8),
+    SPRITE(-86, 2, SPRITE_32X16, 599, 8),
+    SPRITE(-86, 18, SPRITE_32X8, 601, 8),
+    SPRITE(-118, -30, SPRITE_32X32, 602, 8),
+    SPRITE(-118, 2, SPRITE_32X16, 606, 8),
+    SPRITE(-118, 18, SPRITE_32X8, 608, 8),
+    SPRITE(107, -29, SPRITE_16X32, 577, 5),
+    SPRITE(107, 3, SPRITE_16X16, 579, 5),
+    SPRITE(107, 19, SPRITE_16X8, 580, 5),
+    SPRITE(75, 19, SPRITE_32X8, 587, 5),
+    SPRITE(43, 19, SPRITE_32X8, 594, 5),
+    SPRITE(11, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-21, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-53, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-85, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-117, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite127[] = {
+    SPRITE(51, -28, SPRITE_32X32 | SPRITE_FLIP_H, 562, 0),
+    SPRITE(51, 4, SPRITE_32X16 | SPRITE_FLIP_H, 566, 0),
+    SPRITE(83, -28, SPRITE_32X32, 562, 0),
+    SPRITE(83, 4, SPRITE_32X16, 566, 0),
+    SPRITE(-92, -8, SPRITE_32X16, 568, 1),
+    SPRITE(-60, -8, SPRITE_32X16, 570, 1),
+    SPRITE(-28, -8, SPRITE_32X16, 572, 1),
+    SPRITE(4, -8, SPRITE_32X16, 574, 1),
+    SPRITE(-116, -8, SPRITE_16X16, 576, 0),
+    SPRITE(104, -32, SPRITE_16X32, 577, 1),
+    SPRITE(104, 0, SPRITE_16X16, 579, 1),
+    SPRITE(104, 16, SPRITE_16X8, 580, 1),
+    SPRITE(72, -32, SPRITE_32X32, 581, 1),
+    SPRITE(72, 0, SPRITE_32X16, 585, 1),
+    SPRITE(72, 16, SPRITE_32X8, 587, 1),
+    SPRITE(40, -32, SPRITE_32X32, 588, 1),
+    SPRITE(40, 0, SPRITE_32X16, 592, 1),
+    SPRITE(40, 16, SPRITE_32X8, 594, 1),
+    SPRITE(8, -32, SPRITE_32X32, 595, 1),
+    SPRITE(8, 0, SPRITE_32X16, 599, 1),
+    SPRITE(8, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-24, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-24, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-24, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-56, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-56, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-56, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-88, -32, SPRITE_32X32, 595, 1),
+    SPRITE(-88, 0, SPRITE_32X16, 599, 1),
+    SPRITE(-88, 16, SPRITE_32X8, 601, 1),
+    SPRITE(-120, -32, SPRITE_32X32, 602, 1),
+    SPRITE(-120, 0, SPRITE_32X16, 606, 1),
+    SPRITE(-120, 16, SPRITE_32X8, 608, 1),
+    SPRITE(107, -29, SPRITE_16X32, 577, 5),
+    SPRITE(107, 3, SPRITE_16X16, 579, 5),
+    SPRITE(107, 19, SPRITE_16X8, 580, 5),
+    SPRITE(75, 19, SPRITE_32X8, 587, 5),
+    SPRITE(43, 19, SPRITE_32X8, 594, 5),
+    SPRITE(11, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-21, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-53, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-85, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-117, 19, SPRITE_32X8, 608, 5)
+};
+
+static GXOamAttr menuSprite128[] = {
+    SPRITE(53, -26, SPRITE_32X32 | SPRITE_FLIP_H, 562, 2),
+    SPRITE(53, 6, SPRITE_32X16 | SPRITE_FLIP_H, 566, 2),
+    SPRITE(85, -26, SPRITE_32X32, 562, 2),
+    SPRITE(85, 6, SPRITE_32X16, 566, 2),
+    SPRITE(-90, -6, SPRITE_32X16, 568, 2),
+    SPRITE(-58, -6, SPRITE_32X16, 570, 2),
+    SPRITE(-26, -6, SPRITE_32X16, 572, 2),
+    SPRITE(6, -6, SPRITE_32X16, 574, 2),
+    SPRITE(-114, -6, SPRITE_16X16, 576, 2),
+    SPRITE(106, -30, SPRITE_16X32, 577, 2),
+    SPRITE(106, 2, SPRITE_16X16, 579, 2),
+    SPRITE(106, 18, SPRITE_16X8, 580, 2),
+    SPRITE(74, -30, SPRITE_32X32, 581, 2),
+    SPRITE(74, 2, SPRITE_32X16, 585, 2),
+    SPRITE(74, 18, SPRITE_32X8, 587, 2),
+    SPRITE(42, -30, SPRITE_32X32, 588, 2),
+    SPRITE(42, 2, SPRITE_32X16, 592, 2),
+    SPRITE(42, 18, SPRITE_32X8, 594, 2),
+    SPRITE(10, -30, SPRITE_32X32, 595, 2),
+    SPRITE(10, 2, SPRITE_32X16, 599, 2),
+    SPRITE(10, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-22, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-22, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-22, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-54, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-54, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-54, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-86, -30, SPRITE_32X32, 595, 2),
+    SPRITE(-86, 2, SPRITE_32X16, 599, 2),
+    SPRITE(-86, 18, SPRITE_32X8, 601, 2),
+    SPRITE(-118, -30, SPRITE_32X32, 602, 2),
+    SPRITE(-118, 2, SPRITE_32X16, 606, 2),
+    SPRITE(-118, 18, SPRITE_32X8, 608, 2),
+    SPRITE(107, -29, SPRITE_16X32, 577, 5),
+    SPRITE(107, 3, SPRITE_16X16, 579, 5),
+    SPRITE(107, 19, SPRITE_16X8, 580, 5),
+    SPRITE(75, 19, SPRITE_32X8, 587, 5),
+    SPRITE(43, 19, SPRITE_32X8, 594, 5),
+    SPRITE(11, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-21, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-53, 19, SPRITE_32X8, 601, 5),
+    SPRITE(-85, 19, SPRITE_32X8, 601, 5),
+    LAST_SPRITE(-117, 19, SPRITE_32X8, 608, 5)
+};
+
+GXOamAttr* const Minigame::menuSprites[230] = {
+    menuSprite1, menuSprite2, menuSprite3, menuSprite4, menuSprite5, menuSprite6, menuSprite7, menuSprite8,
+    menuSprite9, menuSprite10, menuSprite11, menuSprite12, menuSprite13, menuSprite14, menuSprite15, menuSprite16,
+    menuSprite17, menuSprite18, menuSprite19, menuSprite20, menuSprite21, menuSprite22, menuSprite23,
+    menuSprite24, menuSprite25, menuSprite26, menuSprite27, menuSprite28, menuSprite29, menuSprite30,
+    menuSprite31, menuSprite32, menuSprite33, menuSprite34, menuSprite35, menuSprite36, menuSprite37,
+    menuSprite38, menuSprite39, menuSprite40, menuSprite41, menuSprite42, menuSprite43, menuSprite44,
+    menuSprite45, menuSprite46, menuSprite47, menuSprite48, menuSprite49, menuSprite50, menuSprite51,
+    menuSprite52, menuSprite53, menuSprite54, menuSprite55, menuSprite56, menuSprite57, menuSprite58,
+    menuSprite59, menuSprite60, menuSprite61, menuSprite62, menuSprite63, menuSprite64, menuSprite65,
+    menuSprite66, menuSprite67, menuSprite68, menuSprite69, menuSprite70, menuSprite71, menuSprite72,
+    menuSprite73, menuSprite74, menuSprite75, menuSprite76, menuSprite77, menuSprite78, menuSprite79,
+    menuSprite80, menuSprite81, menuSprite82, menuSprite83, menuSprite84, menuSprite85, menuSprite86,
+    menuSprite87, menuSprite88, menuSprite89, menuSprite90, menuSprite91, menuSprite92, menuSprite93,
+    menuSprite94, menuSprite95, menuSprite96, menuSprite97, menuSprite98, menuSprite99, menuSprite100,
+    menuSprite101, menuSprite102, menuSprite103, menuSprite104, menuSprite105, menuSprite106, menuSprite107,
+    menuSprite108, menuSprite109, menuSprite110, menuSprite111, menuSprite112, menuSprite113, menuSprite114,
+    menuSprite115, menuSprite116, menuSprite117, menuSprite118, menuSprite119, menuSprite120, menuSprite121,
+    menuSprite122, menuSprite123, menuSprite124, menuSprite125, menuSprite126, menuSprite127, menuSprite128,
+    menuSprite129, menuSprite130, menuSprite131, menuSprite132, menuSprite133, menuSprite134, menuSprite135,
+    menuSprite136, menuSprite137, menuSprite138, menuSprite139, menuSprite140, menuSprite141, menuSprite142,
+    menuSprite143, menuSprite144, menuSprite145, menuSprite146, menuSprite147, menuSprite148, menuSprite149,
+    menuSprite150, menuSprite151, menuSprite152, menuSprite153, menuSprite154, menuSprite155, menuSprite156,
+    menuSprite157, menuSprite158, menuSprite159, menuSprite160, menuSprite161, menuSprite162, menuSprite163,
+    menuSprite164, menuSprite165, menuSprite166, menuSprite167, menuSprite168, menuSprite169, menuSprite170,
+    menuSprite171, menuSprite172, menuSprite173, menuSprite174, menuSprite175, menuSprite176, menuSprite177,
+    menuSprite178, menuSprite179, menuSprite180, menuSprite181, menuSprite182, menuSprite183, menuSprite184,
+    menuSprite185, menuSprite186, menuSprite187, menuSprite188, menuSprite189, menuSprite190, menuSprite191,
+    menuSprite192, menuSprite193, menuSprite194, menuSprite195, menuSprite196, menuSprite197, menuSprite198,
+    menuSprite199, menuSprite200, menuSprite201, menuSprite202, menuSprite203, menuSprite204, menuSprite205,
+    menuSprite206, menuSprite207, menuSprite208, menuSprite209, menuSprite210, menuSprite211, menuSprite212,
+    menuSprite213, menuSprite214, menuSprite215, menuSprite216, menuSprite217, menuSprite218, menuSprite219,
+    menuSprite220, menuSprite221, menuSprite222, menuSprite223, menuSprite224, menuSprite225, menuSprite226,
+    menuSprite227, menuSprite228, menuSprite229, menuSprite230
+};

@@ -1,0 +1,47 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov040 02142CB0 _ZN14BossController14createLeftWallEmRK4Vec3b  # how many tiles, where, with smoke and a sound: the reference had no arguments
+ov040 02142E28 _ZN14BossController15createRightWallEmb  # the same, at wallPosition
+ov040 02143B4C _ZN14BossController9constructEv  # in the profile
+ov040 02144024 _ZN5Peach11updateStateEl  # the reference's callState(), named as elsewhere; the states get an argument
+ov040 02144060 _ZN5Peach9signStateEl  # the reference's state2(): only the sign is there
+ov040 02144170 _ZN5Peach12rescuedStateEl  # state0(): the scene after the last Bowser
+ov040 02144954 _ZN5Peach15carriedOffStateEl  # state1(): Bowser Jr. runs off with her
+ov040 02144BC8 _ZN5Peach11switchStateEMS_FblEl
+ov040 02144E20 _ZN5Peach9constructEv  # in the profile
+ov040 02144E80 _ZN7BossKeyD1Ev  # object 0x5D: by its file (koopa_key) and what the code does
+ov040 02144F20 _ZN7BossKeyD0Ev
+ov040 02144FC8 _ZN7BossKey8onRenderEv
+ov040 021450E0 _ZN7BossKey12followPlayerEv
+ov040 02145194 _ZN7BossKey10updateMainEv
+ov040 021451AC _ZN7BossKey8onCreateEv
+ov040 0214558C _ZN7BossKey18onPrepareResourcesEv
+ov040 021455C4 _ZN7BossKey10thrownStopEv  # by its place in the table, as the next one
+ov040 021455E4 _ZN7BossKey6thrownEv
+ov040 021455F0 _ZN7BossKey10stillStateEv
+ov040 0214560C _ZN7BossKey10takenStateEv
+ov040 02145D04 _ZN7BossKey13breakWallTileEl
+ov040 02145DEC _ZN7BossKey11flyingStateEv
+ov040 02146084 _ZN7BossKey11updateTrailEv
+ov040 021460BC _ZN7BossKey10updateRingEv
+ov040 02146118 _ZN7BossKey10checkTakenEv
+ov040 021461E8 _ZN7BossKey10onBlockHitEv  # by its place in the table
+ov040 021461F4 _ZN7BossKey11updateStateEv
+ov040 0214623C _ZN7BossKey11switchStateERKMS_FbvE
+ov040 021462C8 _ZN7BossKey13loadResourcesEv  # in the profile; the bosses call it
+ov040 021462EC _ZN7BossKey9constructEv
+ov040 02146364 _ZN14BossRoomMarkerD1Ev  # object 0x10A: only a position, read by BossController and BossKey
+ov040 021463C0 _ZN14BossRoomMarkerD0Ev
+ov040 02146424 _ZN14BossRoomMarker8onCreateEv
+ov040 02146438 _ZN14BossRoomMarker10updateMainEv
+ov040 02146440 _ZN14BossRoomMarker9constructEv
+ov040 021464B0 _ZN7BossKey10sideSensorE
+ov040 021464BC _ZN7BossKey12bottomSensorE
+ov040 021464C8 _ZN7BossKey8acConfigE
+ov040 021464E4 _ZN7BossKey7targetsE
+ov040 021469B0 _ZN7BossKey7profileE
+ov040 021469BC _ZTV7BossKey
+ov040 02146AD8 _ZN14BossRoomMarker7profileE
+ov040 02146AE4 _ZTV14BossRoomMarker
+ov040 02146C40 _ZN7BossKey7sFlyingE
+ov040 02146C48 _ZN7BossKey6sTakenE
+ov040 02146C50 _ZN7BossKey6sStillE

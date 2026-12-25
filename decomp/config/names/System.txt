@@ -1,0 +1,72 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+arm9b 02044AD8 _ZN6Memory13setupGameHeapEmP4Heap  # passes both on to ExpandedHeap::create
+main 020045F8 _ZN3App9terminateEPv                    # OS_Terminate ends here with the registers it saved: the error screen, for good
+main 02004664 _ZN3App15sendCardCommandEmm             # fifo 14, until it is accepted
+main 020046C0 _ZN3App11onExceptionEPv                 # set by OS_SetUserExceptionHandler
+main 020046D8 _ZN3App12initGraphicsEv                 # every register of both 2D engines
+main 02026248 _ZN3App14identityMatrixE
+main 0203BCD4 _ZN3App6regionE                         # 'U'; other code compares it with 'J' and 'E'
+- 020858A0 _ZN3App10terminatedE
+- 020859F8 _ZN3App16exceptionContextE                 # what the error screen shows
+- 0208589C _ZN4Game11taskRunningE                     # Game::runTask and taskCleanup
+- 020858A4 _ZN4Game8taskHeapE
+- 020858A8 _ZN4Game9taskStackE
+- 020858AC _ZN4Game10taskThreadE
+main 020056D4 _ZN9SubScroll3setElll
+main 02005700 _ZN9SubScroll4stopEv
+main 02005734 _ZN9SubScroll5startEv
+main 0200578C _ZN9SubScroll8onVBlankEv
+main 020057A0 _ZN9SubScroll5applyEPNS_5StateE
+- 020859B8 _ZN9SubScroll5stateE
+main 0200589C _ZN4Game19clearVBlankCallbackEv         # Game::waitVBlankIntr calls the callback
+main 020058B0 _ZN4Game17setVBlankCallbackEPFvvE
+- 020859A4 _ZN4Game14vblankCallbackE
+main 02008970 _ZN2FS15setReadModeSafeEv               # the reference has these two the other way around: the first of
+main 02008980 _ZN2FS15setReadModeFastEv               # readFunctionTable is readFileSafe, the second readFileFast
+main 02006CF4 _ZN4Game10initializeEv                    # App::gameInit; sets what a new game begins with
+main 02039808 _ZN3App15backupSignatureE
+main 0203AB40 _ZN2FS8lz77MarkE                        # strings
+main 0203AB48 _ZN2FS7Archive4pathE
+main 0203AB54 _ZN2FS14romArchiveNameE
+- 02086A30 _ZN2FS5Cache10fileCache0E                  # used while activeFileCache is 0
+- 02085E30 _ZN2FS5Cache10fileCache1E
+arm9b 0204430C _ZN10SharedFile7releaseEv              # a file that is unloaded when nobody needs it any longer; unused
+arm9b 02044358 _ZN10SharedFile7acquireEv
+arm9b 020443A8 _ZN10SharedFile6unloadEv
+arm9b 020443D4 _ZN10SharedFile4loadEv
+arm9b 02044418 _ZN10SharedFile4initEt
+arm9b 02044430 _ZN10SharedFileD1Ev
+arm9b 02044430 _ZN10SharedFileD2Ev
+- 0208B690 _ZN10SharedFile12loadFunctionE
+- 0208B694 _ZN10SharedFile10lastFileIDE
+main 0200981C _ZN10SharedFile8loadFileEt
+main 02009828 _ZN10SharedFile11initExtFileEm
+main 0200984C _ZN10SharedFile15setLoadFunctionEv
+main 02009864 _ZN10SharedFileC1Em
+main 02009864 _ZN10SharedFileC2Em
+arm9b 02044444 _ZN5Input12readTouchPadEP6TPData       # called by Net::update
+arm9b 020445E0 _ZN5Input12initTouchPadEv
+arm9b 02044644 _ZN5Input8readKeysEv                   # called by Net::update
+- 0208B6A0 _ZN5Input12touchSamplesE
+- 0208B698 _ZN5Input9lastTouchE
+main 0203AB58 _ZTVN2FS5Cache10CacheEntryE
+main 0203A280 _ZN2FS8Internal13openFileCrashE         # not static in our source: clang would hide them
+main 0203A290 _ZN2FS8Internal13readFileCrashE
+main 0203A2A0 _ZN2FS8Internal17readFileFastCrashE
+main 0203A2B4 _ZN2FS8Internal24convertPathToFileIDCrashE
+main 0200902C _ZN2FS7Archive20unmountAndMountListsEPKmS2_bP4Heap      # these only read the lists
+main 020090D0 _ZN2FS7Archive11unmountListEPKm
+main 02009134 _ZN2FS7Archive9mountListEPKmbP4Heap
+main 02026CE0 _ZN2FS7Archive16menuCommonBinaryE       # two archives that are part of the program
+main 0203267C _ZN2FS7Archive19messageCommonBinaryE
+main 02012ABC _ZN4Save17readFileSummariesEPNS_11FileSummaryE      # for the file select
+- 0208FAE0 _ZN4Save15backupSignatureE
+arm9b 0204C8C0 _ZN5Clock15getMicroSecondsEv
+arm9b 0204C8FC _ZN5Clock4initEv
+main 020017BC _ZN8Minigame9BootScene11postDestroyE15BaseReturnState      # object 326's table: constructor in ov001
+main 02001834 _ZN8Minigame9BootScene8onUpdateEv
+main 020018EC _ZN8Minigame9BootScene8onCreateEv
+- 020CEBC4 _ZN8Minigame9BootScene6loadedE                     # what runTask and taskCleanup return
+ov001 020CD060 _ZN8Minigame12InstantFader9isFadedInEv
+ov001 020CCEB4 _ZN2FS12setupFileIDsEv                       # how many files there are, and where each set begins
+main 02004598 _ZN3App20terminateWithContextEv               # assembly: OS_Terminate goes there

@@ -1,0 +1,284 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov011 0212BFC0 _ZN10PlayerBase11enterCannonERK4Vec3  # the reference's has a broken argument; Player's override
+ov011 0212B954 _ZN10PlayerBase15restoreTexturesEv                 # gives the materials the textures that drawing in one color took
+ov011 0212BBCC _ZN10PlayerBase12endParalysisEv                    # clears the flag that Player::paralyze sets
+ov011 0212E3B8 _ZN10PlayerBase13accelerationsE                    # only read by the functions that set Actor::accelH
+ov011 0212B26C _ZN10PlayerBase14setLinkedActorEP10StageActor      # called with NULL and checks for it
+- 02085A0C _ZN4Game11holdKeyModeE                                 # which keys carry and throw; ov002's menu sets it
+ov000 020CACD0 _ZN5Stage18cameraActorsFrozenE                     # set by followCamera, never read
+ov011 0212CFE4 _ZN11PlayerModel15restoreTexturesEv                # of the body and all heads, as Game::loadPlayerResources kept them
+ov010 02105558 _ZN6Player15shootFromCannonER10StageActorlssmms    # the reference misses the last two arguments, which are on the stack
+ov011 0212C080 _ZN10PlayerBase15shootFromCannonER10StageActorlssmms   # the same
+ov010 02106A84 _ZN6Player19groundPoundMovementEv                  # the movement state of a ground pound
+ov010 02106A90 _ZN6Player14crouchMovementEv                       # of crouching
+ov010 02106B54 _ZN6Player13ledgeMovementEv                        # of the states on a narrow ledge
+ov010 02106C04 _ZN6Player14normalMovementEv                       # switchMainState sets it for every other state
+ov010 021071F4 _ZN6Player28updateHorizontalAccelerationEv         # sets accelH, by calling the next ones
+ov010 021074B4 _ZN6Player21updateAirAccelerationEv
+ov010 021075B8 _ZN6Player26updateSlipperyAccelerationEv
+ov010 02107804 _ZN6Player24updateGroundAccelerationEv
+ov010 021079E4 _ZN6Player22updateSkidAccelerationEv
+ov010 02107AC0 _ZN6Player23updateSlopeAccelerationEb
+ov010 02107C18 _ZN6Player22updateFlatAccelerationEv
+ov010 021065B4 _ZN6Player23unusedRunUpdateMovementEv              # updatePhysics calls these four only with an action flag nothing sets
+ov010 021071E0 _ZN6Player27unusedRunUpdateAccelerationEv
+ov010 02107D28 _ZN6Player23unusedRunUpdateVelocityEv
+ov010 02107E28 _ZNK6Player17unusedRunGetAngleEv
+ov010 0210B090 _ZN6Player9poleStateEPv                            # main states, after their animations' names in the game
+ov010 0210B5EC _ZN6Player13pendulumStateEPv
+ov010 0210BEF0 _ZN6Player15monkeyBarsStateEPv
+ov010 0210C380 _ZN6Player20leavePipeCannonStateEPv
+ov010 0210C504 _ZN6Player20enterPipeCannonStateEPv
+ov010 0210CC6C _ZN6Player15waitCannonStateEPv                     # waitInCannon
+ov010 0210CDAC _ZN6Player9hangStateEPv                            # hangToCeiling
+ov010 0210CE70 _ZN6Player13hangMiniStateEPv                       # hangMiniToCeiling
+ov010 0210CEEC _ZN6Player9pushStateEPv
+ov010 0210D044 _ZN6Player14fenceSlamStateEPv
+ov010 0210D3BC _ZN6Player14fenceTurnStateEPv                      # ov100's turning fence starts and ends it
+ov010 0210D554 _ZN6Player10climbStateEPv
+ov010 0210DD94 _ZN6Player9swimStateEPv
+ov010 0210E85C _ZN6Player10throwStateEPv
+ov010 0210EB10 _ZN6Player19pickUpSwimmingStateEPv
+ov010 0210EBCC _ZN6Player11pickUpStateEPv
+ov010 0210EFDC _ZN6Player10slideStateEPv
+ov010 0210F8F8 _ZN6Player17buriedDamageStateEPv                   # damage() switches to it from the next one
+ov010 0210F9F8 _ZN6Player11buriedStateEPv                         # bury
+ov010 0210FC7C _ZN6Player14paralyzedStateEPv                      # paralyze
+ov010 0210FDA4 _ZN6Player19lightningShockStateEPv                 # doLightningShock
+ov010 0210FF04 _ZN6Player17electrocutedStateEPv                   # damage(), by DAMAGE_ELECTRIC
+ov010 021135B8 _ZN6Player9jumpStateEPv                            # its argument is a JumpState
+ov010 02112A20 _ZN6Player13spinJumpStateEPv                       # sets ACTION_SPINNING
+ov010 02114978 _ZN6Player9turnStateEPv
+ov010 02111888 _ZN6Player11crouchStateEPv
+ov010 02111F78 _ZN6Player16groundPoundStateEPv
+ov010 02111180 _ZN6Player10shellStateEPv
+ov010 021106D8 _ZN6Player11bumpedStateEPv                         # its argument is a BumpedArg
+ov010 0211552C _ZN6Player10ledgeStateEPv
+ov010 02114E9C _ZN6Player14ledgeHangStateEPv
+ov010 02113F14 _ZN6Player9beginIdleEm                            # or turnState by its velocity
+ov010 02114DD8 _ZN6Player15turnToDirectionEb
+ov010 021145A8 _ZN6Player9beginJumpEv                             # sets the velocity a jump begins with
+ov010 02114770 _ZNK6Player16getStompVelocityEv                    # only for a jump off the other player
+ov010 0210EC8C _ZN6Player8tryThrowEv
+ov010 0210EE44 _ZN6Player13startCarryingER10StageActorb
+ov010 0210E740 _ZN6Player21updateCarriedPositionEv                # onRender; takes the hands of the player with playerID
+ov010 0210EF80 _ZN6Player11endCarryingEv
+ov011 0212D6C0 _ZN11PlayerModel20setBodyModelCallbackEPFvP9NNSG3dRS_E        # gets the function itself, not a pointer to it
+ov010 02105E7C _ZN6Player15smoothRotationYEss                      # passes both on to Math::lerp for angles
+ov010 02110194 _ZN6Player16bounceWhirlStateEPv                    # doBounceWhirl
+ov010 02110264 _ZN6Player17tornadoWhirlStateEPv                   # doTornadoWhirl
+ov010 021103B8 _ZN6Player15playerBumpStateEPv                     # doPlayerBump; its argument is a PlayerBumpArg
+ov010 021109D0 _ZN6Player16pressedDownStateEPv                    # tryCrouch; crouches for 16 frames
+ov010 02110B60 _ZN6Player15entityBumpStateEPv                     # onEntityBump; its argument is a BumpedArg
+ov010 02110DC0 _ZN6Player9fireStateEPv
+ov010 02111120 _ZN6Player11tryFireJumpEv
+ov010 02111710 _ZN6Player9shellJumpEv
+ov010 02111774 _ZN6Player10leaveShellEv
+ov010 02111804 _ZN6Player19setShellTargetSpeedEv
+ov010 0211184C _ZNK6Player18getShellSlopeSpeedEv
+ov010 02111D78 _ZN6Player14tryCrouchSlideEv
+ov010 02111DEC _ZN6Player10crouchJumpEv
+ov010 02111E80 _ZN6Player7standUpEv
+ov010 02111F08 _ZNK6Player19scanCrouchedCeilingEv
+ov010 021126A0 _ZN6Player24updateGroundPoundPreLandEv
+ov010 021126E0 _ZN6Player15landGroundPoundEv
+ov010 021127B0 _ZN6Player27setGroundPoundLandAnimationEv
+ov010 0211287C _ZN6Player20beginGroundPoundFallEv
+ov010 021128B4 _ZN6Player20beginGroundPoundHangEv
+ov010 02112980 _ZN6Player20beginGroundPoundRollEv
+ov010 02113074 _ZN6Player13beginSpinJumpEPK13SpinJumpState
+ov010 02113150 _ZN6Player13wallJumpStateEPv
+ov010 021133CC _ZN6Player14wallSlideStateEPv
+ov010 0211375C _ZN6Player17updateJumpLandingEv
+ov010 02113814 _ZN6Player10updateJumpEv
+ov010 02113C90 _ZN6Player19updateJumpAnimationEv
+ov010 02113E2C _ZN6Player12tryAirActionEv
+ov010 02114034 _ZN6Player9beginFallEv
+ov010 02114150 _ZN6Player14startJumpStateEPK9JumpState
+ov010 02114248 _ZN6Player9turnInAirEv
+ov010 02114274 _ZN6Player11restartJumpEPK9JumpState
+ov010 0211436C _ZN6Player22applyJumpExternalForceEv
+ov010 021143B8 _ZN6Player17faceJumpDirectionEv
+ov010 021143EC _ZN6Player18startJumpAnimationEb
+ov010 02114620 _ZNK6Player15getJumpVelocityEv
+ov010 02114780 _ZN6Player20countConsecutiveJumpEv
+ov010 021147A4 _ZN6Player16setJumpVariationEba
+ov010 02114864 _ZN6Player14tryLandingJumpEv
+ov010 02114D9C _ZN6Player7endTurnEv
+ov010 021152D0 _ZN6Player24updateLedgeHangAnimationEv
+ov010 02115720 _ZN6Player24updateLedgeWalkAnimationEv
+ov010 02115918 _ZN6Player16updateShuffleSFXEv
+ov010 02115948 _ZN6Player12rotatedStateEPv
+ov010 02115BC8 _ZN6Player19updateIdleAnimationEv
+ov010 02115C30 _ZN6Player16updateUnusedIdleEv                    # step 3 of idleState; nothing goes there
+ov010 02115C70 _ZN6Player10updateWalkEv
+ov010 02115D88 _ZN6Player9beginWalkEv
+ov010 02115D94 _ZN6Player14updateStandingEv
+ov010 02115E84 _ZN6Player13beginStandingEv
+ov010 02115ED4 _ZN6Player11startIdlingEb
+ov010 02115F10 _ZN6Player14updateRotationEb
+ov010 02115F50 _ZN6Player19rotateWithSpinBlockEv
+ov010 02116BA0 _ZN6Player19switchMegaAnimationEbl                 # the reference misses the first argument
+ov010 021170EC _ZN6Player16deathBeginFlightEb                     # it has one: 1 in lava
+ov010 021180C0 _ZN6Player17transitUpdateJumpEb                    # it has one: whether to look for the ground
+ov010 02118128 _ZN6Player11transitJumpEl                          # it has one: the velocity
+ov010 021227DC _ZN6Player23uphillStopAccelerationsE               # updateSlopeAcceleration picks one of the four by the slope and the keys
+ov010 021227F0 _ZN6Player19uphillAccelerationsE
+ov010 02122804 _ZN6Player25downhillStopAccelerationsE
+ov010 02122818 _ZN6Player21downhillAccelerationsE
+ov010 0212282C _ZN6Player14rollSensorTopsE                        # setupCollisionMgr, for the animation star_roll
+ov011 0212CC8C _ZNK11PlayerModel16animationPassingEs               # between two functions with a short, and nothing converts it
+ov011 0212D154 _ZN11PlayerModel6renderER7MtxFx43R4Vec3aitti       # gives the colors to PlayerShell::render's u16 in a register without narrowing them; the reference has unsigned long
+ov010 02122684 _ZN6Player14bumpFallFramesE                        # playerBumpState and the two like it
+ov010 02107E44 _ZN6Player17setupCollisionMgrENS_11ShapeChangeE      # called with 0, 1 and 2
+ov010 020FCA8C _ZN6Player15getCenterOffsetEa                      # half of the powerup's height; setupCollisionMgr makes centerOffset of it
+ov010 0212AFA8 _ZN6Player18attachedHitboxSizeE                    # setupCollisionMgr and setupColliderPowerup, for an attached player
+ov000 0209E13C _ZN5Stage15dropBattleStarsER6Playerii          # playerBumpState hands it a word as it is: BOOL, not bool
+ov010 02109180 _ZN6Player14updateVelocityEv                       # updatePhysics; brings velH and velocity.y to their targets and moves
+ov000 020A09AC _ZN5Actor24applyDirectionalVelocityEs               # Player::updateVelocity gives it a short with its sign
+ov010 021007B4 _ZN6Player16trySlideOnStairsEv
+ov010 02100814 _ZN6Player15tryGroundStatesEv
+ov010 02100B60 _ZN6Player14tryCrouchStateEb                      # hands its argument on to crouchState
+ov010 02100F60 _ZN6Player12tryJumpStateEv
+ov010 0210180C _ZN6Player10tryKeyJumpEv
+ov010 0210F858 _ZNK6Player13getSlideSpeedEh                     # called with a direction that it does not use
+ov010 0210045C _ZN6Player12setMetaStateEMS_FvvE                    # the mangled name was cut short
+ov010 021004FC _ZN6Player16setMovementStateEMS_FvvE
+ov010 02101B30 _ZN6Player9kickShellElm                            # PlayerContact: velH and shellState
+ov010 02105338 _ZN6Player13jumpOffPlayerEltbba                    # bounceOffPlayer; a jump that also works in the shell
+ov010 0210A20C _ZN6Player11touchPlayerERS_RKl                     # activeCallback, for player 0 and the other one
+ov010 0210A2E0 _ZN6Player17touchPlayerNormalERS_RKl
+ov010 0210A808 _ZN6Player15touchPlayerMiniERS_RKl
+ov010 0210AA0C _ZN6Player18touchPlayerStarmanERS_RKl
+ov010 0210AB3C _ZN6Player15touchPlayerMegaERS_RKl
+ov010 0210AC18 _ZN6Player12hitWithShellERS_
+ov010 0210AC7C _ZN6Player9getKickedERS_RKl
+ov010 0210ACEC _ZN6Player10kickPlayerERS_RKl
+ov010 0210AD64 _ZN6Player15getShellStompedERS_RKl
+ov010 0210ADC4 _ZN6Player16stompPlayerShellERS_RKl
+ov010 0210AE28 _ZN6Player11bumpAgainstERKlm
+ov010 0210AE5C _ZN6Player9bumpAlongERKlm
+ov010 0210AE90 _ZN6Player9bumpApartERS_RKl
+ov010 0210AEF4 _ZN6Player6bumpUpERKlmm
+ov010 0210AF68 _ZN6Player15bounceOffPlayerEPKl
+ov010 0210AFFC _ZN6Player16findBumpOffenderERKS_S1_
+ov010 0210B06C _ZN6Player18spawnBumpParticlesERK4Vec3
+ov010 0212AF60 _ZN6Player10bumpHeightE
+ov010 0212AF68 _ZN6Player14bumpSideHeightE
+ov010 0212AFE0 _ZN6Player12bumpPositionE
+ov010 02122AAC _ZN6Player16megaStarOffsetsXE                      # updateMegaParticles
+ov010 02122AEC _ZN6Player16megaStarOffsetsYE
+ov010 0212AFC0 _ZN6Player14renderPositionE                        # onRender sets both, renderModel draws with them
+ov010 0212AFD0 _ZN6Player11renderScaleE
+ov010 020FD114 _ZN6Player17resetUnusedAnglesEv                    # unk914 and unk920, nothing reads them
+ov010 02100558 _ZN6Player15updateMainStateEPv                     # it has one: the state's argument
+ov010 020F9E2C _ZN17ProgressBarObject6updateEv                    # Player::onUpdate, progressBarObject
+ov010 020F9E64 _ZN17ProgressBarObject4initEP10StageActor          # Player::onCreate
+ov010 0211ED40 _ZN6Player21updateTransitionStateEPv               # it has one, as updateMainState: onUpdate gives it 0
+ov010 0210B3B8 _ZN6Player10turnOnPoleEv
+ov010 0210B44C _ZN6Player15updatePoleSlideEv
+ov010 0210B484 _ZN6Player14beginPoleSlideEv
+ov010 0210B49C _ZN6Player15updatePoleClimbEv
+ov010 0210B518 _ZN6Player14beginPoleClimbEv
+ov010 0210B52C _ZN6Player14updatePoleWaitEv
+ov010 0210B568 _ZN6Player13beginPoleWaitEv
+ov010 0210B588 _ZN6Player14updatePoleGrabEv
+ov010 0210B5A8 _ZN6Player13beginPoleGrabEv
+ov010 0210BAB4 _ZN6Player10turnOnRopeEv
+ov010 0210BB20 _ZN6Player17updateRopeDescendEv
+ov010 0210BBD8 _ZN6Player16beginRopeDescendEv
+ov010 0210BC20 _ZN6Player15updateRopeClimbEv
+ov010 0210BCC4 _ZN6Player14beginRopeClimbEv
+ov010 0210BD04 _ZN6Player14updateRopeWaitEv
+ov010 0210BDD4 _ZN6Player13beginRopeWaitEv
+ov010 0210BE4C _ZN6Player14updateRopeGrabEv
+ov010 0210BE6C _ZN6Player13beginRopeGrabEv
+ov010 0210BEB0 _ZN6Player16playRopeClimbSFXEv
+ov010 0210C044 _ZN6Player23updateMonkeyLeftToRightEm              # the steps of monkeyBarsState are named after their animations
+ov010 0210C094 _ZN6Player22beginMonkeyLeftToRightEv
+ov010 0210C0E4 _ZN6Player23updateMonkeyRightToLeftEm
+ov010 0210C134 _ZN6Player22beginMonkeyRightToLeftEv
+ov010 0210C184 _ZN6Player16moveOnMonkeyBarsEv
+ov010 0210C1FC _ZN6Player20updateMonkeyWaitLeftEm
+ov010 0210C224 _ZN6Player19beginMonkeyWaitLeftEv
+ov010 0210C258 _ZN6Player21updateMonkeyWaitRightEm
+ov010 0210C280 _ZN6Player20beginMonkeyWaitRightEv
+ov010 0210C2B4 _ZN6Player16updateMonkeyGrabEm
+ov010 0210C31C _ZN6Player15beginMonkeyGrabEv
+ov010 02119E7C _ZN6Player25turntableTurnTransitStateEPv         # 0211F13C, from virt48
+ov010 0211F13C _ZN6Player20transitTurntableTurnEv
+ov010 021022B4 _ZN6Player13setJumpTablesEh                        # onUpdate gives it 4 bits of the settings as they are: no bool
+ov011 0212BF60 _ZN10PlayerBase13setJumpTablesEh
+ov010 02128484 _ZN6Player14landAnimationsE                        # updateJump; three pointers, by consecutiveJumps
+ov010 02128494 _ZN6Player23doubleJumpEndAnimationsE
+ov010 021284A8 _ZN6Player14fallAnimationsE                        # updateJumpAnimation
+ov010 021284C4 _ZN6Player17jumpEndAnimationsE
+ov010 020F97DC _ZN10ViewShaker5startEhha                          # linkedPlayerID goes in as it is, signed
+ov010 0210D4F8 _ZN6Player21setFenceTurnAnimationEv
+ov010 0210D9E4 _ZN6Player15setClimbingFlagEv
+ov010 0210DA18 _ZN6Player16playClimbStepSFXEN12CollisionMgr13ClimbableTypeE
+ov010 0210DA78 _ZN6Player12playClimbSFXEv
+ov010 0210DAB4 _ZN6Player12endFenceTurnEs                       # from here on called by the flip fences of ov100
+ov010 0210DB78 _ZN6Player15rotateWithFenceEsll
+ov010 0210DC3C _ZN6Player16holdTurningFenceERK4Vec3
+ov010 0210DD18 _ZN6Player17touchTurningFenceEv
+ov010 02122708 _ZN6Player15climbStepFramesE
+ov010 0210E404 _ZN6Player16updateSwimSplashEv
+ov010 0210E518 _ZNK6Player19scanMegaSwimCeilingEv
+ov010 0210E580 _ZN6Player17beginSwimCarryingEv
+ov010 0210E5C8 _ZN6Player14beginPaddleEndEv
+ov010 0210E5FC _ZN6Player9beginSwimEb
+ov010 0210E630 _ZN6Player11beginPaddleEb
+ov010 0210E70C _ZN6Player13beginSwimWaitEb
+ov012 02131DC4 _ZN8GoalFlag5spawnEv                             # object 0xEC, the model is s_flag; flagpoleTransitState
+ov012 02132548 _ZN8GoalFlag14playerInCastleE
+ov010 0210F62C _ZN6Player13beginSlideEndEv
+ov010 0210F688 _ZN6Player8endSlideEm
+ov010 0210F77C _ZNK6Player11canEndSlideEv
+ov010 0210F8C0 _ZNK6Player14playDeathMusicEl                      # called by the four transitions in which it dies
+ov010 0212267C _ZN6Player16turnEndRotationYE
+ov000 020CA8BC _ZN5Stage9megaGoalXE                               # 72 pixels right of the pole (ov012); flagpoleTransitState
+ov010 02120E40 _ZN6VSPipe10leaveStateEPv                        # object 0x10B, which vsPipeTransitState makes
+ov010 02120EB8 _ZN6VSPipe9riseStateEPv
+ov010 02120F64 _ZN6VSPipe9waitStateEPv
+ov010 02120FC4 _ZN6VSPipe11updateStateEPv
+ov010 02121024 _ZN6VSPipe11switchStateEMS_FbPvES0_
+ov010 02121108 _ZN6VSPipe8onUpdateEv
+ov010 02121130 _ZN6VSPipe8onRenderEv
+ov010 021211E0 _ZN6VSPipe8onCreateEv
+ov010 021212B8 _ZN6VSPipe18onPrepareResourcesEv
+ov010 021212C8 _ZN6VSPipeD0Ev
+ov010 021212FC _ZN6VSPipeD1Ev
+ov010 02121328 _ZN6VSPipeC1Ev
+ov010 02121388 _ZN6VSPipe13loadResourcesEv
+ov010 021213A0 _ZN6VSPipe11topCallbackER10StageActorS1_
+ov010 021213E0 _ZN6VSPipe9constructEv
+ov010 021291BC _ZN6VSPipe7profileE                              # its priorities are 0x10B and 0x110
+ov010 021291C8 _ZTV6VSPipe
+main 0200ACC4 _ZN5Stage16getCameraCenterXEa                   # Player::onCreate and ov038 give it an s8 as it is
+main 0200ACA0 _ZN5Stage16getCameraCenterYEa
+ov010 02100FE0 _ZN6Player12tryFireStateEv                          # updateMainLogic: the five after applyTileDamage
+ov010 021011B8 _ZN6Player12trySwimStateEv
+ov010 0210125C _ZN6Player14tryClimbStatesEv
+ov010 02101484 _ZN6Player13tryWallStatesEv
+ov010 02101658 _ZN6Player12tryPushStateEv
+ov010 021017A4 _ZNK6Player13isPushingWallEv
+ov010 02104A74 _ZN6Player6damageEP10StageActorll16PlayerDamageType # a pointer: applyTileDamage and the crush functions give it 0
+ov010 02104D28 _ZN6Player12onEntityBumpEP10StageActorll           # tests it against 0
+ov011 0212B384 _ZN10PlayerBase12followCameraEl  # the caller passes a whole word
+ov010 02102AEC _ZN6Player22tryEnterBossTransitionEb
+ov010 02102C54 _ZN6Player18tryEnterTransitionEb
+ov010 0211F274 _ZN6Player15enterTransitionEb
+ov011 0212C048 _ZN10PlayerBase18tryEnterTransitionEb
+ov010 02102450 _ZN6Player11leaveCannonERK4Vec3                    # was virt61: the counterpart of enterCannon, not used
+ov011 0212BFBC _ZN10PlayerBase11leaveCannonERK4Vec3
+ov010 021029F4 _ZN6Player25doTurntableTurnTransitionEl            # was virt48: turns to x first
+ov011 0212C034 _ZN10PlayerBase25doTurntableTurnTransitionEl
+ov010 02104284 _ZN6Player13checkPitDeathEv                         # updateCollision
+ov010 021042FC _ZN6Player21updateSurfaceRotationEv                 # updatePhysics
+ov010 02104428 _ZN6Player8winMatchEv                               # ov052 calls it
+ov010 02122F50 _ZN6Player29powerupShrinkAnimationOffsetsE  # of the position, while it hangs from monkey bars
+ov000 020A7ECC _ZNK12CollisionMgr17getGroundAngleAbsEh               # was Eb: the player hands over its direction as it is
+ov010 02120E14 _ZN6Player9constructEv
+ov010 02128604 _ZN6Player13animationSetsE  # by PlayerAnimation
+ov011 0212CCE0 _ZNK11PlayerModel17animationFinishedEv

@@ -1,0 +1,18 @@
+# A rope that players can climb (Ov096.txt has its virtual functions, too): MODULE ADDRESS NAME  # how it is known
+ov107 021899E0 _ZN12ClimbingRopeD1Ev
+ov107 02189AF0 _ZN12ClimbingRopeD0Ev
+ov107 02189C08 _ZN12ClimbingRope13loadResourcesEv  # in the profile
+ov107 02189C28 _ZN12ClimbingRope14updateSegmentsEl
+ov107 02189CC8 _ZN12ClimbingRope16updateSwingWidthEl
+ov107 02189D54 _ZN12ClimbingRope11updateAngleEv
+ov107 02189D84 _ZN12ClimbingRope12updatePushedEv
+ov107 02189EA0 _ZN12ClimbingRope10startSwingEv
+ov107 02189FE4 _ZN12ClimbingRope14updateSwingingEv
+ov107 0218A398 _ZN12ClimbingRope18onPrepareResourcesEv
+ov107 0218A6C0 _ZN12ClimbingRope9drawStripERK4Vec3l  # these four by their places in the table: ClimbingVine has its own
+ov107 0218A6D0 _ZN12ClimbingRope13setNodeLengthEll
+ov107 0218A6DC _ZN12ClimbingRope7setNodeERK4Vec2l
+ov107 0218A6F8 _ZN12ClimbingRope10setupStripEv
+ov107 0218A710 _ZN12ClimbingRope9constructEv
+ov107 0218A870 _ZN12ClimbingRope7profileE
+ov107 0218A9A0 _ZN12ClimbingRope15updateFunctionsE

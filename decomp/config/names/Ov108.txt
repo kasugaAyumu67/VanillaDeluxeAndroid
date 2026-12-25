@@ -1,0 +1,3 @@
+# The Broozer: MODULE ADDRESS NAME  # how it is known
+ov108 0218AD74 _ZN7Broozer9constructEv  # in the profile
+ov108 0218A82C _ZN7Broozer23incrementAnimationSpeedEl  # the reference has it with int

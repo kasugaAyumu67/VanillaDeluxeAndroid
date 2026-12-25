@@ -1,0 +1,220 @@
+# The SDK's functions and variables that the reference has no name for: MODULE ADDRESS NAME  # how it is known
+# The names are ours: NNSi_, WFSi_ and so on for what only the library itself uses.
+
+# NITRO-System: lists and heaps
+arm9b 02055CA0 NNSi_FndSetFirstObject
+arm9b 02055CE4 NNSi_FndRemoveHeapHead
+arm9b 02055CFC NNSi_FndInitHeapHead
+arm9b 02055D88 NNSi_FndFindHeapList
+arm9b 02055DB0 NNSi_FndFindHeapHolding
+- 0208FE8C NNSi_FndRootHeapsReady
+- 0208FE90 NNSi_FndRootHeaps
+arm9b 0205616C NNSi_FndFreeRegion
+arm9b 0205625C NNSi_FndAllocFromTail
+arm9b 02056318 NNSi_FndAllocFromHead
+arm9b 020563D8 NNSi_FndUseFreeBlock
+arm9b 02056560 NNSi_FndInitExpHeap
+arm9b 020565E0 NNSi_FndInitBlock
+arm9b 02056610 NNSi_FndInsertBlock
+arm9b 02056640 NNSi_FndRemoveBlock
+arm9b 02056668 NNSi_FndGetBlockRegion
+arm9b 020568F8 NNSi_FndFreeFrmTail
+arm9b 02056928 NNSi_FndFreeFrmHead
+arm9b 02056940 NNSi_FndAllocFromFrmTail
+arm9b 020569AC NNSi_FndAllocFromFrmHead
+arm9b 02056A10 NNSi_FndInitFrmHeap
+arm9b 02056C38 NNSi_FndIsArchive                     # looks at the file's head only
+- 02084304 FX_AtanTable_                              # FX_Atan2Idx: arc tangents of 0 to 1 in 128 steps
+
+# The graphics library
+- 02094244 GXi_DispMode
+- 02085710 GXi_IsDispOn
+- 02094248 GXi_Banks                                  # one after the other as GX_GetBankFor and GX_ResetBankFor read them
+- 02094240 GXi_VRamLockID                             # GXi_DisableBanks: goes to OSi_UnlockVram
+- 02085714 GXi_DmaChannel                             # what the GX_Load functions pass to MI_DmaCopy32
+arm9b 02061080 GXi_DisableBanks
+arm9b 02061288 GXi_ResetBanks
+- 02094264 GXi_SubBGExtPlttBanks
+- 02094268 GXi_OBJExtPlttAddress
+- 0209426C GXi_OBJExtPlttBanks
+- 02094270 GXi_BGExtPlttOffset
+- 02094274 GXi_BGExtPlttAddress
+- 02094278 GXi_BGExtPlttBanks
+- 0209427C GXi_TexAddress
+- 02094280 GXi_TexPlttAddress
+- 02094284 GXi_TexPlttBanks
+- 02094288 GXi_TexBanks
+- 0209428C GXi_TexSecondAddress
+- 02094290 GXi_TexFirstSize
+- 02084408 GXi_TexPlttAddresses
+- 02084418 GXi_TexPlaces
+
+# NITRO-System: video memory
+arm9b 02056C7C NNSi_GfdNoFreeTexVram                 # what the NNS_GfdDefaultFunc* point to before a manager is set
+arm9b 02056C84 NNSi_GfdNoAllocTexVram
+arm9b 02056C8C NNSi_GfdNoFreePlttVram
+arm9b 02056C94 NNSi_GfdNoAllocPlttVram
+arm9b 02085348 NNSi_Gfd4x4TexRegions
+arm9b 02085350 NNSi_GfdTexSearchOrder
+arm9b 02085364 NNSi_GfdTexRegions
+- 0208FE9C NNSi_GfdTexSlots
+- 0208FEA0 NNSi_GfdPlttFree
+- 0208FEA8 NNSi_GfdPlttSize
+
+# NITRO-System: fonts
+arm9b 0205735C NNSi_G2dFindInCodeMap
+
+# NITRO-System: 3D models
+arm9b 020577B4 NNSi_G3dBindPltt
+arm9b 02057848 NNSi_G3dBindMdlTex
+arm9b 020578FC NNSi_G3dBindTex
+
+# The operating system: interrupts, threads, locks
+- 027E0000 OS_IrqTable                                # OS_SetIrqFunction
+- 027E0058 OSi_IrqCallbackInfo
+- 027E00B8 OSi_IrqCallbackIrqs
+- 027E0834 OSi_IrqThreadQueue                         # OS_IrqHandler_ThreadSwitch wakes all in it
+itcm 01FF8160 OS_IrqDummy
+itcm 01FF82F8 OSi_IrqDma0
+itcm 01FF8308 OSi_IrqDma1
+itcm 01FFA6B8 OS_IsRunOnEmulator                      # OS_GetConsoleType: sets the emulator's bit
+- 020942A0 OSi_SchedulerLocks
+- 020942A8 OSi_SystemSwitchCallback
+- 02094294 OSi_IrqStackWarningOffset
+- 020945AC OSi_TickCounter
+- 020945D8 OSi_IsResetRequested
+arm9b 02064280 OS_LockByWord                          # symbols.txt has OS_TryLockByWord, but it waits until it has the word
+arm9b 020640D4 OS_LockCard                            # the same
+arm9b 02057F90 NNSi_G3dGlbCalcWV
+arm9b 020582EC NNSi_G3dAnmBlendVis                  # beside NNSi_G3dAnmBlendJnt in NNS_G3dRenderObjInit
+arm9b 0205835C NNSi_G3dAddWeightedScale
+arm9b 020583CC NNSi_G3dAnmBlendMat
+arm9b 020598E0 NNSi_G3dUpdateHints
+arm9b 020853DC NNSi_G3dAnmObjInitFuncCount
+arm9b 020853E0 NNSi_G3dFuncAnmVis
+arm9b 020853E4 NNSi_G3dFuncAnmJnt
+arm9b 020853E8 NNSi_G3dFuncAnmTexSRT
+arm9b 020853EC NNSi_G3dFuncAnmTexPat
+arm9b 020853F0 NNSi_G3dFuncAnmMatColor
+arm9b 020853F4 NNSi_G3dDefaultBlendVis
+arm9b 020853F8 NNSi_G3dDefaultBlendJnt
+arm9b 020853FC NNSi_G3dDefaultBlendMat
+arm9b 02085400 NNSi_G3dAnmObjInitFuncs
+arm9b 02085450 NNSi_G3dSendJointFuncs
+arm9b 0208545C NNSi_G3dJointScaleFuncs
+arm9b 02085468 NNSi_G3dSendTexSRTFuncs
+- 0208FEAC NNS_G3dRS
+- 0208FEB0 NNSi_G3dMatCache
+- 02090CB0 NNSi_G3dScaleCache
+- 020912B0 NNSi_G3dEvpCache
+- 02092BB8 NNSi_G3dFastDma                          # NNS_G3dGeUseFastDma sets it
+- 027E0394 PXIi_FifoCallbacks                         # PXI_SetFifoRecvCallback
+- 027E032C SNDi_AlarmHandlers                         # SNDi_SetAlarmHandler
+- 027E0414 MIi_GXCommandDma                           # MI_SendGXCommandAsync
+arm9b 0205A050 NNS_G3dMdlSetMdlFogEnableFlag       # NNS_G3dMdlSetMdlFogEnableFlagAll calls it for each material
+arm9b 0205A744 NNSi_G3dGetRotBetweenFrames
+arm9b 0205AA80 NNSi_G3dGetScaleBetweenFrames
+arm9b 0205AC2C NNSi_G3dGetScaleAtFrame
+arm9b 0205AE44 NNSi_G3dGetTransBetweenFrames
+arm9b 0205AFB4 NNSi_G3dGetTransAtFrame
+arm9b 0205B12C NNSi_G3dGetRotOfModel
+arm9b 0205B280 NNSi_G3dGetScaleOfModel
+arm9b 0205B2E4 NNSi_G3dGetTransOfModel
+arm9b 020802E0 NNSi_G3dPivotPlaces
+itcm 01FFB15C NNSi_G3dGetRotDataByIdx               # called by NNSi_G3dGetRotBetweenFrames
+
+# NITRO-System: what the 3D library has in the CPU's fast memory
+itcm 01FF8714 NNSi_G3dGeOnDmaEnd                      # NNS_G3dGeSendDL passes it to the DMA
+itcm 01FF8720 NNSi_G3dTexMtxMaya_T                    # by the flags of the result: 1 no scale, 2 no rotation, 4 no translation
+itcm 01FF8768 NNSi_G3dTexMtxMaya_ST
+itcm 01FF87E4 NNSi_G3dTexMtxMaya_RT
+itcm 01FF88BC NNSi_G3dTexMtxMaya_None
+itcm 01FF88E0 NNSi_G3dTexMtxMaya_S
+itcm 01FF8924 NNSi_G3dTexMtxMaya_R
+itcm 01FF89E4 NNSi_G3dTexMtxMaya_SR
+itcm 01FF8ACC NNSi_G3dTexMtxMaya_SRT
+itcm 01FF8E24 NNSi_G3dTexMtxMayaFuncs
+itcm 01FF915C NNSi_G3dFuncSbc_MAT                     # these by their places in NNS_G3dFuncSbcTable
+itcm 01FF963C NNSi_G3dFuncSbc_MTX
+itcm 01FF9710 NNSi_G3dFuncSbc_NODE
+itcm 01FF9898 NNSi_G3dFuncSbc_NODEDESC
+itcm 01FF9CD8 NNSi_G3dFuncSbc_NOP
+itcm 01FF9D00 NNSi_G3dFuncSbc_POSSCALE
+itcm 01FF9D68 NNSi_G3dFuncSbc_RET
+itcm 01FF9D90 NNSi_G3dFuncSbc_SHP
+itcm 01FF91DC NNSi_G3dDrawMaterial
+itcm 01FF9E04 NNSi_G3dDrawShape
+arm9b 02085488 NNSi_G3dDrawMaterialFuncs              # by the itemTag of the material
+arm9b 02085498 NNSi_G3dDrawShapeFuncs
+arm9b 0208029C NNSi_G3dMatColorMasks
+arm9b 020802BC NNSi_G3dNodePivotPlaces                # the same as NNSi_G3dPivotPlaces
+itcm 01FF9ED8 NNSi_G3dGetJointScaleMaya               # the second of NNSi_G3dJointScaleFuncs and NNSi_G3dSendJointFuncs
+itcm 01FFA028 NNSi_G3dSendJointSRTMaya
+itcm 01FFA0FC NNSi_G3dSendTexSRTMaya                  # the first of NNSi_G3dSendTexSRTFuncs
+arm9b 0205B558 NNSi_G3dGetMatCAnmAlpha
+arm9b 0205B64C NNSi_G3dGetMatCAnmColor
+arm9b 0205B8D0 NNSi_G3dGetTexSRTAnm
+arm9b 0205B9CC NNSi_G3dGetTexSRTAnmRot
+arm9b 0205BAD8 NNSi_G3dGetTexSRTAnmValue
+arm9b 0205BC54 NNSi_G3dChangePltt
+arm9b 0205BCA8 NNSi_G3dChangeTex
+itcm 01FFAD7C NNSi_G3dCalcJoint                       # NNSi_G3dAnmCalcNsBca's work
+itcm 01FFB2F4 NNSi_G3dGetRotAtFrame                   # what NNSi_G3dGetRotBetweenFrames is between frames
+main 020009E0 INITi_DoAutoload
+main 02000A58 INITi_AutoloadDone
+main 02000A5C INITi_SetUpProtectionUnit
+main 02000B44 OSi_KeepSymbol                          # does nothing; the card functions pass it the backup library's version string
+- 02000B48 INITi_ModuleParams                         # _start and INITi_DoAutoload
+arm9b 020855F8 texmtxCalcFuncs_
+arm9b 02085618 texmtxCalcXsiFuncs_
+arm9b 0205CC9C texmtxCalcXsi_flagTRS_
+arm9b 0205CCC0 texmtxCalcXsi_flagTR_
+arm9b 0205CD00 texmtxCalcXsi_flagTS_
+arm9b 0205CDAC texmtxCalcXsi_flagT_
+arm9b 0205CE80 texmtxCalcXsi_flagRS_
+arm9b 0205CEDC texmtxCalcXsi_flagR_
+arm9b 0205CF60 texmtxCalcXsi_flagS_
+arm9b 0205D048 texmtxCalcXsi_flag_
+arm9b 02085478 NNSi_G3dPrjMapTexImage
+arm9b 02085480 NNSi_G3dEnvMapTexImage
+arm9b 020854A8 NNSi_G3dPrjMapMtx
+arm9b 020854E8 NNSi_G3dBBCommands
+arm9b 02085530 NNSi_G3dBBYCommands
+arm9b 0205D1A4 NNSi_SndPostSleep                    # NNS_SndInit gives these two to PM_AppendPostSleepCallback and PM_PrependPreSleepCallback
+arm9b 0205D1B0 NNSi_SndPreSleep
+arm9b 0208025C WFSi_NoUserInfo                      # 32 zero bytes, copied as a block's user info
+- 0208B7C4 WFSi_Work
+- 0208B7EC WFSi_IsInitialized
+- 0208B80C WFSi_Unused80C                           # only set to 0
+- 0208C3C0 WFSi_Thread                              # its stack, the OSThread and a queue
+- 0208B838 MBPi_Status
+- 0208B920 MBPi_ChildInfos                          # three, from console 1 on
+- 02085208 MBPi_ChildBitmaps                        # MBP_GetChildBmp's: pointers into MBPi_Status
+- 0208B788 WHi_OwnAid
+- 0208B78C WHi_LeastBusyRatio                       # percent
+- 0208B790 WHi_ConnectsToFirst                      # only set to 0
+- 0208B79C WHi_LeastBusyChannels
+- 0208B7A4 WHi_ScanChannel
+- 0208B7A8 WHi_Channel
+- 0208B7AC WHi_Bitmap
+- 0208B7B4 WHi_FindsPictoChat
+- 0208B7BC WHi_SendSize
+- 0208B7CC WHi_ConnectMode
+- 0208B7E0 WHi_JudgeAcceptFunc
+- 0208B7F0 WHi_ChildWEPKeyGenerator                 # never set, as the parent's
+- 0208B7F8 WHi_ScanCallback
+- 0208B804 WHi_ParentWEPKeyGenerator
+- 0208B808 WHi_SysState
+- 0208B810 WHi_Random
+- 0208B814 WHi_Unused814                            # only set to 0
+- 0208B818 WHi_ErrorCode
+- 0208B828 WHi_ReceiveSize
+- 0208B860 WHi_WEPKey
+- 0208B880 WHi_ScanParam
+- 0208B8E0 WHi_ParentParam
+- 0208B980 WHi_BssDesc
+- 0208BB40 WHi_SendBuffer
+- 0208BC40 WHi_DataSet
+- 0208BE40 WHi_ReceiveBuffer
+- 0208C8A0 WHi_DataSharingInfo
+- 0208D0C0 WHi_KeySharingInfo

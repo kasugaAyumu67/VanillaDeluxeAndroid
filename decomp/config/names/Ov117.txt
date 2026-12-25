@@ -1,0 +1,38 @@
+# ov117: no names were known. The arrows for pipes, object 0x7D: its pictures' names.
+ov117 0218C7C0 _ZN9PipeArrowD1Ev  # its table, as the other virtual ones
+ov117 0218C81C _ZN9PipeArrowD0Ev
+ov117 0218C880 _ZN9PipeArrow9onDestroyEv
+ov117 0218C888 _ZN9PipeArrow18onCleanupResourcesEv
+ov117 0218C88C _ZN9PipeArrow13loadResourcesEv  # in its profile
+ov117 0218C8A8 _ZN9PipeArrow8onRenderEv
+ov117 0218C93C _ZN9PipeArrow10updateMainEv
+ov117 0218C960 _ZN9PipeArrow8onCreateEv
+ov117 0218C9B0 _ZN9PipeArrow11updateStateEPv
+ov117 0218C9F8 _ZN9PipeArrow9constructEv
+ov117 0218DE90 _ZN9PipeArrow10prioritiesE
+ov117 0218DE94 _ZN9PipeArrow8picturesE
+ov117 0218DEE0 _ZN9PipeArrow7profileE
+ov117 0218DEEC _ZTV9PipeArrow
+# The flap that lets players through one way, object 0xD5: its sound is SE_OBJ_FLIPPER, its files /enemy/W_ben ("valve").
+ov117 0218CA28 _ZN7FlipperD1Ev  # its table, as the other virtual ones
+ov117 0218CAB4 _ZN7FlipperD0Ev
+ov117 0218CB48 _ZN7Flipper8onCreateEv
+ov117 0218CF40 _ZN7Flipper8onRenderEv
+ov117 0218CFF4 _ZN7Flipper10updateMainEv
+ov117 0218D050 _ZN7Flipper10closeStateEPv  # the states: what they do
+ov117 0218D3B4 _ZN7Flipper10shakeStateEPv
+ov117 0218D450 _ZN7Flipper9openStateEPv
+ov117 0218D6D8 _ZN7Flipper11pushedStateEPv
+ov117 0218D970 _ZN7Flipper11closedStateEPv
+ov117 0218DB38 _ZN7Flipper11switchStateEMS_FbPvES0_
+ov117 0218DC30 _ZN7Flipper14activeCallbackER14ActiveColliderS1_  # onCreate gives the four to its colliders
+ov117 0218DCCC _ZN7Flipper12sideCallbackER10StageActorS1_
+ov117 0218DD34 _ZN7Flipper14bottomCallbackER10StageActorS1_
+ov117 0218DD4C _ZN7Flipper11topCallbackER10StageActorS1_
+ov117 0218DD84 _ZN7Flipper18onPrepareResourcesEv
+ov117 0218DDF0 _ZN7Flipper13loadResourcesEv  # in its profile
+ov117 0218DE24 _ZN7Flipper9constructEv
+ov117 0218DE9C _ZN7Flipper11rightConfigE
+ov117 0218DEB8 _ZN7Flipper10leftConfigE
+ov117 0218E0B0 _ZN7Flipper7profileE
+ov117 0218E0BC _ZTV7Flipper

@@ -1,0 +1,12 @@
+ov007 020CC2E0 _ZN14KeyConfigSceneD1Ev  # made by the compiler
+ov007 020CC300 _ZN14KeyConfigSceneD0Ev
+ov007 020CC328 _ZN14KeyConfigScene8onUpdateEv
+ov007 020CC44C _ZN14KeyConfigScene8onRenderEv
+ov007 020CC454 _ZN14KeyConfigScene18onCleanupResourcesEv
+ov007 020CC458 _ZN14KeyConfigScene9onDestroyEv
+ov007 020CC460 _ZN14KeyConfigScene8onCreateEv
+ov007 020CC5D8 _ZN14KeyConfigScene9constructEv
+ov007 020CC620 _ZN14KeyConfigScene7profileE
+ov007 020CC628 _ZN14KeyConfigScene4keysE
+ov007 020CC634 _ZN14KeyConfigScene14mappingIndicesE
+ov007 020CC64C _ZTV14KeyConfigScene

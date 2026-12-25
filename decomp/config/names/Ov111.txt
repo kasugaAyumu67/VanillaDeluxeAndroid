@@ -1,0 +1,20 @@
+ov111 021899E0 _ZN12GrowingBlockD1Ev  # made by the compiler
+ov111 02189A68 _ZN12GrowingBlockD0Ev
+ov111 02189AF8 _ZN12GrowingBlock9onDestroyEv
+ov111 02189B1C _ZN12GrowingBlock8onRenderEv
+ov111 02189C60 _ZN12GrowingBlock10updateMainEv
+ov111 02189CC8 _ZN12GrowingBlock8onCreateEv
+ov111 02189DF8 _ZN12GrowingBlock9waitStateEv
+ov111 02189E98 _ZN12GrowingBlock9growStateEv
+ov111 0218A124 _ZN12GrowingBlock9restStateEv
+ov111 0218A160 _ZN12GrowingBlock14updateColliderEv
+ov111 0218A1B4 _ZN12GrowingBlock10updateHitsEv
+ov111 0218A280 _ZN12GrowingBlock11updateStateEv
+ov111 0218A2C8 _ZN12GrowingBlock11switchStateERKMS_FbvE
+ov111 0218A354 _ZN12GrowingBlock9constructEv
+ov111 0218A480 _ZN12GrowingBlock7growthsE
+ov111 0218A518 _ZN12GrowingBlock7profileE
+ov111 0218A524 _ZTV12GrowingBlock
+ov111 0218A760 _ZN12GrowingBlock12restFunctionE
+ov111 0218A768 _ZN12GrowingBlock12waitFunctionE
+ov111 0218A770 _ZN12GrowingBlock12growFunctionE

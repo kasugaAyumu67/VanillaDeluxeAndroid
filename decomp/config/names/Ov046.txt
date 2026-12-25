@@ -1,0 +1,50 @@
+# ov046: Cheep Chomp, object 0x70. No names were known; its files are /enemy/bakubaku ("Bakubaku" is its Japanese name).
+ov046 02146C60 _ZN10CheepChompD1Ev  # its table, as the other virtual ones
+ov046 02146CC4 _ZN10CheepChompD0Ev
+ov046 02146D30 _ZN10CheepChomp10skipRenderEv
+ov046 02146DAC _ZN10CheepChomp9onDestroyEv
+ov046 02146DD0 _ZN10CheepChomp12postRender3DEv
+ov046 02146E10 _ZN10CheepChomp11preRender3DEv
+ov046 02146E34 _ZN10CheepChomp10updateMainEv
+ov046 02146E94 _ZN10CheepChomp8onCreateEv
+ov046 02147070 _ZN10CheepChomp18onPrepareResourcesEv
+ov046 021470C8 _ZN10CheepChomp12swallowStateEv  # the states: what they do
+ov046 021471DC _ZN10CheepChomp9restStateEv
+ov046 02147278 _ZN10CheepChomp11attackStateEv
+ov046 021476A8 _ZN10CheepChomp10chaseStateEv
+ov046 0214779C _ZN10CheepChomp6moveOnEl
+ov046 02147884 _ZN10CheepChomp11chasePlayerEl
+ov046 02147A18 _ZN10CheepChomp9swimStateEv
+ov046 02147C14 _ZN10CheepChomp4swimEv
+ov046 02147D3C _ZN10CheepChomp10updateTurnEv
+ov046 02147D88 _ZN10CheepChomp12swimToAndFroEv
+ov046 02147E6C _ZN10CheepChomp6defeatElllh
+ov046 02147F14 _ZN10CheepChomp12updateHitboxEv
+ov046 02147F58 _ZN10CheepChomp11updateMouthEv
+ov046 02148004 _ZN10CheepChomp12touchesMouthEv
+ov046 02148024 _ZN10CheepChomp12updatePushesEv
+ov046 02148064 _ZN10CheepChomp10updatePushEl
+ov046 02148104 _ZN10CheepChomp13onFireballHitEv
+ov046 02148170 _ZN10CheepChomp10onBlockHitEv
+ov046 02148174 _ZN10CheepChomp9onStompedEv
+ov046 02148178 _ZN10CheepChomp12damagePlayerER14ActiveColliderR6Player
+ov046 02148208 _ZN10CheepChomp20updateFireballWiggleEv
+ov046 02148268 _ZN10CheepChomp11updateStateEv
+ov046 021482B0 _ZN10CheepChomp11switchStateERKMS_FbvE
+ov046 0214833C _ZN10CheepChomp13loadResourcesEv  # in its profile
+ov046 02148370 _ZN10CheepChomp9constructEv
+ov046 021483F4 _ZN10CheepChomp14rotationYStepsE
+ov046 021483F8 _ZN10CheepChomp10rotationsYE
+ov046 021483FC _ZN10CheepChomp16bobAccelerationsE
+ov046 02148404 _ZN10CheepChomp13bobVelocitiesE
+ov046 0214840C _ZN10CheepChomp16spawnVelocitiesXE
+ov046 02148414 _ZN10CheepChomp15swimVelocitiesXE
+ov046 0214841C _ZN10CheepChomp11mouthConfigE  # onCreate gives it to its second collider
+ov046 02148438 _ZN10CheepChomp8acConfigE
+ov046 02148548 _ZN10CheepChomp7profileE
+ov046 02148554 _ZTV10CheepChomp
+ov046 02148680 _ZN10CheepChomp15swallowFunctionE  # filled at the start with the states
+ov046 02148688 _ZN10CheepChomp13chaseFunctionE
+ov046 02148690 _ZN10CheepChomp12swimFunctionE
+ov046 02148698 _ZN10CheepChomp14attackFunctionE
+ov046 021486A0 _ZN10CheepChomp12restFunctionE

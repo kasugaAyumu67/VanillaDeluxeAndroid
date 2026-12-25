@@ -1,0 +1,160 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov000 020CA854 _ZN10StageActor22isBehindTargetFunctionE  # set by setIsBehindTargetFunction() from a table by wrap type, called by isBehindTarget()
+ov000 020CA858 _ZN10StageActor24getClosestPlayerFunctionE  # set by setGetClosestPlayerFunction() from a table by wrap type, called by getClosestPlayer()
+ov000 020A10F0 _ZN10StageActor10postUpdateE15BaseReturnState  # the class Base's enum, as in its other overrides
+ov000 02098798 _ZNK11StageEntity14getSpriteFlagsEt  # what its sprites are drawn with: OAM's priority bits from the area's setting
+ov000 02098814 _ZNK11StageEntity13normalizeSafeER4Vec3  # returns the vector, normalized unless it is zero
+ov000 020988AC _ZN11StageEntity13clearRowInUseEm  # the bit that setRowInUse() sets
+ov000 020988D0 _ZN11StageEntity11setRowInUseEm  # its caller passes the height in rows of 16 pixels
+ov000 020CA2B8 _ZN11StageEntity9rowsInUseE  # the bits of both
+ov000 02098998 _ZN11StageEntity17stopPlayerInShellER14ActiveColliderR6Player  # a player in its shell that moves towards it stops
+ov000 0209917C _ZNK11StageEntity18checkLavaCollisionERK4Vec3  # reads the position from an argument that the reference lost
+ov000 0209A4F0 _ZNK11StageEntity16isPlayerStompingER14ActiveColliderR6Playerb  # what updatePlayerStomp() asks first
+ov000 020C1FB8 _ZN11StageEntity16spritePrioritiesE  # read by getSpriteFlags() only
+ov000 020C1F44 _ZN11StageEntity15pushedKickSpeedE  # by direction: what a faster player gives a shell
+- 020CACE0 _ZN5Stage10liquidTypeE  # by player; 2 is lava, as from CollisionMgr::getLiquidCollision()
+- 0208AF44 _ZN5Stage15eventTimerFlagsE  # by event, set together with the timer
+- 0208AF84 _ZN5Stage11eventTimersE  # by event, set by setTimedEvent()
+ov000 02098788 _ZN5Stage13getObjectBankEt  # main's object bank loader compares both bytes with what the area's file loads into the slot
+ov000 020C5010 _ZN5Stage11objectBanksE  # read by getObjectBank()
+ov000 020C529C _ZN5Stage11objectInfosE  # by object number: what spawnStageObject() gives to every entity
+ov000 020C4EE0 _ZN5Stage12startObjectsE  # object numbers up to 0xFFFF: spawnFirstObjects() makes them anywhere
+ov000 0209AFF8 _ZN5Stage12spawnObjectsEhb  # chooses one of the next three
+ov000 0209B040 _ZN5Stage20spawnObjectsInCameraEh  # goes through the objects of the player's view
+ov000 0209B320 _ZN5Stage17spawnFirstObjectsEh  # called when the stage starts
+ov000 0209B688 _ZN5Stage15spawnAllObjectsEh  # without a look at the camera
+ov000 0209B764 _ZN5Stage13updateObjectsEv  # called by the stage scene every frame
+ov000 0209B7E8 _ZN5Stage17spawnObjectsAheadEh  # compares the camera with where it was
+ov000 0209BA94 _ZN5Stage18spawnObjectsAtEdgeERK9SpawnEdgehb  # the box of the object has to touch the edge
+ov000 0209BDDC _ZN5Stage16isObjectInCameraERK11StageObjectRK10ObjectInfoh
+ov000 0209BF10 _ZN5Stage11spawnObjectERK11StageObjectRK10ObjectInfoPhPthh  # spawnStageObject() with everything from the file
+ov000 020CA2EC _ZN5Stage10lastSpawnXE  # by player, set by spawnObjectsAhead()
+ov000 020CA2E4 _ZN5Stage10lastSpawnYE
+ov000 020CA2F4 _ZN5Stage14lastSpawnEdgeXE
+ov000 020CA2DC _ZN5Stage14lastSpawnEdgeYE
+ov000 020CA2AC _ZN5Stage13spawningFlagsE  # set by spawnObject() before the constructor runs
+ov000 020CA2CC _ZN5Stage14spawningEventsE  # the same
+ov000 02098908 _ZNK11StageEntity14isPlayerInZoneERK6Playerh  # goes to StageZone::get() as it is, and callers pass bytes
+ov000 020995A4 _ZN11StageEntity13setTimedEventEhlihi  # callers cut the event's number to a byte
+ov000 020C1F84 _ZN11StageEntity20regularPointsEffectsE  # read by getScorePointsRegular() only
+ov000 020C2078 _ZN11StageEntity13regularPointsE
+ov000 020C1F90 _ZN11StageEntity21enhancedPointsEffectsE  # read by getScorePointsEnhanced() only
+ov000 020C20C8 _ZN11StageEntity14enhancedPointsE
+ov000 020C1F78 _ZN11StageEntity24stageBeatenPointsEffectsE  # read by getScorePointsStageBeaten() only
+ov000 020C2050 _ZN11StageEntity17stageBeatenPointsE
+ov000 020C1FD8 _ZN11StageEntity13pointsHeightsE  # by powerup, read by getCollectablePoints() only
+ov000 020C20A0 _ZN11StageEntity11stompDepthsE  # read by isPlayerStomping() only
+ov000 020CA290 _ZN11StageEntity15stompGraceTimerE  # set to 4 by doPlayerJump(), chooses the deeper row of stompDepths
+ov010 0212AE6C _ZN5Stage14lastCameraZoomE  # the camera copies cameraZoom to it before it changes it
+ov000 0209C288 _ZN5Stage19updateRespawnTimersEv  # counts them down and clears the spawn flag at the end
+ov000 0209DA0C _ZN5Stage21resetBattleStarPointsEv  # clears the 32 places that main's loader fills from object 210
+ov000 020CA4CC _ZN5Stage16battleStarPointsE  # and that ov020 puts the stars of Mario vs. Luigi at: no boss has to do with them
+ov000 020C1F68 _ZN11StageEntity13megaKickSpeedE  # by direction, read by onMegaKicked() only
+ov000 0209E038 _ZN5Stage13spawnMegaDropEv  # Mega Mario's ground pound calls it; the area's megaDropChance decides
+ov000 0209E264 _ZN5Stage16spawnActorEffectERK5Actorllm  # effects 10 to 14
+ov000 020C1F50 _ZN5Stage12actorEffectsE  # of spawnActorEffect()
+ov000 0209E3F8 _ZN11StageEntity8dropItemERK4Vec3mlmh  # spawns object 0x1F, the items
+ov000 0209E49C _ZN11StageEntity8dropItemERK4Vec3mlmbb  # the same, with the direction from where the player is
+ov000 020C2130 _ZN11StageEntity12droppedItemsE  # read by both
+ov000 0209EC28 _ZN5Block16getItemDirectionERK6Playerllmhb  # goes to bit 31 of the hit block's settings, the direction
+ov000 0209ECE4 _ZN5Block12hitMultiCoinEll  # for the content that gives more than one coin
+ov000 0209EE64 _ZN5Block11spawnPiecesEllmmmlt  # effect 0x16 and 10 points
+ov000 020CA32C _ZN5Block15multiCoinBlocksE  # hitMultiCoin() looks for the block's place in it
+ov000 020C2010 _ZN5Block14brickUsedTilesE  # these five by the lowest bits of the tile's type, read by Block::hit() and destroy()
+ov000 020C20F0 _ZN5Block10brickItemsE
+ov000 020C2170 _ZN5Block17questionUsedTilesE
+ov000 020C21E0 _ZN5Block13questionItemsE
+ov000 020C1FC8 _ZN5Block15breakablePiecesE
+ov000 020C1F70 _ZN5Block19itemDirectionOffsetE  # by direction, for a small player
+ov000 020C1F40 _ZN11StageEntity10throwSpeedE  # by direction: what updateCarried() and shellStarted() give it
+ov000 020C1F60 _ZN11StageEntity12stoppedSpeedE  # by direction, shellStopped()
+ov000 020C1F9C _ZN11StageEntity12releaseSpeedE  # by releaseMode, updateCarried()
+ov000 020C6C14 _ZN10StageActor25getClosestPlayerFunctionsE  # setGetClosestPlayerFunction() takes one by wrap type
+ov000 020C6C20 _ZN10StageActor23isBehindTargetFunctionsE  # setIsBehindTargetFunction()
+ov000 020A12DC _ZN10StageSceneD1Ev
+ov000 020A1370 _ZN10StageSceneD0Ev
+ov000 020A140C _ZN5Stage14onPlayerCameInEv  # called at the end of the player's way in
+ov000 020A1470 _ZN10StageScene12offerPictureElb  # for ov123, the pictures for the bottom screen
+ov000 020A151C _ZN10StageScene10renderPageElh
+ov000 020A1580 _ZN10StageScene12loadPageTextEv
+ov000 020A163C _ZN10StageScene8loadTextEmbPv
+ov000 020A16A8 _ZN5Stage22loadBackgroundPalettesEh
+ov000 020A16F0 _ZN5Stage23loadAreaObjectResourcesEv
+ov000 020A1730 _ZN5Stage19restoreTextureStateEv
+ov000 020A1758 _ZN5Stage25loadCommonObjectResourcesEv
+ov000 020A1A1C _ZN10StageScene12updateEndingEv
+ov000 020A1D3C _ZN10StageScene12updatePausedEv
+ov000 020A25AC _ZN10StageScene13updatePlayingEv
+ov000 020A2C24 _ZN10StageScene14updateStartingEv
+ov000 020A2C80 _ZN10StageScene8onUpdateEv
+ov000 020A2CE8 _ZN10StageScene12renderPausedEv
+ov000 020A2E48 _ZN10StageScene13renderNothingEv
+ov000 020A2E4C _ZN10StageScene8onRenderEv
+ov000 020A2EE8 _ZN10StageScene18onCleanupResourcesEv
+ov000 020A2EF0 _ZN10StageScene9onDestroyEv
+ov000 020A30F4 _ZN10StageScene18onPrepareResourcesEv
+ov000 020A3114 _ZN5Stage15loadCurrentAreaEv
+ov000 020A3168 _ZN5Stage13setupGraphicsEv
+ov000 020A3310 _ZN10StageScene8onCreateEv
+ov000 020A34A4 _ZN10StageSceneC1Ev
+ov000 020A3568 _ZN10StageScene14updateCountersEv
+ov000 020A3710 _ZN10StageScene14renderCountersEv
+ov000 020A3A0C _ZN10StageScene9constructEv
+ov000 020C6E5C _ZTV10StageScene
+ov000 020C6CDC _ZN5Stage9vsObjectsE  # read by loadCommonObjectResources(), as the next two lists
+ov000 020C6D30 _ZN5Stage13commonObjectsE
+ov000 020C6D38 _ZN5Stage19singlePlayerObjectsE
+ov000 020C6CE0 _ZN10StageScene11vsPageTextsE
+ov000 020C6D28 _ZN10StageScene7profileE
+ov000 020C6D44 _ZN10StageScene13vsPageLayoutsE  # read by renderPaused()
+ov000 020C6E0C _ZN10StageScene11pageLayoutsE
+ov000 020C6D54 _ZN5Stage18backgroundPalettesE  # by what 020BAA2C returns
+ov000 020C6D64 _ZN5Stage14objectPalettesE
+ov000 020C6D74 _ZN10StageScene9pageTextsE
+ov000 020C6D94 _ZN10StageScene13pictureOffersE
+ov000 020C6DB4 _ZN10StageScene6digitsE
+ov000 020C6DDC _ZN10StageScene11endingViewsE  # by PlayerHeight
+ov000 020CA948 _ZN10StageScene15updateFunctionsE  # filled at the start from constants
+ov000 020CA968 _ZN10StageScene15renderFunctionsE
+ov000 020CA9B0 _ZN10StageScene7textBoxE
+ov000 020CA8CC _ZN10StageScene5textsE
+ov000 020CA8C8 _ZN10StageScene9shownTextE
+ov000 020CA8A4 _ZN10StageScene8menuPageE
+ov000 020CA8A0 _ZN10StageScene8menuLineE
+ov000 020CA89C _ZN10StageScene10menuChoiceE
+ov000 020CA8AC _ZN10StageScene8canLeaveE  # ov054: the stage was beaten before and isn't a Toad house
+ov000 020CA884 _ZN10StageScene10menuForcedE
+ov000 020CA8A8 _ZN10StageScene13offerAcceptedE  # ov123 reads it
+ov000 020CA890 _ZN10StageScene14starCoinSwingsE
+- 02085AA0 _ZN5Stage16secondsLeftAtEndE  # ov008 looks at its last two digits
+ov000 020CADFC _ZN5Stage10endingLiftE  # the camera subtracts it
+ov000 020CA898 _ZN5Stage10clockStopsE
+ov000 020CA880 _ZN5Stage9busyFlagsE
+ov000 020CA88C _ZN5Stage15closingPicturesE  # set and cleared where the player goes through an entrance
+ov000 020CA8E0 _ZN5Stage27megaGroundPoundRequestViewsE
+ov000 020CA8C4 _ZN5Stage27megaInteractionRequestViewsE
+- 02085A80 _ZN5Stage12selectToggleE  # loadLevel and the stage's setup clear it, Select changes it, nothing else has it
+ov000 020CA928 _ZN5Stage14spawnPositionsE  # ov052 and ov054 make the players at them
+ov000 020CA988 _ZN5Stage12textureStateE
+ov000 020CA8D8 _ZN5Stage12paletteStateE
+- 02085A6C _ZN4Game19currentNodeSettingsE  # ov008 copies it when a stage is chosen
+- 02085AC4 _ZN4Game16worldMapSettingsE  # ov008 keeps the scene's settings in it
+main 0201DC04 _ZN5Stage17updateEventTimersEv
+main 0201DF50 _ZN5Stage11resetEventsEv  # clears Stage::events and all timers
+ov000 020BDCC8 _ZN12BottomScreenC1Ev
+ov000 020BDCA4 _ZN12BottomScreenD1Ev
+ov000 020BD8B0 _ZN12BottomScreen6updateEv
+ov000 020BD6B4 _ZN12BottomScreen6renderEv
+ov000 020CC004 _ZN12BottomScreen5pagesE
+ov000 020ACE0C _ZN11StageLayout16isChallengeStuckEv
+ov000 020CAC90 _ZN11StageLayout13updateEnabledE  # read by its preUpdate()
+ov000 020CAC84 _ZN11StageLayout13renderEnabledE  # and preRender()
+ov010 020E40A0 _ZN15FireballHandlerC1Ev
+ov010 020E405C _ZN15FireballHandlerD1Ev
+ov010 020E68CC _ZN13EffectHandlerC1Ev
+ov010 020E6888 _ZN13EffectHandlerD1Ev
+ov010 020E6E34 _ZN17ProjectileHandlerC1Ev
+ov010 020E6DF0 _ZN17ProjectileHandlerD1Ev
+ov010 020E2978 _ZN13AnimatedTilesC1Ev
+ov000 020CA86C _ZN5Stage15inventoryLockedE  # ov019 sets it, the bottom screen reads it before it drops the item
+ov000 02098DD8 _ZN11StageEntity13isBelowCameraElR14ActiveCollidera  # callers pass linkedPlayerID with its sign

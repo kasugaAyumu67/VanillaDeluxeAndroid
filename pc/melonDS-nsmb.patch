@@ -1,0 +1,659 @@
+--- a/src/ARM.cpp
++++ b/src/ARM.cpp
+@@ -592,6 +592,12 @@
+ template <CPUExecuteMode mode>
+ void ARMv5::Execute()
+ {
++    if (NativeRun)          // Replumbed
++    {
++        NativeRun(this);
++        return;
++    }
++
+     if constexpr (mode == CPUExecuteMode::InterpreterGDB)
+         GdbCheckB();
+ 
+--- a/src/ARM.h
++++ b/src/ARM.h
+@@ -251,6 +251,10 @@
+     template <CPUExecuteMode mode>
+     void Execute();
+ 
++    // Replumbed: when set, it runs in place of the interpreter until ARM9Target: the game compiled for this
++    // computer (pc/host/game_host.cpp).
++    void (*NativeRun)(ARMv5* cpu) = nullptr;
++
+     // all code accesses are forced nonseq 32bit
+     u32 CodeRead32(u32 addr, bool branch);
+ 
+--- a/src/GPU3D.cpp
++++ b/src/GPU3D.cpp
+@@ -106,7 +106,7 @@
+ {
+     // 0x00
+     0,
+-    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
++    0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2,   // (0x0E, 0x0F: Replumbed's, see SentModel, SentPolygon)
+     // 0x10
+     1, 0, 1, 1, 1, 0, 16, 12, 16, 12, 9, 3, 3,
+     0, 0, 0,
+@@ -298,7 +298,13 @@
+     CurPolygonRAM = &PolygonRAM[0];
+     NumVertices = 0;
+     NumPolygons = 0;
++    PolygonOrdinal = 0;
+     CurRAMBank = 0;
++    ClearSent();
++    RenderSentPolygons.clear();
++    RenderSentModels.clear();
++    RenderSentJoints.clear();
++    TagOwner = TagPart = TagRun = 0;
+ 
+     FlushRequest = 0;
+     FlushAttributes = 0;
+@@ -312,6 +318,14 @@
+ void GPU3D::DoSavestate(Savestate* file) noexcept
+ {
+     file->Section("GP3D");
++    if (!file->Saving)          // Replumbed
++    {
++        ClearSent();
++        RenderSentPolygons.clear();
++        RenderSentModels.clear();
++        RenderSentJoints.clear();
++        SentWhole = RenderWhole = false;
++    }
+ 
+     SoftRenderer* softRenderer = dynamic_cast<SoftRenderer*>(CurrentRenderer.get());
+     if (softRenderer && softRenderer->IsThreaded())
+@@ -419,12 +433,22 @@
+     file->Var32(&FlushRequest);
+     file->Var32(&FlushAttributes);
+ 
+-    for (Vertex& vtx : VertexRAM)
++    // Replumbed: of a brief one only what the game has sent of its next scene so far
++    const u32 firstVertex = file->Brief && CurRAMBank ? MaxVertices : 0, firstPolygon = file->Brief && CurRAMBank ? MaxPolygons : 0;
++    const u32 endVertex = file->Brief ? firstVertex + std::min(NumVertices, MaxVertices) : MaxVertices * 2;
++    const u32 endPolygon = file->Brief ? firstPolygon + std::min(NumPolygons, MaxPolygons) : MaxPolygons * 2;
++    if (file->Brief)
+     {
+-        vtx.DoSavestate(file);
++        bool nothing = SentPolygons.empty() && SentModels.empty() && !NumPolygons && !VertexNum;
++        file->Bool32(&nothing);
++        if (!file->Saving) SentWhole = nothing;
++    }
++    for (u32 i = firstVertex; i < endVertex; i++)
++    {
++        VertexRAM[i].DoSavestate(file);
+     }
+ 
+-    for(int i = 0; i < 2048*2; i++)
++    for(u32 i = firstPolygon; i < endPolygon; i++)
+     {
+         Polygon* poly = &PolygonRAM[i];
+ 
+@@ -506,12 +530,16 @@
+         ClipMatrixDirty = true;
+         UpdateClipMatrix();
+ 
+-        CurVertexRAM = &VertexRAM[CurRAMBank ? 6144 : 0];
+-        CurPolygonRAM = &PolygonRAM[CurRAMBank ? 2048 : 0];
++        CurVertexRAM = &VertexRAM[CurRAMBank ? MaxVertices : 0];
++        CurPolygonRAM = &PolygonRAM[CurRAMBank ? MaxPolygons : 0];
+     }
+ 
+     file->Var32(&RenderNumPolygons);
+-    if (file->Saving)
++    if (file->Brief)        // Replumbed
++    {
++        if (!file->Saving) RenderNumPolygons = 0;
++    }
++    else if (file->Saving)
+     {
+         for (const Polygon* p : RenderPolygonRAM)
+         {
+@@ -959,6 +987,28 @@
+ 
+     int nverts = PolygonMode & 0x1 ? 4:3;
+     int prev, next;
++    const u32 ordinal = PolygonOrdinal++;   // Replumbed
++    if (ordinal < MaxPolygons * 2)          // Replumbed
++    {
++        SentPolygon& sent = SentPolygons.emplace_back();
++        sent.Owner = TagOwner;
++        sent.Part = TagPart;
++        sent.Run = TagRun;
++        sent.Attr = CurPolygonAttr;
++        sent.TexParam = TexParam;
++        sent.TexPalette = TexPalette;
++        sent.ZeroDotWLimit = ZeroDotWLimit;
++        for (int i = 0; i < 6; i++) sent.Viewport[i] = Viewport[i];
++        sent.WBuffer = (FlushAttributes & 0x2) != 0;
++        sent.NumVertices = nverts;
++        for (int i = 0; i < nverts; i++)
++        {
++            const Vertex& from = TempVertexBuffer[i];
++            memcpy(sent.Vertices[i].Position, from.Position, sizeof from.Position);
++            memcpy(sent.Vertices[i].Color, from.Color, sizeof from.Color);
++            memcpy(sent.Vertices[i].TexCoords, from.TexCoords, sizeof from.TexCoords);
++        }
++    }
+ 
+     // submitting a polygon starts the polygon pipeline
+     // noting that for now we are only reserving one vertex slot
+@@ -1092,10 +1142,11 @@
+ 
+     // reject the polygon if it's not going to fit in polygon/vertex RAM
+ 
+-    if (NumPolygons >= 2048 || NumVertices+nverts > 6144)
++    if (NumPolygons >= MaxPolygons || NumVertices+nverts > MaxVertices)
+     {
+         LastStripPolygon = NULL;
+         DispCnt |= (1<<13);
++        DroppedPolygons++;
+         return;
+     }
+ 
+@@ -1207,6 +1258,7 @@
+ 
+     Polygon* poly = &CurPolygonRAM[NumPolygons++];
+     poly->NumVertices = 0;
++    poly->Ordinal = ordinal;
+ 
+     poly->Attr = CurPolygonAttr;
+     poly->TexParam = TexParam;
+@@ -2148,6 +2200,51 @@
+ 
+                 switch (entry.Command)
+                 {
++                case 0x0E: // Replumbed: which model, and its joints
++                {
++                    const u32 what = ExecParams[0], value = ExecParams[1];
++                    if (what == 0x80000000 || what == 0x80000001)
++                    {
++                        if (SentModels.size() >= 1024) { InModel = false; break; }
++                        SentModel& m = SentModels.emplace_back();
++                        m = {};
++                        m.Owner = TagOwner;
++                        m.Part = TagPart;
++                        m.Own = what == 0x80000001;
++                        m.Key = value;
++                        m.First = m.End = (u32)SentPolygons.size();
++                        m.FirstJoint = (u32)SentJoints.size();
++                        for (int i = 0; i < 6; i++) m.Viewport[i] = Viewport[i];
++                        m.WBuffer = (FlushAttributes & 0x2) != 0;
++                        memcpy(m.Base, PosMatrix, sizeof m.Base);
++                        memcpy(m.Projection, ProjMatrix, sizeof m.Projection);
++                        InModel = true;
++                    }
++                    else if (!InModel) break;
++                    else if (what == 0x80000002) SentModels.back().Variant = value;
++                    else if (what == 0x80000003) SentModels.back().Motion = value;
++                    else if (what == 0x80000004) SentModels.back().Time = value;
++                    else if (what == 0x80000005)
++                    {
++                        SentModels.back().End = (u32)SentPolygons.size();
++                        InModel = false;
++                    }
++                    else if (what < 64 && SentModels.back().JointCount < 64)
++                    {
++                        SentJoint& j = SentJoints.emplace_back();
++                        j.Node = what;
++                        memcpy(j.Matrix, PosMatrix, sizeof j.Matrix);
++                        SentModels.back().JointCount++;
++                    }
++                    break;
++                }
++
++                case 0x0F: // Replumbed: who draws from here on
++                    TagOwner = ExecParams[0];
++                    TagPart = ExecParams[1];
++                    TagRun++;
++                    break;
++
+                 case 0x16: // load 4x4
+                     if (MatrixMode == 0)
+                     {
+@@ -2486,6 +2583,14 @@
+                 }
+ 
+                 RenderNumPolygons = NumPolygons;
++                if (!SentWhole) ClearSent();      // Replumbed
++                RenderWhole = SentWhole;
++                RenderSentPolygons.swap(SentPolygons);
++                RenderSentModels.swap(SentModels);
++                RenderSentJoints.swap(SentJoints);
++                RenderFlushAttributes = FlushAttributes;
++                RenderNumVertices = NumVertices;
++                RenderDroppedPolygons = DroppedPolygons;
+                 RenderFrameIdentical = false;
+             }
+             else
+@@ -2521,12 +2626,17 @@
+         if (FlushRequest)
+         {
+             CurRAMBank = CurRAMBank?0:1;
+-            CurVertexRAM = &VertexRAM[CurRAMBank ? 6144 : 0];
+-            CurPolygonRAM = &PolygonRAM[CurRAMBank ? 2048 : 0];
++            CurVertexRAM = &VertexRAM[CurRAMBank ? MaxVertices : 0];
++            CurPolygonRAM = &PolygonRAM[CurRAMBank ? MaxPolygons : 0];
+ 
+             NumVertices = 0;
+             NumPolygons = 0;
+             NumOpaquePolygons = 0;
++            PolygonOrdinal = 0;
++            ClearSent();     // Replumbed
++            SentWhole = true;
++            TagRun = 0;
++            DroppedPolygons = 0;
+ 
+             FlushRequest = 0;
+         }
+@@ -2581,6 +2691,11 @@
+     return ScrolledLine;
+ }
+ 
++u32* GPU3D::PeekRawLine(int line) noexcept
++{
++    return AbortFrame ? nullptr : CurrentRenderer->PeekLine(line);
++}
++
+ bool GPU3D::IsRendererAccelerated() const noexcept
+ {
+     return CurrentRenderer && CurrentRenderer->Accelerated;
+--- a/src/GPU3D.h
++++ b/src/GPU3D.h
+@@ -21,6 +21,7 @@
+ 
+ #include <array>
+ #include <memory>
++#include <vector>
+ 
+ #include "Savestate.h"
+ #include "FIFO.h"
+@@ -79,9 +80,46 @@
+ 
+     u32 SortKey;
+ 
++    // Replumbed: the polygon's place among all the game sent this frame, culled ones too
++    // (the same polygon has the same place from frame to frame while the same models are drawn).
++    u32 Ordinal;
++
+     void DoSavestate(Savestate* file) noexcept;
+ };
+ 
++// Replumbed: a polygon as the game sent it, before culling and clipping, and whose it is (command 0x0F, which a DS does
++// not have: the owner, and which part of it): to draw it again between two frames (pc/render/scene3d.cpp).
++struct SentPolygon
++{
++    u32 Owner, Part;
++    u32 Run;            // the how many-eth tag of the frame it came after
++    u32 Attr, TexParam, TexPalette;
++    u32 ZeroDotWLimit;
++    u32 Viewport[6];
++    bool WBuffer;
++    int NumVertices;
++    struct { s32 Position[4]; s32 Color[3]; s16 TexCoords[2]; } Vertices[4];
++};
++
++// Replumbed: which model the polygons from First up to End are, and where its joints are (command 0x0E, which a DS does
++// not have either: pc/game/Models.cpp).
++struct SentModel
++{
++    u32 Owner, Part;
++    bool Own;           // a model that the program has, not one of the DS's: it has no polygons
++    u32 Key, Variant, Motion, Time;
++    u32 First, End;
++    u32 FirstJoint, JointCount;
++    u32 Viewport[6];
++    bool WBuffer;
++    s32 Base[16], Projection[16];
++};
++struct SentJoint
++{
++    u32 Node;
++    s32 Matrix[16];
++};
++
+ class Renderer3D;
+ class NDS;
+ 
+@@ -113,6 +151,9 @@
+     void SetRenderXPos(u16 xpos) noexcept;
+     [[nodiscard]] u16 GetRenderXPos() const noexcept { return RenderXPos; }
+     u32* GetLine(int line) noexcept;
++    // Replumbed: the 3D layer's line as rendered (before the X scroll), without waiting;
++    // null when the frame was aborted or the renderer has none.
++    u32* PeekRawLine(int line) noexcept;
+ 
+     void WriteToGXFIFO(u32 val) noexcept;
+ 
+@@ -312,17 +353,38 @@
+     Polygon* LastStripPolygon = nullptr;
+     u32 NumOpaquePolygons = 0;
+ 
+-    Vertex VertexRAM[6144 * 2] {};
+-    Polygon PolygonRAM[2048 * 2] {};
++    // (Replumbed) A DS holds 2048 polygons and 6144 vertices a frame and leaves out what comes
++    // after them; the game's view made wider sends more, and nothing here needs the DS's limit.
++    static constexpr u32 MaxPolygons = 2048 * 4;
++    static constexpr u32 MaxVertices = 6144 * 4;
++
++    Vertex VertexRAM[MaxVertices * 2] {};
++    Polygon PolygonRAM[MaxPolygons * 2] {};
+ 
+     Vertex* CurVertexRAM = nullptr;
+     Polygon* CurPolygonRAM = nullptr;
+     u32 NumVertices = 0;
+     u32 NumPolygons = 0;
++    // Replumbed: every polygon the game sent, this frame so far and of the frame given to the renderer.
++    std::vector<SentPolygon> SentPolygons, RenderSentPolygons;
++    std::vector<SentModel> SentModels, RenderSentModels;
++    std::vector<SentJoint> SentJoints, RenderSentJoints;
++    bool InModel = false;
++    void ClearSent() { SentPolygons.clear(); SentModels.clear(); SentJoints.clear(); InModel = false; }
++    u32 TagOwner = 0, TagPart = 0, TagRun = 0;
++    bool SentWhole = true;      // not in the frame that a save state was made in: what was sent before that is not in it
++    bool RenderWhole = true;    // that, of the scene the renderer has now
++    u32 RenderFlushAttributes = 0;
++    u32 PolygonOrdinal = 0;   // Replumbed: polygons sent this frame, culled ones too
+     u32 CurRAMBank = 0;
+ 
+-    std::array<Polygon*,2048> RenderPolygonRAM {};
++    std::array<Polygon*,MaxPolygons> RenderPolygonRAM {};
+     u32 RenderNumPolygons = 0;
++    // (Replumbed) Polygons the geometry engine turned away this frame because its polygon or
++    // vertex RAM was full (MaxPolygons, MaxVertices), and the counts of the frame given to the renderer.
++    u32 DroppedPolygons = 0;
++    u32 RenderDroppedPolygons = 0;
++    u32 RenderNumVertices = 0;
+ 
+     u32 FlushRequest = 0;
+     u32 FlushAttributes = 0;
+@@ -349,6 +411,9 @@
+     virtual void RenderFrame(GPU& gpu) = 0;
+     virtual void RestartFrame(GPU& gpu) {};
+     virtual u32* GetLine(int line) = 0;
++    // Replumbed: a line GetLine already returned, without waiting for it again (the
++    // threaded software renderer counts the waits). Null when the renderer has no such line.
++    virtual u32* PeekLine(int line) { return nullptr; }
+     virtual void Blit(const GPU& gpu) {};
+ 
+     virtual void SetupAccelFrame() {}
+--- a/src/GPU3D_Soft.h
++++ b/src/GPU3D_Soft.h
+@@ -40,6 +40,8 @@
+     void RenderFrame(GPU& gpu) override;
+     void RestartFrame(GPU& gpu) override;
+     u32* GetLine(int line) override;
++    // Replumbed: see Renderer3D::PeekLine.
++    u32* PeekLine(int line) override { return &ColorBuffer[(line * ScanlineWidth) + FirstPixelOffset]; }
+ 
+     void SetupRenderThread(GPU& gpu);
+     void EnableRenderThread();
+@@ -437,7 +439,7 @@
+ 
+     };
+ 
+-    RendererPolygon PolygonList[2048];
++    RendererPolygon PolygonList[GPU3D::MaxPolygons];   // (Replumbed: was 2048)
+     void TextureLookup(const GPU& gpu, u32 texparam, u32 texpal, s16 s, s16 t, u16* color, u8* alpha) const;
+     u32 RenderPixel(const GPU& gpu, const Polygon* polygon, u8 vr, u8 vg, u8 vb, s16 s, s16 t) const;
+     void PlotTranslucentPixel(const GPU3D& gpu3d, u32 pixeladdr, u32 color, u32 z, u32 polyattr, u32 shadow);
+--- a/src/NDS.cpp
++++ b/src/NDS.cpp
+@@ -643,7 +643,7 @@
+         }
+     }
+ 
+-    file->VarArray(MainRAM, MainRAMMaxSize);
++    file->VarArray(MainRAM, MainRAMMask + 1);     // nsmb: what there is of it
+     file->VarArray(SharedWRAM, SharedWRAMSize);
+     file->VarArray(ARM7WRAM, ARM7WRAMSize);
+ 
+--- a/src/SPU.cpp
++++ b/src/SPU.cpp
+@@ -18,6 +18,7 @@
+ 
+ #include <stdio.h>
+ #include <string.h>
++#include <algorithm>
+ #include <cmath>
+ #include "Platform.h"
+ #include "NDS.h"
+@@ -248,6 +249,7 @@
+ 
+     Capture[0].Reset();
+     Capture[1].Reset();
++    for (Voice& v : Voices) v = Voice();
+ 
+     NDS.ScheduleEvent(Event_SPU, false, 1024, 0, 0);
+ }
+@@ -285,6 +287,12 @@
+ 
+     for (SPUCaptureUnit& capture : Capture)
+         capture.DoSavestate(file);
++
++    if (!file->Saving)
++    {
++        for (Voice& v : Voices) v = Voice();
++        for (SPUChannel& channel : Channels) channel.Check = true, channel.Swapped = false;
++    }
+ }
+ 
+ 
+@@ -639,6 +647,14 @@
+     {
+         Start();
+         KeyOn = false;
++        Starts++;
++        Check = false;
++        Swapped = type < 3 && NDS.SPU.Swap(*this, true);
++    }
++    else if (Check)
++    {
++        Check = false;
++        Swapped = type < 3 && NDS.SPU.Swap(*this, false);
+     }
+ 
+     // 1 sample = 512 cycles at 16MHz
+@@ -715,6 +731,8 @@
+         }
+     }
+ 
++    if (Swapped) return 0;
++
+     val <<= VolumeShift;
+     val *= Volume;
+     return val;
+@@ -850,8 +868,92 @@
+ }
+ 
+ 
++void SPU::SetSwaps(std::shared_ptr<const SoundSwaps> swaps)
++{
++    std::lock_guard<std::mutex> l(SwapsLock);
++    NextSwaps = std::move(swaps);
++    SwapsChanged = true;
++}
++
++void SPU::TakeSwaps()
++{
++    std::lock_guard<std::mutex> l(SwapsLock);
++    for (Voice& v : Voices) v = Voice();
++    Swaps = std::move(NextSwaps);
++    NextSwaps = nullptr;
++    SwapsChanged = false;
++    for (SPUChannel& c : Channels) c.Check = true;
++}
++
++bool SPU::Swap(const SPUChannel& channel, bool started)
++{
++    if (!Swaps) return false;
++    // (tools/characters/voice.py has the same)
++    const u32 size = channel.LoopPos + channel.Length;
++    u64 key = 0xCBF29CE484222325;
++    const auto add = [&](u32 word) {
++        for (int i = 0; i < 4; i++, word >>= 8) key = (key ^ (word & 0xFF)) * 0x100000001B3;
++    };
++    if (channel.SrcAddr < 0x4000) return false;
++    for (u32 i = 0; i < std::min(size, 256u); i += 4) add(NDS.ARM7Read32(channel.SrcAddr + i));
++    add(size);
++    const auto it = Swaps->Swaps.find(key);
++    if (it == Swaps->Swaps.end()) return false;
++    const SoundSwaps::Swap& swap = it->second;
++    if (!started || swap.Sound < 0) return true;
++    for (const Voice& v : Voices)
++        if (v.What == &swap && v.Since * 1000.0 < swap.Hold) return true;
++    Voice* to = &Voices[0];                         // the one that has been heard longest, or is over
++    for (Voice& v : Voices)
++    {
++        if (v.What == &swap) { to = &v; break; }    // (it starts over)
++        const auto left = [](const Voice& o) { return !o.What ? -2.0 : !o.Sound ? -1.0 : 1e6 - o.Since; };
++        if (left(v) < left(*to)) to = &v;
++    }
++    *to = Voice();
++    to->What = &swap;
++    to->Sound = &Swaps->Sounds[swap.Sound];
++    to->Channel = channel.Num;
++    to->Start = channel.Starts;
++    return true;
++}
++
++void SPU::MixVoices(u32 spucycles, s32& left, s32& right)
++{
++    constexpr double Second = 16756991.0;
++    for (Voice& v : Voices)
++    {
++        if (!v.What) continue;
++        v.Since += spucycles / Second;
++        if (!v.Sound)
++        {
++            if (v.Since * 1000.0 >= v.What->Hold) v = Voice();
++            continue;
++        }
++        // (as loud as the channel was at its loudest: what it has instead may be shorter)
++        const SPUChannel& c = Channels[v.Channel];
++        if (c.Starts == v.Start && (c.Cnt & (1u<<31)))
++        {
++            v.Volume = std::max(v.Volume, (s32)c.Volume << c.VolumeShift);
++            v.Pan = c.Pan;
++        }
++        const std::vector<s16>& s = v.Sound->Samples;
++        const size_t at = (size_t)v.At;
++        if (at + 1 >= s.size())
++        {
++            v.Sound = nullptr;
++            continue;
++        }
++        const s32 val = (s32)std::lround((s[at] + (s[at + 1] - s[at]) * (v.At - (double)at)) * v.Volume);
++        left += ((s64)val * (128 - v.Pan)) >> 10;
++        right += ((s64)val * v.Pan) >> 10;
++        v.At += v.Sound->Rate * (spucycles / Second);
++    }
++}
++
+ void SPU::Mix(u32 spucycles)
+ {
++    if (SwapsChanged) TakeSwaps();
+     s32 left = 0, right = 0;
+     s32 leftoutput = 0, rightoutput = 0;
+ 
+@@ -876,6 +978,7 @@
+             s32 channel = chan->DoRun(spucycles);
+             chan->PanOutput(channel, left, right);
+         }
++        if (Swaps) MixVoices(spucycles, left, right);
+ 
+         // sound capture
+         // TODO: other sound capture sources, along with their bugs
+--- a/src/SPU.h
++++ b/src/SPU.h
+@@ -19,6 +19,12 @@
+ #ifndef SPU_H
+ #define SPU_H
+ 
++#include <atomic>
++#include <memory>
++#include <mutex>
++#include <unordered_map>
++#include <vector>
++
+ #include "Savestate.h"
+ #include "Platform.h"
+ 
+@@ -52,6 +58,16 @@
+     SNESGaussian
+ };
+ 
++// (Replumbed) Other sounds in place of the game's, by what a channel plays: SampleKey of its data. The channel itself goes on
++// unheard, so the game notices nothing; the other sound is heard to its end, as loud and from where the channel's was.
++struct SoundSwaps
++{
++    struct Sound { u32 Rate; std::vector<s16> Samples; };
++    struct Swap { int Sound; u32 Hold; };       // Sound: -1 silence; Hold: ms until the same one is heard again
++    std::vector<Sound> Sounds;
++    std::unordered_map<u64, Swap> Swaps;
++};
++
+ class SPUChannel
+ {
+ public:
+@@ -98,6 +114,9 @@
+     u32 FIFOReadOffset = 0;
+     u32 FIFOLevel = 0;
+ 
++    u32 Starts = 0;             // (Replumbed: how often it was; Swapped: another sound is heard for it; Check: it has to be looked up)
++    bool Swapped = false, Check = false;
++
+     void FIFO_BufferData();
+     template<typename T> T FIFO_ReadData();
+ 
+@@ -256,6 +275,11 @@
+     void SetOutputSampleRate(double rate);
+     void SetOutputSkew(double skew);
+ 
++    // From any thread; null: none.
++    void SetSwaps(std::shared_ptr<const SoundSwaps> swaps);
++    // For a channel: is its sample swapped? started: just now, so the other one begins.
++    bool Swap(const SPUChannel& channel, bool started);
++
+     u8 Read8(u32 addr);
+     u16 Read16(u32 addr);
+     u32 Read32(u32 addr);
+@@ -291,6 +315,22 @@
+ 
+     std::array<SPUChannel, 16> Channels;
+     std::array<SPUCaptureUnit, 2> Capture;
++
++    // (Replumbed: SoundSwaps) What is heard now, or was until just now.
++    struct Voice
++    {
++        const SoundSwaps::Swap* What = nullptr;     // null: free
++        const SoundSwaps::Sound* Sound = nullptr;   // null: it has ended
++        double At = 0, Since = 0;                   // samples; seconds since it began
++        u32 Channel = 0, Start = 0;                 // that it goes with, while that hasn't started again
++        s32 Volume = 0, Pan = 64;
++    };
++    std::shared_ptr<const SoundSwaps> Swaps, NextSwaps;
++    std::mutex SwapsLock;
++    std::atomic<bool> SwapsChanged {false};
++    std::array<Voice, 8> Voices;
++    void TakeSwaps();
++    void MixVoices(u32 spucycles, s32& left, s32& right);
+ };
+ 
+ }
+--- a/src/Savestate.h
++++ b/src/Savestate.h
+@@ -49,6 +49,10 @@
+ 
+     bool Saving;
+ 
++    // Replumbed: only what the console goes on from. The 3D scene that is on the screen is left out (GPU3D.cpp): the frame
++    // after a load has none, and what it draws comes with the next (pc/frontend/rewind.cpp).
++    bool Brief = false;
++
+     u32 CurSection;
+ 
+     void Section(const char* magic);

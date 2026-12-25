@@ -1,0 +1,26 @@
+# Dorrie, the sea creature that carries players (enemy/dossy in the files): MODULE ADDRESS NAME  # how it is known
+ov047 02146C60 _ZN6DorrieD1Ev
+ov047 02146D3C _ZN6DorrieD0Ev
+ov047 02146E20 _ZN6Dorrie4Path14updateVelocityEPKl  # by its place in the table
+ov047 02146F74 _ZN6Dorrie16placeNeckAndTailEv
+ov047 021472F8 _ZN6Dorrie9placeHeadEv
+ov047 02147454 _ZN6Dorrie13loadResourcesEv  # in the profile
+ov047 02147488 _ZN6Dorrie9swimStateEv
+ov047 02147840 _ZN6Dorrie18waitForPlayerStateEv
+ov047 021478A0 _ZN6Dorrie9turnStateEv
+ov047 0214793C _ZN6Dorrie17waitForEventStateEv
+ov047 02147974 _ZN6Dorrie10updateMainEv  # by its place in the table, like the other virtual functions
+ov047 02147B64 _ZN6Dorrie8onRenderEv
+ov047 02147CAC _ZN6Dorrie18onCleanupResourcesEv
+ov047 02147CB0 _ZN6Dorrie9onDestroyEv
+ov047 02147CEC _ZN6Dorrie18onPrepareResourcesEv
+ov047 02147D44 _ZN6Dorrie8onCreateEv
+ov047 02148114 _ZN6Dorrie9constructEv  # in the profile
+ov047 02148260 _ZN6Dorrie10sideAnglesE
+ov047 02148284 _ZN6Dorrie7profileE
+ov047 02148290 _ZTVN6Dorrie4PathE
+ov047 0214829C _ZN6Dorrie13wakeParticlesE
+ov047 021482AC _ZN6Dorrie6scalesE
+ov047 021482BC _ZN6Dorrie13backPlatformsE
+ov047 021482EC _ZTV6Dorrie
+ov047 02148400 _ZN6Dorrie14stateFunctionsE  # filled by the static initializer

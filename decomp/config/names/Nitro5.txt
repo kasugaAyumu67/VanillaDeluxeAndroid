@@ -1,0 +1,54 @@
+# The SDK's library code from arm9b 02078000 on, and the compiler's runtime after it: MODULE ADDRESS NAME  # how it is known
+# The names are ours where the reference has none; MBi_, MBFi_ and so on for what only the library itself uses.
+
+# Download play (MB)
+arm9b 02074930 MBi_IsChild                          # a console's number from 1 to 15
+arm9b 020780FC MBi_GetTextLength                    # MBi_MakeGameInfo copies the program's name with it
+arm9b 0207A218 MBi_SetNextScanChannel               # the next one that WM_GetAllowedChannel allows
+arm9b 0207B084 MBFi_SetNextScanChannel
+arm9b 0207B7B0 MBi_WMSendCallback                   # MBi_MPSendToParent gives it to WM_SetMPDataToPortEx
+arm9b 0207B8FC MBi_WMPortCallback                   # MBi_ChildStartMP gives it to WM_SetPortCallback
+arm9b 0207B9E4 MBi_WMIsSendEnabled
+arm9b 0207BD48 MBi_WMStateOutStartMP
+arm9b 0207C414 MBi_IsRequestComplete                # all pieces came
+- 02085754 MBi_LifetimeFrame                        # WM_SetLifeTime's
+- 02085758 MBi_LifetimeCam
+- 0208575C MBi_LifetimeMP
+- 02085760 MBi_LifetimeTable
+- 02085764 MBi_ProgramName                          # points to "multiboot"
+- 02085768 MBi_ParentPowerSave                      # WMi_StartParentEx's
+- 020848D4 MBi_BroadcastBssid                       # six times 0xFF: any
+- 02097ED0 MBi_ScanUnlockCallback                   # MBi_SetScanLockFunc
+- 02097ED4 MBi_ScanLockCallback
+- 02097EDC MBi_BeaconReceiver
+- 02097EE4 MBi_BeaconSendCallback
+- 02097EE8 MBi_BeaconSender                         # to 02097EFB
+- 02098040 MBi_DmaChannel
+- 02098044 MBi_WmBuffer                             # WM_Initialize's
+- 02098048 MBi_Work
+- 0209804C MBi_ParentWork
+- 02098060 MBi_ScanParam
+- 02098080 MBi_TaskThreadWork
+- 02098084 MBFi_IsInitialized
+- 02098088 MBFi_Work
+- 0209808C MBFi_Wm
+- 02098090 MBi_LastSentPiece
+- 02098094 MBi_ParentPieces
+- 020980A4 CTRDGi_Work                              # {is the module's information there, lock number}
+- 020980A8 CTRDGi_IsModuleInfoRequested
+- 020980AC CTRDGi_IsInitialized
+- 020980B0 CTRDGi_UserPulledOutCallback
+- 020980C0 CTRDGi_Header                            # CTRDGi_InitModuleInfo reads the cartridge's, to 0209817F
+- 02098098 MBi_RequestPieces                        # {size, count, total}, to 020980A3
+arm9b 0207FEE0 _ZSt9terminatev                     # std::terminate
+arm9b 02085780 __files                             # stdin, stdout and stderr, to 02085863
+arm9b 02085864 thandler                            # what std::terminate calls: dthandler
+main 02025924 __exception_table_start__            # {function, size, record}, 24 of them, all functions of the runtime
+main 02039170 staticInitializers                   # the program's own, up to a NULL
+- 02098290 __cs_id                                 # threads that are in the C library's critical regions
+- 020982B4 __cs_ref                                # how often
+- 020982D8 __cs                                    # their mutexes
+arm9b 0207DEA0 _f_utof                             # missing from functions.tsv
+- 020983B0 _ZL12stderrBuffer
+- 020984B0 _ZL12stdoutBuffer
+- 020985B0 _ZL11stdinBuffer

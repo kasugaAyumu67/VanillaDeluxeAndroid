@@ -1,0 +1,160 @@
+// ov054
+#include "Game/OptionsMenu.hpp"
+#include "Graphics/SpriteList.hpp"
+
+GXOamAttr OptionsMenu::leftArrowPicture[] = {
+    SPRITE(-9, -17, SPRITE_16X32, 429, 0),
+    LAST_SPRITE(-8, -16, SPRITE_16X32, 429, 0)
+};
+
+GXOamAttr OptionsMenu::rightArrowPicture[] = {
+    SPRITE(-9, -17, SPRITE_16X32, 421, 0),
+    LAST_SPRITE(-8, -16, SPRITE_16X32, 421, 0)
+};
+
+GXOamAttr OptionsMenu::soundLabelPicture[] = {
+    SPRITE(-33, -9, SPRITE_32X16, 265, 0),
+    SPRITE(-1, -9, SPRITE_32X16, 273, 0),
+    SPRITE(-32, -8, SPRITE_32X16, 265, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 273, 0)
+};
+
+GXOamAttr OptionsMenu::jumpPicture[] = {
+    SPRITE(-33, -9, SPRITE_32X16, 405, 0),
+    SPRITE(-1, -9, SPRITE_32X16, 413, 0),
+    SPRITE(-32, -8, SPRITE_32X16, 405, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 413, 0)
+};
+
+GXOamAttr OptionsMenu::buttonsPicture[] = {
+    SPRITE(32, 16, SPRITE_16X16, 248, 3),
+    SPRITE(16, 32, SPRITE_16X16, 252, 3),
+    SPRITE(16, 0, SPRITE_16X16, 256, 3),
+    LAST_SPRITE(0, 16, SPRITE_16X16, 260, 3)
+};
+
+GXOamAttr OptionsMenu::dashPicture[] = {
+    SPRITE(-33, -9, SPRITE_32X16, 389, 0),
+    SPRITE(-1, -9, SPRITE_32X16, 397, 0),
+    SPRITE(-32, -8, SPRITE_32X16, 389, 0),
+    LAST_SPRITE(0, -8, SPRITE_32X16, 397, 0)
+};
+
+GXOamAttr OptionsMenu::groupBPicture[] = {
+    SPRITE(0, -32, SPRITE_64X64, 152, 0),
+    SPRITE(-32, 0, SPRITE_32X32 | SPRITE_FLIP_V, 216, 0),
+    SPRITE(-32, -32, SPRITE_32X32, 216, 0),
+    SPRITE(-64, 0, SPRITE_32X32 | SPRITE_FLIP_V, 232, 0),
+    LAST_SPRITE(-64, -32, SPRITE_32X32, 232, 0)
+};
+
+GXOamAttr OptionsMenu::groupXPicture[] = {
+    SPRITE(0, -32, SPRITE_64X64 | SPRITE_FLIP_V, 152, 0),
+    SPRITE(-32, -32, SPRITE_32X32, 216, 0),
+    SPRITE(-32, 0, SPRITE_32X32 | SPRITE_FLIP_V, 216, 0),
+    SPRITE(-64, -32, SPRITE_32X32, 232, 0),
+    LAST_SPRITE(-64, 0, SPRITE_32X32 | SPRITE_FLIP_V, 232, 0)
+};
+
+GXOamAttr OptionsMenu::controlsLabelPicture[] = {
+    SPRITE(-49, -9, SPRITE_32X16, 365, 0),
+    SPRITE(-17, -9, SPRITE_32X16, 373, 0),
+    SPRITE(15, -9, SPRITE_32X16, 381, 0),
+    SPRITE(-48, -8, SPRITE_32X16, 365, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 373, 0),
+    LAST_SPRITE(16, -8, SPRITE_32X16, 381, 0)
+};
+
+GXOamAttr OptionsMenu::okPicture[] = {
+    SPRITE(-24, -12, SPRITE_32X16, 437, 0),
+    SPRITE(8, -12, SPRITE_16X16, 445, 0),
+    SPRITE(-23, -11, SPRITE_32X16, 437, 0),
+    SPRITE(9, -11, SPRITE_16X16, 445, 0),
+    SPRITE(0, -16, SPRITE_32X32, 449, 0),
+    SPRITE(32, -16, SPRITE_8X32, 465, 0),
+    LAST_SPRITE(-32, -16, SPRITE_32X32, 469, 0)
+};
+
+GXOamAttr OptionsMenu::headphonesPicture[] = {
+    SPRITE(-57, -9, SPRITE_32X16, 281, 0),
+    SPRITE(-25, -9, SPRITE_32X16, 289, 0),
+    SPRITE(7, -9, SPRITE_32X16, 297, 0),
+    SPRITE(39, -9, SPRITE_16X16, 305, 0),
+    SPRITE(-56, -8, SPRITE_32X16, 281, 0),
+    SPRITE(-24, -8, SPRITE_32X16, 289, 0),
+    SPRITE(8, -8, SPRITE_32X16, 297, 0),
+    LAST_SPRITE(40, -8, SPRITE_16X16, 305, 0)
+};
+
+GXOamAttr OptionsMenu::stereoPicture[] = {
+    SPRITE(-57, -9, SPRITE_32X16, 309, 0),
+    SPRITE(-25, -9, SPRITE_32X16, 317, 0),
+    SPRITE(7, -9, SPRITE_32X16, 325, 0),
+    SPRITE(39, -9, SPRITE_16X16, 333, 0),
+    SPRITE(-56, -8, SPRITE_32X16, 309, 0),
+    SPRITE(-24, -8, SPRITE_32X16, 317, 0),
+    SPRITE(8, -8, SPRITE_32X16, 325, 0),
+    LAST_SPRITE(40, -8, SPRITE_16X16, 333, 0)
+};
+
+GXOamAttr OptionsMenu::surroundPicture[] = {
+    SPRITE(-57, -9, SPRITE_32X16, 337, 0),
+    SPRITE(-25, -9, SPRITE_32X16, 345, 0),
+    SPRITE(7, -9, SPRITE_32X16, 353, 0),
+    SPRITE(39, -9, SPRITE_16X16, 361, 0),
+    SPRITE(-56, -8, SPRITE_32X16, 337, 0),
+    SPRITE(-24, -8, SPRITE_32X16, 345, 0),
+    SPRITE(8, -8, SPRITE_32X16, 353, 0),
+    LAST_SPRITE(40, -8, SPRITE_16X16, 361, 0)
+};
+
+GXOamAttr OptionsMenu::soundPanelPicture[] = {
+    SPRITE(-17, -1, SPRITE_32X16, 0, 0),
+    SPRITE(-17, -17, SPRITE_32X16, 8, 0),
+    SPRITE(67, -1, SPRITE_32X16, 16, 0),
+    SPRITE(67, -17, SPRITE_32X16, 24, 0),
+    SPRITE(35, -1, SPRITE_32X16, 0, 0),
+    SPRITE(35, -17, SPRITE_32X16, 8, 0),
+    SPRITE(3, -1, SPRITE_32X16, 0, 0),
+    SPRITE(3, -17, SPRITE_32X16, 8, 0),
+    SPRITE(-37, -1, SPRITE_32X16, 0, 0),
+    SPRITE(-37, -17, SPRITE_32X16, 8, 0),
+    SPRITE(-69, -1, SPRITE_32X16, 0, 0),
+    SPRITE(-69, -17, SPRITE_32X16, 8, 0),
+    SPRITE(-101, -1, SPRITE_32X16, 32, 0),
+    SPRITE(-101, -17, SPRITE_32X16, 40, 0),
+    SPRITE(85, 1, SPRITE_16X16, 48, 2),
+    SPRITE(93, -15, SPRITE_8X16, 52, 0),
+    SPRITE(61, 9, SPRITE_32X8, 54, 0),
+    SPRITE(29, 9, SPRITE_32X8, 54, 0),
+    SPRITE(-3, 9, SPRITE_32X8, 54, 0),
+    SPRITE(-35, 9, SPRITE_32X8, 54, 0),
+    SPRITE(-67, 9, SPRITE_32X8, 54, 0),
+    LAST_SPRITE(-99, 9, SPRITE_32X8, 58, 0)
+};
+
+GXOamAttr OptionsMenu::controlsPanelPicture[] = {
+    SPRITE(83, -2, SPRITE_16X32, 62, 0),
+    SPRITE(83, -34, SPRITE_16X32, 70, 0),
+    SPRITE(55, -2, SPRITE_32X32, 78, 0),
+    SPRITE(55, -34, SPRITE_32X32, 94, 0),
+    SPRITE(23, -2, SPRITE_32X32, 78, 0),
+    SPRITE(23, -34, SPRITE_32X32, 94, 0),
+    SPRITE(-9, -2, SPRITE_32X32, 78, 0),
+    SPRITE(-9, -34, SPRITE_32X32, 94, 0),
+    SPRITE(-41, -2, SPRITE_32X32, 78, 0),
+    SPRITE(-41, -34, SPRITE_32X32, 94, 0),
+    SPRITE(-73, -2, SPRITE_32X32, 78, 0),
+    SPRITE(-73, -34, SPRITE_32X32, 94, 0),
+    SPRITE(-101, -2, SPRITE_32X32, 110, 0),
+    SPRITE(-101, -34, SPRITE_32X32, 126, 0),
+    SPRITE(85, 25, SPRITE_16X8, 142, 0),
+    SPRITE(93, -5, SPRITE_8X32, 144, 0),
+    SPRITE(93, -31, SPRITE_8X32, 148, 0),
+    SPRITE(57, 25, SPRITE_32X8, 54, 0),
+    SPRITE(25, 25, SPRITE_32X8, 54, 0),
+    SPRITE(-7, 25, SPRITE_32X8, 54, 0),
+    SPRITE(-39, 25, SPRITE_32X8, 54, 0),
+    SPRITE(-71, 25, SPRITE_32X8, 54, 0),
+    LAST_SPRITE(-99, 25, SPRITE_32X8, 58, 0)
+};

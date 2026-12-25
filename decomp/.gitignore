@@ -1,0 +1,6 @@
+/orig/
+/build/
+/reference/
+/toolchains/
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+arm9b 0204C908 _ZN4Base11spawnParentEtm10ObjectType           # one ObjectType for all, outside of Base
+arm9b 0204C920 _ZN4Base10spawnChildEtPS_m10ObjectType
+arm9b 0204C9A4 _ZN4Base5spawnEtP9SceneNodem10ObjectType
+arm9b 0204CA80 _ZN4Base14setSpawnParamsEtP9SceneNodem10ObjectType
+arm9b 0204D7B4 _ZN10SceneGraph7executeEv                     # like ProcessList::execute, over the tree
+arm9b 0204D82C _ZN10StepLoader6updateEv                      # Base::preDestroy waits until it is done
+arm9b 0204D860 _ZN10StepLoader7advanceEb                     # runs the current step, or all
+arm9b 0204D908 _ZN10StepLoader7undoAllEv                     # the last step first
+arm9b 02085224 _ZN4Game10nextFreeIDE                         # Base::Base counts it up
+itcm 01FFD290 _ZN4Base4sortEv                                # what updateProcessLists runs on the tree
+itcm 01FFD524 _ZN4Base7processEMS_FlvEMS_FbvEMS_Fv15BaseReturnStateE
+- 02088F2C _ZN5Scene14softResetArmedE                         # set once the soft reset's buttons are up
+- 02088F30 _ZN5Scene16softResetEnabledE
+- 02088F34 _ZN5Scene13softResettingE                          # keeps other scene changes out until the title screen
+main 0201325C _ZN5Scene16disableVRAMBanksEv                  # turns every bank off

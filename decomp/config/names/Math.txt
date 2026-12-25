@@ -1,0 +1,10 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+arm9b 020435A8 _ZN4Math4stepIhEEbRT_S1_S1_       # reads its value with ldrb: u8, not the reference's s8
+arm9b 02043D10 _ZN4Math13resetCountersEv         # clears the two counters
+arm9b 02043D30 _ZN4Math7angleXZERK4Vec3S2_       # atan2 of the differences in x and z
+arm9b 02043F10 _ZN4Math4lerpER4Vec2RKS0_ll       # the Vec2 form of lerpFx32
+arm9b 02043FE0 _ZN4Math4lerpER4Vec2RKS0_lll      # the same with a smallest step
+arm9b 02044120 _ZN4Math4lerpER4Vec3RKS0_lll
+arm9b 02044280 _Z8subtractP5Vec2sPKS_S2_
+arm9b 020446B4 _ZN3MTX12setRotationZER7MtxFx43s  # the reference's name lost its end
+arm9b 0208022C kIdentity43                       # copied by MTX::setRotation without a y angle

@@ -1,0 +1,73 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+arm9b 0205DC74 NNS_SndPlayerSetTrackMute                     # its third argument is a yes or no; SetTrackPan is another
+arm9b 0204D98C _ZN3SND8Internal18setWorld8AllTracksEb        # true turns all tracks on, false mutes two
+- 0208FBC0 _ZN3SND8Internal15world8AllTracksE
+arm9b 0204E87C _ZN3SND8Internal9resumeSeqEll                 # unpauses the first player's, fades its volume back, stops the second's
+arm9b 0204E304 _ZN3SND8Internal20findActiveSFXEmitterEll     # the archive's number comes first
+- 02088BAC _ZN3SND15screenBoundsTopE                         # -63: y counts down on the screen here
+- 02088BB0 _ZN3SND18screenBoundsBottomE
+arm9b 02085310 _ZN3SND8Internal16soundArchivePathE
+
+# The particle library (SPL; its files say " APS"). The names of what the game calls are the library's; those with SPLi_ are ours.
+arm9b 0204F324 SPL_Emit
+arm9b 0204F334 SPL_CreateWithInitialize                       # calls a function before the emitter goes into the list
+arm9b 0204F3B8 SPL_Create
+arm9b 0204F428 SPL_Draw
+arm9b 0204F4E0 SPL_Calc
+arm9b 0204F614 SPL_LoadTexPlttByVRAMManager
+arm9b 0204F628 SPL_LoadTexByVRAMManager
+arm9b 0204F63C SPL_LoadTexPlttByCallbackFunction
+arm9b 0204F6EC SPL_LoadTexByCallbackFunction
+arm9b 0204F7B4 SPL_Load
+arm9b 0204FB24 SPL_Init
+arm9b 0204FCB0 SPLi_AllocPlttVram
+arm9b 0204FCE4 SPLi_AllocTexVram
+arm9b 0204FD18 SPLi_EmitFrom
+arm9b 0204FD34 SPLi_DrawEmitter
+arm9b 0204FDA4 SPLi_DrawChildren
+arm9b 0204FE80 SPLi_DrawParticles
+arm9b 0204FF64 SPLi_CalcEmitter
+arm9b 020507B4 SPLi_InitEmitter
+arm9b 02050AA0 SPLi_KeepTexture
+arm9b 02050AA4 SPLi_SetTexture
+arm9b 02050B8C SPLi_DrawChildDirectionalPolygon
+arm9b 0205103C SPLi_DrawDirectionalPolygon
+arm9b 020514E8 SPLi_DrawChildPolygon
+arm9b 02051870 SPLi_DrawPolygon
+arm9b 02051BF8 SPLi_DrawChildDirectionalBillboard
+arm9b 02052340 SPLi_DrawDirectionalBillboard
+arm9b 02052A8C SPLi_DrawChildBillboard
+arm9b 02052F04 SPLi_DrawBillboard
+arm9b 0205339C SPLi_RotateY
+arm9b 020533DC SPLi_RotateDiagonal
+arm9b 02053484 SPLi_RotateRandom
+arm9b 02053540 SPLi_DrawPlaneXZ
+arm9b 020535F8 SPLi_DrawPlaneXY
+arm9b 020536B0 SPLi_EmitChildren
+arm9b 020539C4 SPLi_EmitParticles
+arm9b 02054A64 SPLi_RotateAroundY
+arm9b 02054B38 SPLi_ToEmitterAxes
+arm9b 02054C94 SPLi_SetEmitterAxes
+arm9b 02054F18 SPLi_AnimateChildAlpha
+arm9b 02054F6C SPLi_AnimateChildScale
+arm9b 02054FB4 SPLi_AnimateTexture
+arm9b 0205500C SPLi_AnimateAlpha
+arm9b 020550E4 SPLi_AnimateColor
+arm9b 02055298 SPLi_AnimateScale
+arm9b 0205531C SPLi_Converge
+arm9b 020553AC SPLi_Collide
+arm9b 020554C8 SPLi_Spin
+arm9b 0205559C SPLi_Attract
+arm9b 0205561C SPLi_ApplyRandomForce
+arm9b 020556DC SPLi_ApplyGravity
+arm9b 02055710 SPLi_Remove
+arm9b 02055790 SPLi_PopFront
+arm9b 020557DC SPLi_PushFront
+arm9b 0205582C SPLi_RandomDirectionXY
+arm9b 02055884 SPLi_RandomDirection
+arm9b 02085324 SPLi_PlaneFuncs
+arm9b 0208532C SPLi_RotationFuncs
+- 0208FE88 SPLi_RandomSeed
+main 02037450 _ZN3SND18mbSoundArchiveFileE        # an archive ("SDAT") that only initializeMB() uses
+main 02012768 _ZN4Game11resetTimersEv                   # sets sceneTimer and actorTimer to 0
+main 0203BCC8 buildTimePath

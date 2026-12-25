@@ -1,0 +1,294 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+- 0208FB18 _ZN4Game14executeProcessE                     # the lists of ProcessManager::updateProcessLists
+- 0208FB28 _ZN4Game13deleteProcessE
+- 0208FB38 _ZN4Game13renderProcessE
+- 0208FB48 _ZN4Game13createProcessE
+- 0208FB58 _ZN4Game17idLookupProcessesE
+arm9b 0208027C _ZN4Game16processListNamesE
+- 02085AD4 _ZN4Game8controlsE                                 # the button layout: a copy of the options'
+ov000 020CA84C _ZN5Stage13actorHideFlagE                      # like actorFreezeFlag, for preRender
+- 02085A04 _ZN4Game14checkpointNodeE                         # of the world map: compared with MainSave::currentWorldmapNode by getStageCheckpoint
+- 02085A30 _ZN4Game15checkpointWorldE                        # the reference's Fader::activeFadeMasks is 02085A28
+- 02085AB8 _ZN4Game19progressBarPositionE                    # ov010 020F9D2C sets it, the checkpoint's backup keeps it
+- 02085A2C _ZN5Stage9starCoinsE                              # bits: collectStarCoin
+- 02085A34 _ZN5Stage19checkpointStarCoinsE                   # a copy that setStageCheckpoint makes
+- 02085A38 _ZN5Stage12newStarCoinsE                          # cleared after every frame of the stage
+- 02085A20 _ZN5Stage6statusE                                 # loadLevel sets 1, switchScene 2 when the map is next
+- 02085A3C _ZN5Stage10loadedAreaE                            # Stage::loadedAreaID less the stage's first area
+- 02085A94 _ZN5Stage12loadedAreaIDE
+- 02085A5C _ZN5Stage13levelStartingE                         # 1 from loadLevel to the end of the stage's start
+- 02085A4C _ZN5Stage5actIDE
+- 02085A68 _ZN4Game13backdropColorE                          # goes to color 0 of the background palette
+- 02085A90 _ZN3SND8Internal13musicOverrideE                  # the developers' menu (ov002): -1 none, -2 silence
+- 02085AB0 _ZN4Game17scrollingWrapLeftE
+- 02085AB4 _ZN4Game12localCameraXE                           # ov010 020CE42C copies the local player's Stage::cameraX
+- 02085ABC _ZN4Game5flagsE
+- 02085ACC _ZN4Game8mapFlagsE
+- 02085AC0 _ZN4Game10randomSeedE                             # loadLevel's last parameter; the stage seeds Game::random with it
+- 02085AC8 _ZN4Game10secretExitE                             # bit 28 of the goal's settings; the map (ov008) opens the other path
+- 02085AF0 _ZN4Game12backupParamsE
+- 02085998 _ZN4Game17vblankInitializedE
+- 0208599C _ZN4Game15waitingForFrameE
+- 020859A0 _ZN4Game11vblankCountE
+- 020859A8 _ZN4Game10frameQueueE                             # threads that sleep until the next frame
+- 020859B0 _ZN4Game11vblankQueueE
+main 0203996C _ZN4Game15vblanksPerFrameE
+main 02039970 _ZN4Game13wrapFunctionsE
+- 0208B0F4 _ZN5Stage9areaMusicE
+- 0208B1A0 _ZN5Stage11viewObjectsE
+- 0208B220 _ZN5Stage16viewObjectCountsE
+- 0208B2A0 _ZN5Stage17viewObjectIndicesE
+main 0203C894 _ZN5Stage16groupStageCountsE
+main 0203C900 _ZN5Stage15stageAreaCountsE
+main 0203CC44 _ZN5Stage11areaFileIDsE
+main 0203C960 _ZN5Stage15areaTileFileIDsE
+main 02026AF8 _ZN5Stage18areaChallengeModesE
+main 02026BB4 _ZN5Stage18areaChallengeMarksE
+main 0203C83C _ZN5Stage15mapItemActorIDsE                    # by MainSave's items on the map: hammer bros and such only show up in the stage they wait at
+main 0202632C _ZN4Game15objectBankOrderE
+main 0202633C _ZN4Game16bossBankOverlaysE
+main 020263B4 _ZN4Game18objectBankOverlaysE
+- 0208B088 _ZN8Entrance24connectedPipeReversePathE
+ov000 020CBFC0 _ZN8Entrance13inPlaceChangeE
+ov000 020CBFC4 _ZN8Entrance16inPlaceChangeArgE
+ov000 020CA288 _ZN5Stage16spawningDisabledE
+ov000 020CA2D4 _ZN5Stage13redCoinCountsE                     # by ring: ov054 02154208
+ov000 020CA3CC _ZN5Stage10spawnFlagsE
+ov000 020CA64C _ZN5Stage13respawnTimersE
+ov000 020CA870 _ZN5Stage6pausedE
+ov000 020CA894 _ZN5Stage15closedEntrancesE
+ov000 020CA8B4 _ZN5Stage8timeLeftE
+ov000 020CA8D0 _ZN5Stage8requestsE                           # handled by the stage scene's update, 020A25AC
+ov000 020CADB4 _ZN5Stage10cameraZoomE                        # setZoom
+ov000 020CAE98 _ZN5Stage19foregroundScreenIDsE
+main 02005910 _ZN4Game9waitFrameEv
+main 02005924 _ZN4Game10waitVBlankEv
+main 02005938 _ZN4Game14setVBlankCountEl
+main 02005948 _ZN4Game18initMinigameVBlankEv                 # called by 02023544 with the minigames' interrupt handler
+main 020059A8 _ZN4Game16onMinigameVBlankEv
+main 02005A38 _ZN4Game14setTitleVBlankEv                     # its handler calls ov009
+main 02005A60 _ZN4Game14setStageVBlankEv
+main 02005A88 _ZN4Game16setDefaultVBlankEv
+main 02005AB0 _ZN4Game10initVBlankEv
+itcm 01FFD0B4 _ZN4Game13onTitleVBlankEv
+itcm 01FFD108 _ZN4Game13onStageVBlankEv
+itcm 01FFD158 _ZN4Game15onDefaultVBlankEv
+- 02094510 OSi_MainExArenaEnabled                            # OS_InitArenaEx sets the second arena up when it isn't 0
+- 020859DC _ZN11ErrorScreen4stepE
+- 020859E0 _ZN11ErrorScreen4keysE
+- 020859E4 _ZN11ErrorScreen14programCounterE
+- 020859E8 _ZN11ErrorScreen9subScreenE
+- 020859EC _ZN11ErrorScreen10mainScreenE
+- 020859F0 _ZN11ErrorScreen12stackPointerE
+- 020859F4 _ZN11ErrorScreen10assertFileE
+- 020859FC _ZN11ErrorScreen13assertMessageE
+- 02085A00 _ZN11ErrorScreen10assertLineE
+main 02026258 _ZN11ErrorScreen13registerNamesE
+main 02039218 _ZN11ErrorScreen4fontE
+main 02039838 _ZN11ErrorScreen8palettesE
+main 02005B10 _ZN11ErrorScreen4showEv                        # App::terminate ends here
+main 02005B34 _ZN11ErrorScreen6updateEv
+main 02005CDC _ZN11ErrorScreen10waitVBlankEv
+main 02005D04 _ZN11ErrorScreen5setupEv
+main 02005E68 _ZN11ErrorScreen5clearEv
+main 02005EA8 _ZN11ErrorScreen4fillEmPvm
+main 02005EB0 _ZN11ErrorScreen10printStateEv
+main 020061E4 _ZN11ErrorScreen10printStackEv
+main 0200626C _ZN11ErrorScreen11printMemoryEPtmm
+main 02006300 _ZN11ErrorScreen8isMemoryEmm
+main 02006370 _ZN11ErrorScreen6printfEPKNS_9TextStyleEPtPKcz
+main 020063AC _ZN11ErrorScreen5printEPKNS_9TextStyleEPtPKc
+main 020063C4 _ZN11ErrorScreen7vprintfEPttPKcSt9__va_list
+main 020063F8 _ZN11ErrorScreen5printEPttPKc
+main 02006438 _ZN11ErrorScreen9printCharEPttc
+main 0200ACE4 _ZN5Stage19isOutsideCameraWrapERK4Vec3RK6FxRecta # swapped in the reference: this one runs with STAGE_WRAP_AROUND
+main 0200ADF8 _ZN5Stage21isOutsideCameraNoWrapERK4Vec3RK6FxRecta
+main 0200B26C _ZN3MTX11getRotationERK7MtxFx43R7MtxFx33       # nine words, unused
+main 0200AE9C _ZN5Stage15isOutsideCameraERK4Vec3RK6FxRecta   # the player is a s8: callers cast to it
+main 0200B000 _ZN5Stage26isOutsidePlayerRangeNoWrapERK4Vec3RK6FxRectah
+main 0200B104 _ZN5Stage24isOutsidePlayerRangeWrapERK4Vec3RK6FxRectah
+main 020067DC _ZN4Game11setWrapTypeEm                        # table of three by the scene's wrap type
+main 020067F8 _ZN4Game21wrapPositionScrollingER4Vec3b
+main 02006848 _ZN4Game18wrapPositionStaticER4Vec3b
+main 02006864 _ZN4Game16wrapPositionNoneER4Vec3b
+main 02006868 _ZN4Game15collectStarCoinEl                    # returns how many of the three are found
+main 020068F0 _ZN4Game7setExitEm                             # bit 28 of the goal's settings
+main 02006B64 _ZN4Game15resetStageStateEv                    # called by loadLevel
+main 02006C7C _ZN4Game13resetMapFlagsEv
+main 02006CA4 _ZN4Game5resetEv
+main 02006CF4 _ZN4Game10initializeEv
+main 0200A784 _ZN5Input16setPlayerMappingEmm                 # the first one is Game::controls as it is, no bool
+main 020200D4 _ZN4Game23addMegaDestructionScoreEas           # callers cast Game::localPlayerID and s32 to s8 for these eight, not for the others
+main 02020114 _ZN4Game23getMegaDestructionScoreEa
+main 02020128 _ZN4Game23setMegaDestructionScoreEas
+main 0202013C _ZN4Game12getMegaTimerEa
+main 02020150 _ZN4Game12setMegaTimerEas
+main 02020164 _ZN4Game19setMiniShockedTimerEas
+main 02020178 _ZN4Game15getStarmanTimerEa
+main 0202018C _ZN4Game15setStarmanTimerEas
+main 020201C8 _ZN4Game16setPlayerPowerupEll                  # callers give an s8 or a u8 as it is
+main 0200696C _ZN4Game9loadLevelEtmhhhhhhhahhhhhhm           # the powerup is read as an s8
+main 0200E040 _ZN12SceneOverlay5setupEv                      # sets Base::loadOverlay and unloadOverlay by App::getBootTarget
+main 0200E0AC _ZN12SceneOverlay15unloadMinigamesEt
+main 0200E0F8 _ZN12SceneOverlay13loadMinigamesEt
+main 0200E198 _ZN12SceneOverlay6unloadEt
+main 0200E240 _ZN12SceneOverlay4loadEt
+main 0200E33C _ZN12SceneOverlay7untrackEl
+main 0200E360 _ZN12SceneOverlay5trackEl
+main 0200E388 _ZN12SceneOverlay3getEt
+main 0200E45C _ZN12SceneOverlay12getMinigamesEt
+main 0200E510 _ZN9SoftReset8Listener7onResetEv               # an empty virtual function that finish() calls
+main 0200E514 _ZN9SoftReset8ListenerD2Ev
+main 0200E524 _ZN9SoftReset8ListenerD0Ev
+main 0200E544 _ZN9SoftReset8ListenerD1Ev
+main 0200E554 _ZN9SoftReset8ListenerC2Ev
+main 0200E564 _ZN9SoftReset6updateEv                         # the minigames' loop calls it
+main 0200E61C _ZN9SoftReset6finishEv
+- 0203AB74 _ZTVN9SoftReset8ListenerE
+- 0203AB6C _ZN9SoftReset8disabledE                           # cleared when a scene has ended
+- 0203AB70 _ZN9SoftReset11waitReleaseE
+- 020887E0 _ZN9SoftReset9requestedE
+- 020887E4 _ZN9SoftReset8listenerE
+main 0201DF90 _ZN8Entrance21overrideSpawnPositionElll        # loadLevel gives its counter as it is
+main 0201E020 _ZN8Entrance13getSpawnMusicEl                  # callers give Game::localPlayerID as it is
+main 0201E094 _ZN8Entrance20getViewRightBoundaryEl           # the same with a u16
+main 0201E0EC _ZN8Entrance19getViewLeftBoundaryEl
+main 0201E134 _ZN8Entrance21getViewBottomBoundaryEl
+main 0201E18C _ZN8Entrance18getViewTopBoundaryEl
+main 0201E1D4 _ZN8Entrance16overrideEntranceEllh12EntranceType13EntranceFlagsh # the view is 0xFF for none, not -1
+main 0201E400 _ZN8Entrance11getEntranceEh                    # casts to s8 itself; the four callers here give a u8 as it is
+main 0201E460 _ZN8Entrance15getEntranceZoomEh
+main 0201E4A8 _ZN8Entrance20getEntranceSpawnTypeEh
+main 0201E64C _ZN8Entrance14accessEntranceEha                # the player is cast to s8, the entrance isn't
+main 0201EC88 _ZN5Stage18startChallengeModeEl
+main 0201ED0C _ZN5Stage16hasChallengeMarkEl
+main 0201ED38 _ZN5Stage20getAreaChallengeModeEl
+main 0201ED50 _ZN5Stage13loadAreaTilesElPv                   # /course/*_bgdat.bin
+main 0201F220 _ZN5Stage13getForegroundEl
+main 0201F280 _ZN5Stage10getTilesetEl
+main 0201F2E0 _ZN5Stage13getBackgroundEl
+main 0201F340 _ZN5Stage13getCameraInfoEl
+main 0201F3A4 _ZN5Stage19loadObjectResourcesEv               # runs the third word of each ActorProfile
+main 0201F468 _ZN5Stage11splitAreaIDElPlS0_S0_
+main 0201F518 _ZN5Stage18getStartEntranceIDEl
+main 0201F590 _ZN5Stage12getAreaCountEll
+main 0201F5B0 _ZN5Stage15getStagesBeforeEl
+main 0201F5E8 _ZN5Stage14getGroupLetterEl
+main 0201F5FC _ZN5Stage13getStageCountEl
+main 0201F60C _ZN5Stage10unloadAreaEl
+main 0201F624 _ZN5Stage8loadAreaElb
+main 0201FB30 _ZN5Stage12loadAreaFileEl
+main 0201FBFC _ZN5Stage12prepareStageEl
+main 0208B320 _ZN15StageController4heldE                     # read by preUpdate, never set
+main 02026C70 _ZN4Game15playerObjectIDsE                     # by character, for spawnPlayer
+main 0203CF28 _ZTV15StageController                          # the class uses the address after the two words before the functions
+main 0208B494 _ZN9QuadStrip8verticesE
+main 0208B498 _ZN9QuadStrip9texCoordsE
+main 0208B49C _ZN9QuadStrip13texImageParamE
+main 0208B4A0 _ZN9QuadStrip11vertexCountE
+main 0208B4A4 _ZN9QuadStrip11texPlttBaseE
+main 0208B4B4 _ZN9QuadStrip5scaleE                           # its x at 0208B4B8
+main 020211F0 _ZN9QuadStrip4drawEv
+main 02021338 _ZN9QuadStrip4drawERK4Vec3
+main 0208B4C4 _ZN5Touch14localConsoleIDE
+main 0208B4C8 _ZN5Touch8consolesE
+main 0208B4D8 _ZN5Touch7sourcesE
+main 0208B4E8 _ZN5Touch7playerXE
+main 0208B4EC _ZN5Touch13playerChangedE
+main 0208B4F0 _ZN5Touch10playerDownE
+main 0208B4F4 _ZN5Touch7playerYE
+main 02021514 _ZN5Touch22getFirstConsolePressedEPm
+main 02021580 _ZN5Touch19getFirstConsoleDownEPm
+main 020215BC _ZN5Touch10setConsoleElhhh
+main 020215FC _ZN5Touch10setConsoleEl6TPData
+main 02021654 _ZN5Touch6updateEv
+main 0202176C _ZN5Touch10initializeEv
+main 020217A0 _ZN5Touch8findAreaEPKNS_4AreaEmm
+main 02021808 _ZN5Touch13updatePlayersEv
+main 0202187C _ZN5Touch12resetPlayersEv
+ov000 020CA280 _ZN5Stage15bulletBillCountE                   # counted by BulletBill, compared with the launcher's limit
+ov000 020CA2B4 _ZN5Stage9flagpoleXE                          # set by the goal (ov012), read by ov066
+ov000 020C1FF0 _ZN5Stage8fogTableE
+ov000 0209C2F8 _ZN5Stage14respawnObjectsEh                   # called by Player::viewTransitState
+ov000 0209C350 _ZN5Stage12setupObjectsEv                     # called when a stage's scene starts
+main 0200387C _ZN16LoadingAnimation10drawPlayerEv            # the waiting screen of download play
+main 02003904 _ZN16LoadingAnimation10drawGoombaEv
+main 02003940 _ZN16LoadingAnimation19updateGoombaLeavingEv
+main 020039C8 _ZN16LoadingAnimation18startGoombaLeavingEv
+main 020039EC _ZN16LoadingAnimation15updateShrinkingEv
+main 02003A80 _ZN16LoadingAnimation14startShrinkingEv
+main 02003B14 _ZN16LoadingAnimation12updateGoombaEv
+main 02003B54 _ZN16LoadingAnimation11startGoombaEv
+main 02003BA0 _ZN16LoadingAnimation12drawMushroomEv
+main 02003BF8 _ZN16LoadingAnimation13updateGrowingEv
+main 02003CC8 _ZN16LoadingAnimation12startGrowingEv
+main 02003D3C _ZN16LoadingAnimation14updateMushroomEv
+main 02003D74 _ZN16LoadingAnimation13startMushroomEv
+main 02003E20 _ZN16LoadingAnimation4drawEv
+main 02003ED8 _ZN16LoadingAnimation6updateEv
+main 02003F3C _ZN16LoadingAnimation6createEv
+main 0203970C _ZN15LoadingPictures8mushroomE
+main 02039714 _ZN15LoadingPictures6goombaE
+main 0203971C _ZN15LoadingPictures11smallPlayerE
+main 02039724 _ZN15LoadingPictures13goombaFlippedE
+main 0203972C _ZN15LoadingPictures9bigPlayerE
+main 0203973C _ZN15LoadingPictures5peachE
+main 0203974C _ZN15LoadingPictures10animationsE
+main 0203975C _ZN15LoadingPictures4textE
+main 02039774 _ZN15LoadingPictures12goombaFramesE
+main 0203978C _ZN15LoadingPictures8picturesE
+main 020397A8 _ZN15LoadingPictures12playerFramesE
+main 02085880 _ZN16LoadingAnimation13backdropColorE
+main 0208AE54 vsCharacters                                   # character of each console in Mario vs. Luigi
+main 020031F0 _ZN14MultiBootSceneD1Ev                        # also D2
+main 0200321C _ZN14MultiBootSceneD0Ev
+main 02003250 _ZN14MultiBootScene14receiveOptionsEl
+main 020032A4 _ZN14MultiBootScene9onDestroyEv
+main 020032AC _ZN14MultiBootScene8onRenderEv
+main 020032C8 _ZN14MultiBootScene8onUpdateEv
+main 020034C4 _ZN14MultiBootScene8onCreateEv
+main 02003580 _ZN14MultiBootScene12setupScreensEv
+main 0200379C _ZN14MultiBootScene17onOptionsReceivedEtPv
+main 020037B4 _ZN14MultiBootScene4loadEPv
+main 020037E4 _ZN14MultiBootScene9loadFilesEv
+main 02003844 _Z20createMultiBootScenev                      # scene 1; the minigames have their own
+main 02039678 _ZN14MultiBootScene7animateE
+main 0203967C multiBootSceneProfile
+main 02039684 _ZTV14MultiBootScene
+main 02020618 _ZN4Game9setPlayerEP6Playerl                   # the player first: the callers in ov000 and Player
+- 02085A08 _ZN4Game18megaMushroomExistsE   # set while there is one, in ov010 only
+- 02085A24 _ZN4Game15clearedAtStart1E   # only ever cleared
+- 02085A40 _ZN4Game15clearedAtStart2E   # only ever cleared
+- 02085A44 _ZN4Game15clearedAtStart3E   # only ever cleared
+- 02085A48 _ZN4Game15clearedAtStart4E   # only ever cleared
+- 02085AAC _ZN4Game15clearedAtStart5E   # only ever cleared
+- 02085A58 _ZN4Game15clearedByVSMenuE   # only ever cleared
+- 02085A64 _ZN4Game16clearedWithStageE   # only ever cleared
+- 02085ADC _ZN4Game21clearedWithStageArrayE   # only ever cleared
+- 02085AC9 _ZN4Game17clearedBySetExit1E   # only ever cleared
+- 02085ACA _ZN4Game17clearedBySetExit2E   # only ever cleared
+- 02085ACB _ZN4Game17clearedBySetExit3E   # only ever cleared
+main 02006918 _ZN4Game15clearStageArrayEv
+main 0200E508 _ZN12SceneOverlay10onGameInitEv                # empty: App::gameInit calls it after Game::initialize
+main 0200E50C _ZN12SceneOverlay12onInitializeEv              # empty: Game::initialize calls it
+main 02012744 _ZN9BuildTime4loadEv
+main 02012764 _ZN9BuildTime9onStartupEv                      # empty: the last thing App::commonStartup calls
+- 02088BB4 _ZN9BuildTime4textE
+- 0208AE58 _ZN7VSStage11filesLoadedE                         # set after loadFiles(), cleared after unloadFiles()
+main 02013164 _ZN5Scene10onGameInitEv                        # empty: gameInit calls it when all else is ready
+ov000 020CA878 _ZN5Stage20openedWithAllObjectsE
+ov000 020CA87C _ZN5Stage18clearedAtAreaOpen1E                # only ever cleared
+ov000 020CA888 _ZN5Stage18clearedAtAreaOpen2E
+ov000 020CA2A8 _ZN5Stage18clearedWithObjectsE                # only ever cleared, by setupObjects()
+ov000 020CA2FC _ZN5Stage23clearedWithObjectsArrayE
+ov000 020CA2B0 _ZN5Stage15muteGroundPoundE                   # only ever cleared; the player looks at it before the sound
+ov000 020A2EEC _ZN10StageScene11onCloseAreaEv                # empty: both kinds of stages call it first when an area goes
+ov000 020A76E8 _ZN12CollisionMgr10onOpenAreaEv               # empty: both call it once the objects are there
+ov000 0209DA00 _ZN5Stage21clearBattleStarPointsEv            # only calls resetBattleStarPoints()
+ov053 0215CC60 _ZN7VSStage14getArchiveHeapEv
+ov053 0215CC70 _ZN7VSStage18destroyArchiveHeapEv
+ov053 0215CC9C _ZN7VSStage17createArchiveHeapEv
+ov000 020CAA28 _ZN7VSStage11archiveHeapE
+ov055 021726C0 _ZN4Game17setupBossFileDestEv                # BossBankOverlay::init
+ov055 02172700 _ZN4Game12bossFileDestE
+ov053 0215CCE0 _ZN7VSStage13archiveMemoryE

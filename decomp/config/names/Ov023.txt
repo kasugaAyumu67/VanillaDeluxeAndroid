@@ -1,0 +1,41 @@
+# Pokey (its other names are in config/symbols.txt) and Fire Snake
+ov023 0213BF00 _ZN5PokeyD1Ev  # symbols.txt has a wrong length
+ov023 0213BFD8 _ZN5PokeyD0Ev
+ov023 0213D53C _ZN5Pokey9mainStateEPv  # the state functions take an argument, as the Goomba's
+ov023 0213D9B0 _ZN5Pokey11updateStateEPv
+ov023 0213DA18 _ZN5Pokey11switchStateEMS_FbPvES0_
+ov023 0213DBDC _ZN5Pokey9constructEv
+ov023 0213DCBC _ZN9FireSnakeD1Ev  # files f_snake and f_body
+ov023 0213DDB0 _ZN9FireSnakeD0Ev
+ov023 0213DEAC _ZN9FireSnake10defeatMegaElll
+ov023 0213DED8 _ZN9FireSnake6defeatElllh
+ov023 0213DF14 _ZN9FireSnake19onMegaWalkShockwaveEv
+ov023 0213DF18 _ZN9FireSnake9onDestroyEv
+ov023 0213DF30 _ZN9FireSnake8onRenderEv
+ov023 0213DFB8 _ZN9FireSnake10updateMainEv
+ov023 0213E028 _ZN9FireSnake8onCreateEv
+ov023 0213E0FC _ZN9FireSnake13defeatedStateEPv
+ov023 0213E180 _ZN9FireSnake9waitStateEPv
+ov023 0213E1EC _ZN9FireSnake9jumpStateEPv
+ov023 0213E2E0 _ZN9FireSnake12turnToPlayerEv
+ov023 0213E37C _ZN9FireSnake10renderTailEv
+ov023 0213E484 _ZN9FireSnake10removeTailEv
+ov023 0213E490 _ZN9FireSnake19clearTailCollisionsEv
+ov023 0213E4C4 _ZN9FireSnake10updateTailEv
+ov023 0213E58C _ZN9FireSnake10unlinkTailEv
+ov023 0213E5C0 _ZN9FireSnake10createTailEv
+ov023 0213E648 _ZN9FireSnake9fillTrailEv
+ov023 0213E680 _ZN9FireSnake11updateStateEPv
+ov023 0213E6BC _ZN9FireSnake11switchStateEMS_FbPvES0_
+ov023 0213E7A0 _ZN9FireSnake18onPrepareResourcesEv
+ov023 0213E8B8 _ZN9FireSnake13loadResourcesEv
+ov023 0213E90C _ZN9FireSnake9constructEv
+ov023 0213E9F4 _ZN9FireSnake14constructOtherEv
+ov023 0213EB80 _ZN9FireSnake15jumpVelocitiesXE
+ov023 0213EB84 _ZN9FireSnake15jumpVelocitiesYE
+ov023 0213EB8C _ZN9FireSnake12bottomSensorE
+ov023 0213EB98 _ZN9FireSnake12tailAcConfigE
+ov023 0213EBB4 _ZN9FireSnake8acConfigE
+ov023 0213ED38 _ZN9FireSnake7profileE
+ov023 0213ED44 _ZN9FireSnake12otherProfileE
+ov023 0213ED50 _ZTV9FireSnake

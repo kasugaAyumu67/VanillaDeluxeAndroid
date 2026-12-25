@@ -1,0 +1,60 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov097 021861E4 _ZN14SwellingGround9constructEv
+ov097 021887F0 _ZN14SwellingGround7bottomsE
+ov097 02188BE0 _ZN14SwellingGround6statesE  # the reference's has no end
+ov097 02188C00 _ZN14SwellingGround9texCoordsE
+ov097 02188C70 _ZN14SwellingGround8verticesE
+ov097 0218629C _ZN9FloorBump5startEla  # object 0xBC and its parts have no names in the reference; the files are I_m_yuka*, a floor
+ov097 02186308 _ZN9FloorBump6updateEv
+ov097 0218633C _ZN9FloorBump6createEl
+ov097 02186354 _ZN9FloorBump9beginMoveEv
+ov097 02186378 _ZN9FloorBump9beginIdleEv
+ov097 0218639C _ZN9FloorBump9moveStateEv
+ov097 021863D4 _ZN9FloorBump9idleStateEv
+ov097 021863D8 _ZN17BumpFloorRenderer6renderERK4Vec3PKsllb
+ov097 02186B70 _ZN17BumpFloorRenderer6createEv
+ov097 02186BBC _ZN17BumpFloorRenderer15prepareTexturesEv
+ov097 02186C0C _ZN17BumpFloorRenderer12loadTexturesEv
+ov097 02186C40 _ZN9BumpFloorD2Ev
+ov097 02186CC0 _ZN9BumpFloorD0Ev
+ov097 02186D48 _ZN9BumpFloor9onDestroyEv
+ov097 02186D64 _ZN9BumpFloor8onRenderEv
+ov097 02186ECC _ZN9BumpFloor13updateHeightsEv
+ov097 021870DC _ZN9BumpFloor10updateMainEv
+ov097 021871A8 _ZN9BumpFloor8onCreateEv
+ov097 021872D0 _ZN9BumpFloor11checkActorsEv
+ov097 02187598 _ZN9BumpFloor18onPrepareResourcesEv
+ov097 021875A8 _ZN9BumpFloor13loadResourcesEv
+ov097 021875C0 _ZN9BumpFloor9constructEv
+ov097 021886D0 _ZN17BumpFloorRenderer12textureFilesE
+ov097 021886D8 _ZN9BumpFloor16defaultTopSensorE
+ov097 02188970 _ZN9BumpFloor7profileE
+ov097 0218897C _ZTV9BumpFloor
+ov097 02187620 _ZN12PoleRenderer6renderERK4Vec3t  # object 0xB8 and its part have no names in the reference; a pole (W_bou) with a Pendulum
+ov097 0218775C _ZN12PoleRenderer6createEl
+ov097 02187774 _ZN12PoleRenderer13setupTexturesEv
+ov097 021877B4 _ZN12PoleRenderer9setLengthEl
+ov097 021877E0 _ZN12PoleRenderer14prepareTextureEv
+ov097 02187810 _ZN12PoleRenderer11loadTextureEv
+ov097 02187828 _ZN12SwingingPoleD2Ev
+ov097 02187910 _ZN12SwingingPoleD0Ev
+ov097 02187A00 _ZN12SwingingPole9onDestroyEv
+ov097 02187A24 _ZN12SwingingPole8onRenderEv
+ov097 02187B38 _ZN12SwingingPole10updateMainEv
+ov097 02187C74 _ZN12SwingingPole8onCreateEv
+ov097 02187EF4 _ZN12SwingingPole9mainStateEv
+ov097 021880E4 _ZN12SwingingPole15updateAmplitudeEll
+ov097 021881CC _ZN12SwingingPole11updateAngleEv
+ov097 021881FC _ZN12SwingingPole13getHolderKeysERlS0_S0_
+ov097 02188294 _ZN12SwingingPole11updateStateEv
+ov097 021882D0 _ZN12SwingingPole11switchStateEMS_FbvE
+ov097 021883B4 _ZN12SwingingPole16setModelCallbackEPFvP9NNSG3dRS_E
+ov097 021883DC _ZN12SwingingPole13modelCallbackEP9NNSG3dRS_  # not object 0xC5, which only ov096 has
+ov097 02188460 _ZN12SwingingPole13setModelOwnerEPv
+ov097 02188468 _ZN12SwingingPole18onPrepareResourcesEv
+ov097 021884B0 _ZN12SwingingPole13loadResourcesEv
+ov097 021884D8 _ZN12SwingingPole9constructEv
+ov097 021886E4 _ZN12SwingingPole15lineWheelSpeedsE
+ov097 021886E8 _ZN12SwingingPole10lineSpeedsE
+ov097 02188A98 _ZN12SwingingPole7profileE
+ov097 02188AA4 _ZTV12SwingingPole

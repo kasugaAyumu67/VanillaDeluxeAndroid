@@ -1,0 +1,111 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov118 0218C7C0 _ZN10HiddenDoorD1Ev  # object 0x107: its pictures are I_kakushitobira ("hidden door"), it comes and goes with an event; its table
+ov118 0218C81C _ZN10HiddenDoorD0Ev
+ov118 0218C880 _ZN10HiddenDoor9onDestroyEv
+ov118 0218C888 _ZN10HiddenDoor18onCleanupResourcesEv
+ov118 0218C88C _ZN10HiddenDoor13loadResourcesEv
+ov118 0218C8A8 _ZN10HiddenDoor8onRenderEv
+ov118 0218C930 _ZN10HiddenDoor11updateEventEv
+ov118 0218C9F8 _ZN10HiddenDoor10updateMainEv
+ov118 0218CA24 _ZN10HiddenDoor8onCreateEv
+ov118 0218CAE4 _ZN10HiddenDoor5enterEv
+ov118 0218CB3C _ZN10HiddenDoor14disappearStateEPv  # the states: what they do
+ov118 0218CBD0 _ZN10HiddenDoor11appearStateEPv
+ov118 0218CC64 _ZN10HiddenDoor9idleStateEPv
+ov118 0218CC80 _ZN10HiddenDoor11updateStateEPv
+ov118 0218CCE0 _ZN10HiddenDoor11switchStateEMS_FbPvES0_
+ov118 0218CDB4 _ZN10HiddenDoor14activeCallbackER14ActiveColliderS1_  # in its acConfig
+ov118 0218CF00 _ZN10HiddenDoor9constructEv
+ov054 0216F710 _ZN10HiddenDoor7pictureE  # onRender() draws it
+ov118 0218FA70 _ZN10HiddenDoor8acConfigE
+ov118 0218FC30 _ZN10HiddenDoor7profileE
+ov118 0218FC3C _ZTV10HiddenDoor
+ov118 0218CF2C _ZN10SavageLiftD1Ev  # object 0xD7: its model is savage_lift; its table
+ov118 0218CFB8 _ZN10SavageLiftD0Ev
+ov118 0218D04C _ZN10SavageLift9onDestroyEv
+ov118 0218D070 _ZN10SavageLift8onRenderEv
+ov118 0218D140 _ZN10SavageLift18clearPlatformFlagsEm
+ov118 0218D158 _ZN10SavageLift16setPlatformFlagsEm
+ov118 0218D16C _ZN10SavageLift16setPlatformAngleEs
+ov118 0218D178 _ZN10SavageLift12initPlatformEv
+ov118 0218D208 _ZN10SavageLift8onCreateEv
+ov118 0218D2B4 _ZN10SavageLift18onPrepareResourcesEv
+ov118 0218D2EC _ZN10SavageLift13loadResourcesEv
+ov118 0218D310 _ZN10SavageLift11updateStateEv
+ov118 0218D370 _ZN10SavageLift10updateMainEv
+ov118 0218D3B0 _ZN10SavageLift9stayStateEl  # the states: what they do
+ov118 0218D400 _ZN10SavageLift10pauseStateEl
+ov118 0218D470 _ZN10SavageLift10swingStateEl
+ov118 0218D61C _ZN10SavageLift9moveStateEl
+ov118 0218D70C _ZN10SavageLift10brakeStateEl
+ov118 0218D950 _ZN10SavageLift8dipStateEl
+ov118 0218D9F8 _ZN10SavageLift18waitForPlayerStateEl
+ov118 0218DA5C _ZN10SavageLift12isPlayerOnItEv
+ov118 0218DAB0 _ZN10SavageLift11switchStateEMS_FblEl
+ov118 0218DBC8 _ZN10SavageLift8nextStepEv
+ov118 0218DCE0 _ZN10SavageLift9constructEv
+ov118 0218FA8C _ZN10SavageLift6scriptE  # nextStep() goes through it
+ov118 0218FD88 _ZN10SavageLift7profileE
+ov118 0218FD94 _ZTV10SavageLift
+ov118 02190160 _ZGVZN10SavageLift8nextStepEvE14stateFunctions
+ov118 02190164 _ZZN10SavageLift8nextStepEvE14stateFunctions
+ov118 0218DD28 _ZN9TurntableD1Ev  # object 0xD2: its model is W_turntable, and it calls the player's turntable transition; its table
+ov118 0218DDF4 _ZN9TurntableD0Ev
+ov118 0218DEC8 _ZN9Turntable8onCreateEv
+ov118 0218E018 _ZN9Turntable8onRenderEv
+ov118 0218E108 _ZN9Turntable19updatePlatformPlaceEv
+ov118 0218E150 _ZN9Turntable16setModelCallbackEPFvP9NNSG3dRS_E
+ov118 0218E178 _ZN9Turntable13modelCallbackEP9NNSG3dRS_
+ov118 0218E25C _ZN9Turntable13setModelOwnerEPv
+ov118 0218E264 _ZN9Turntable13loadResourcesEv
+ov118 0218E288 _ZN9Turntable13getPlayerOnItEPl
+ov118 0218E374 _ZN9Turntable19getPerspectiveScaleEls
+ov118 0218E438 _ZN9Turntable11updateStateEv
+ov118 0218E518 _ZN9Turntable8setStateEl
+ov118 0218E544 _ZN9Turntable10updateBackEv
+ov118 0218E698 _ZN9Turntable9startBackEv
+ov118 0218E6A8 _ZN9Turntable10updateTurnEv
+ov118 0218EA2C _ZN9Turntable9startTurnEv
+ov118 0218EA78 _ZN9Turntable11updateFrontEv
+ov118 0218EB98 _ZN9Turntable10startFrontEv
+ov118 0218EBA4 _ZN9Turntable10updateMainEv
+ov118 0218EC60 _ZN9Turntable9onDestroyEv
+ov118 0218EC84 _ZN9Turntable18onPrepareResourcesEv
+ov118 0218ECBC _ZN9Turntable9constructEv
+ov118 0218FAFC _ZN9Turntable10turnSpeedsE
+ov118 0218FB00 _ZN9Turntable14platformOffsetE
+ov118 0218FEA8 _ZN9Turntable11startAnglesE
+ov118 0218FEEC _ZN9Turntable7profileE
+ov118 0218FEF8 _ZTV9Turntable
+ov118 0219019C _ZN9Turntable15updateFunctionsE  # the start function fills these two
+ov118 021901BC _ZN9Turntable14startFunctionsE
+ov118 0218ED5C _ZN17SoftGroundPicture6renderERK4Vec3PK4Vec2S5_PS3_  # object 0xC7: ground that gives way under a ground pound; it has no files that would name it
+ov118 0218EEEC _ZN17SoftGroundPicture9setBottomEl
+ov118 0218EEF8 _ZN10SoftGroundD1Ev
+ov118 0218EFC4 _ZN10SoftGroundD0Ev
+ov118 0218F098 _ZN16SoftGroundColumnD1Ev
+ov118 0218F0AC _ZN14SoftGroundHoleD1Ev
+ov118 0218F0BC _ZN10SoftGround9onDestroyEv
+ov118 0218F0E4 _ZN10SoftGround8onRenderEv
+ov118 0218F134 _ZN10SoftGround10updateMainEv
+ov118 0218F188 _ZN10SoftGround8onCreateEv
+ov118 0218F220 _ZN10SoftGround9setPointsEv
+ov118 0218F258 _ZN10SoftGround10applyHolesEv
+ov118 0218F3B8 _ZN10SoftGround11updateHolesEv
+ov118 0218F404 _ZN10SoftGround9initHolesEv
+ov118 0218F438 _ZN10SoftGround10initPointsEv
+ov118 0218F498 _ZN10SoftGround13updatePlayersEv
+ov118 0218F57C _ZN10SoftGround11riseColumnsEv
+ov118 0218F6A8 _ZN10SoftGround13unlinkColumnsEv
+ov118 0218F6D8 _ZN10SoftGround13updateColumnsEv
+ov118 0218F708 _ZN10SoftGround11initColumnsEl
+ov118 0218F7A0 _ZN10SoftGround9constructEv
+ov118 0218F870 _ZN14SoftGroundHoleC1Ev
+ov118 0218F880 _ZN16SoftGroundColumnC1Ev
+ov118 0218F894 _ZNK14SoftGroundHole8getPlaceER4Vec2
+ov118 0218F8F4 _ZN14SoftGroundHole5startERK4Vec2ml
+ov118 0218F9D4 _ZN14SoftGroundHole4initEl
+ov118 0218FA0C _ZN14SoftGroundHole8digStateEv
+ov118 0218FA6C _ZN14SoftGroundHole9idleStateEv
+ov118 02190034 _ZN10SoftGround7profileE
+ov118 02190040 _ZTV10SoftGround

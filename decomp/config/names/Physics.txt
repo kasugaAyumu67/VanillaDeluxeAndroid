@@ -1,0 +1,58 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+main 0200B288 _Z6rotateRK4Vec2s                                 # x * cos - y * sin, x * sin + y * cos
+main 0200B2AC _Z6rotatells
+ov000 020C6F08 _ZTV14ActiveCollider                           # what the constructor sets
+- 020CA8B8 _ZN5Stage14anonymousActorE                           # the owner ActiveCollider::processAnonymous and PlatformMgr::init give
+ov000 020AB918 _ZN8Collider8isInsideEllh                      # goes through the linked ones, by their box
+ov000 0209A070 _ZN4Pipe10spawnPieceEllthhha                    # makes the object of a piece that broke off, with everything in its settings
+ov000 020A4970 _ZN4Pipe7restoreEllhll                          # that object calls it where it stops: tiles again
+ov000 020A4AA4 _ZN4Pipe8Restorer17endHorizontalMiniEv          # the next twelve: which tiles they change
+ov000 020A4B50 _ZN4Pipe8Restorer18fillHorizontalMiniEv
+ov000 020A4C54 _ZN4Pipe8Restorer19beginHorizontalMiniEv
+ov000 020A4E3C _ZN4Pipe8Restorer15endVerticalMiniEv
+ov000 020A4EE8 _ZN4Pipe8Restorer16fillVerticalMiniEv
+ov000 020A4F7C _ZN4Pipe8Restorer17beginVerticalMiniEv
+ov000 020A5130 _ZN4Pipe8Restorer13endHorizontalEv
+ov000 020A521C _ZN4Pipe8Restorer14fillHorizontalEv
+ov000 020A53B4 _ZN4Pipe8Restorer15beginHorizontalEv
+ov000 020A5610 _ZN4Pipe8Restorer11endVerticalEv
+ov000 020A56F8 _ZN4Pipe8Restorer12fillVerticalEv
+ov000 020A57DC _ZN4Pipe8Restorer13beginVerticalEv
+ov000 020A5AF8 _ZNK4Pipe8Restorer10getColoredEt                # adds what the same tile of another color is away
+ov000 020A5CBC _ZN4Pipe3Hit17hitHorizontalMiniEv               # the next four: which tiles they look at and take away
+ov000 020A5ED0 _ZN4Pipe3Hit15hitVerticalMiniEv
+ov000 020A62D0 _ZN4Pipe3Hit13hitHorizontalEv
+ov000 020A6568 _ZN4Pipe3Hit11hitVerticalEv
+ov000 020A6B24 _ZNK4Pipe3Hit14playBreakSoundEv
+ov000 020C7010 _ZN4Pipe20horizontalBeginTilesE                 # these by piece: pairs of tile numbers for changeTile()
+ov000 020C7020 _ZN4Pipe18verticalBeginTilesE
+ov000 020C7030 _ZN4Pipe24horizontalMiniBeginTilesE
+ov000 020C7040 _ZN4Pipe22verticalMiniBeginTilesE
+ov000 020C7068 _ZN4Pipe9tornTilesE                             # what is left standing next to a piece that broke off
+ov000 020C7080 _ZN4Pipe18horizontalEndTilesE
+ov000 020C70E0 _ZN4Pipe22horizontalMiniEndTilesE
+ov000 020C7100 _ZN4Pipe16verticalEndTilesE
+ov000 020C7134 _ZN4Pipe20verticalMiniEndTilesE
+ov000 020C7168 _ZN4Pipe10hitResultsE                           # what hit() returns for each piece
+ov000 020A489C _ZN12CollisionMgr15setPlayerUpdateEv            # remembers Game::actorTimer in lastPlayerUpdate
+ov000 020A6B7C _ZNK12CollisionMgr8canSlideEv                   # the player slides down a slope when it is true
+ov000 020A6BD0 _ZNK12CollisionMgr13canSlideSteepEv             # the same for steepness 1x1 only
+main 0201B518 _ZN17DeformingPlatform5func5Ev                    # its table has this address; the reference's is a constant
+main 0201C1E4 _ZN11PlatformMgr16getPlatformFlagsEm             # the flags of the platform it stood on, masked
+main 0201C204 _ZN11PlatformMgr11isNearLedgeEll                 # compares how far the platform goes on; walking enemies turn around
+main 0201C254 _ZN11PlatformMgr9checkFlatER8Platformmmlm        # these six stand in the table by platform type
+main 0201C39C _ZN11PlatformMgr16checkRoundInsideER8Platformmmlm
+main 0201C73C _ZN11PlatformMgr10checkRoundER8Platformmmlm
+main 0201CAD8 _ZN11PlatformMgr14checkDeformingER8Platformmmlm
+main 0201CD7C _ZN11PlatformMgr15checkByDistanceER8Platformmmlm
+main 0201D174 _ZN11PlatformMgr13checkByHeightER8Platformmmlm
+main 0201D49C _ZN11PlatformMgr9checkWrapER8Platformmmm         # tries it a stage's width to both sides too
+main 0201D624 _ZN11PlatformMgr5checkER8Platformmmm
+main 0201D6F4 _ZN11PlatformMgr8setAngleEsm
+main 0201D708 _ZN11PlatformMgr13initFunctionsEm                # copies the entry for the wrap type
+main 0201D7A0 _ZN11PlatformMgr13updateCurrentEmmm              # update() for the one platform it stands on
+- 0208AE8C _ZN11PlatformMgr12lastPlatformE
+- 0208AE98 _ZN11PlatformMgr14highestSurfaceE                   # the round checks keep the highest y here; update() starts it at the lowest
+- 0208AE9C _ZN11PlatformMgr13checkFunctionE
+- 0208AEA4 _ZN11PlatformMgr14checkFunctionsE                   # filled by a static initializer, as the next
+- 0208AEBC _ZN11PlatformMgr13typeFunctionsE

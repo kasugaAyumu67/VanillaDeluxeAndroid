@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- The program's icon: a ? block over green hills under a blue sky. Drawn for it; tools/pc/icon.py makes icon.png and
+       icon.ico of it. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f78d8"/>
+      <stop offset="0.55" stop-color="#4fb0f2"/>
+      <stop offset="1" stop-color="#a9e2ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.43" r="0.42">
+      <stop offset="0" stop-color="#fff7c2" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#fff7c2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fdc4e"/>
+      <stop offset="1" stop-color="#3f9a2e"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5cc63a"/>
+      <stop offset="1" stop-color="#23761f"/>
+    </linearGradient>
+    <radialGradient id="gold" gradientUnits="userSpaceOnUse" cx="440" cy="330" r="400">
+      <stop offset="0" stop-color="#ffe97a"/>
+      <stop offset="0.45" stop-color="#ffc81e"/>
+      <stop offset="1" stop-color="#ee8a08"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <clipPath id="sq"><rect x="100" y="100" width="824" height="824" rx="185"/></clipPath>
+    <path id="mark" d="M 436 376 C 436 296, 588 296, 588 376 C 588 434, 512 428, 512 484"/>
+  </defs>
+  <g clip-path="url(#sq)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#sky)"/>
+    <circle cx="512" cy="440" r="360" fill="url(#glow)"/>
+    <g fill="#ffffff" stroke="#6f9fc8" stroke-width="10" stroke-linejoin="round">
+      <path d="M 722 262 C 722 226, 768 212, 788 234 C 802 200, 862 200, 872 236 C 910 228, 938 262, 918 290 L 732 290 C 710 288, 708 266, 722 262 Z"/>
+      <path d="M 152 372 C 152 344, 188 332, 204 350 C 216 322, 264 324, 272 354 C 300 348, 320 376, 304 396 L 164 396 C 144 394, 142 376, 152 372 Z" opacity="0.92"/>
+    </g>
+    <path d="M 60 760 C 190 650, 330 640, 450 720 C 560 620, 760 600, 980 720 L 980 980 L 60 980 Z" fill="url(#hillBack)" stroke="#14431c" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M 60 850 C 240 760, 420 770, 560 850 C 690 790, 850 780, 980 830 L 980 980 L 60 980 Z" fill="url(#hillFront)" stroke="#14431c" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M 150 812 C 230 780, 320 774, 400 790 M 640 822 C 720 802, 800 798, 880 812" fill="none" stroke="#c9f59a" stroke-width="9" stroke-linecap="round" opacity="0.7"/>
+    <!-- the block -->
+    <g transform="rotate(-6 512 432)">
+      <rect x="328" y="248" width="368" height="368" rx="52" fill="#04203a" opacity="0.45" filter="url(#soft)" transform="translate(12 26)"/>
+      <rect x="328" y="248" width="368" height="368" rx="52" fill="#5a2c04" stroke="#5a2c04" stroke-width="44" stroke-linejoin="round"/>
+      <rect x="328" y="248" width="368" height="368" rx="46" fill="url(#gold)"/>
+      <path d="M 328 548 L 696 548 L 696 570 A 46 46 0 0 1 650 616 L 374 616 A 46 46 0 0 1 328 570 Z" fill="#c96a04" opacity="0.55"/>
+      <path d="M 350 300 C 354 280, 368 270, 388 268 L 560 268" fill="none" stroke="#fffbe0" stroke-width="16" stroke-linecap="round" opacity="0.85"/>
+      <g fill="#7a3d06">
+        <circle cx="372" cy="296" r="15"/><circle cx="652" cy="296" r="15"/><circle cx="372" cy="572" r="15"/><circle cx="652" cy="572" r="15"/>
+      </g>
+      <g transform="translate(10 12)" fill="none" stroke="#7a3d06" stroke-width="62" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#mark"/><path d="M 512 573 L 512 574"/>
+      </g>
+      <g fill="none" stroke="#ffffff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+        <use href="#mark"/><path d="M 512 573 L 512 574"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,148 @@
+// ov129
+#include "Graphics/SpriteList.hpp"
+#include "Minigame/Games/VersusHideAndBooSeek.hpp"
+
+namespace Minigame {
+
+static GXOamAttr wallBoo0[] = {
+    SPRITE(-40, -8, SPRITE_16X16 | SPRITE_FLIP_H, 12, 7),
+    SPRITE(24, -8, SPRITE_16X16, 12, 7),
+    SPRITE(0, -32, SPRITE_32X64 | SPRITE_FLIP_H, 8, 7),
+    LAST_SPRITE(-32, -32, SPRITE_32X64, 8, 7)
+};
+
+static GXOamAttr wallBoo1[] = {
+    SPRITE(-40, -8, SPRITE_16X16 | SPRITE_FLIP_H, 76, 7),
+    SPRITE(24, -8, SPRITE_16X16, 76, 7),
+    SPRITE(0, -32, SPRITE_32X64 | SPRITE_FLIP_H, 8, 7),
+    LAST_SPRITE(-32, -32, SPRITE_32X64, 8, 7)
+};
+
+static GXOamAttr wallBoo2[] = {
+    SPRITE(-40, -8, SPRITE_16X16 | SPRITE_FLIP_H, 140, 7),
+    SPRITE(24, -8, SPRITE_16X16, 140, 7),
+    SPRITE(0, -32, SPRITE_32X64 | SPRITE_FLIP_H, 8, 7),
+    LAST_SPRITE(-32, -32, SPRITE_32X64, 8, 7)
+};
+
+static GXOamAttr wallBoo3[] = {
+    SPRITE(-40, -8, SPRITE_16X16 | SPRITE_FLIP_H, 204, 7),
+    SPRITE(24, -8, SPRITE_16X16, 204, 7),
+    SPRITE(0, -32, SPRITE_32X64 | SPRITE_FLIP_H, 8, 7),
+    LAST_SPRITE(-32, -32, SPRITE_32X64, 8, 7)
+};
+
+static GXOamAttr wallBoo4[] = {
+    SPRITE(-40, -8, SPRITE_16X16 | SPRITE_FLIP_H, 14, 7),
+    SPRITE(24, -8, SPRITE_16X16, 14, 7),
+    SPRITE(0, -32, SPRITE_32X64 | SPRITE_FLIP_H, 8, 7),
+    LAST_SPRITE(-32, -32, SPRITE_32X64, 8, 7)
+};
+
+GXOamAttr* VersusHideAndBooSeek::wallBooPictures[5] = {
+    wallBoo0, wallBoo1, wallBoo2, wallBoo3, wallBoo4
+};
+
+static GXOamAttr lampSprites[] = {
+    SPRITE(-64, 0, SPRITE_64X64 | SPRITE_WINDOW | SPRITE_FLIP_V, 0, 7),
+    SPRITE(0, 0, SPRITE_64X64 | SPRITE_WINDOW | SPRITE_FLIP_H | SPRITE_FLIP_V, 0, 7),
+    SPRITE(0, -64, SPRITE_64X64 | SPRITE_WINDOW | SPRITE_FLIP_H, 0, 7),
+    LAST_SPRITE(-64, -64, SPRITE_64X64 | SPRITE_WINDOW, 0, 7)
+};
+
+GXOamAttr* VersusHideAndBooSeek::lampPicture = lampSprites;
+
+static GXOamAttr foundBoo0[] = {
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(6, -4, SPRITE_8X8, 371, 0),
+    LAST_SPRITE(-13, -5, SPRITE_8X8, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo1[] = {
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(7, -3, SPRITE_8X8, 403, 0),
+    LAST_SPRITE(-13, -4, SPRITE_8X8, 402 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo2[] = {
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(6, -4, SPRITE_8X8 | SPRITE_FLIP_V, 371, 0),
+    LAST_SPRITE(-13, -2, SPRITE_8X8 | SPRITE_FLIP_V, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo3[] = {
+    SPRITE(-7, 1, SPRITE_8X8, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(6, -4, SPRITE_8X8, 371, 0),
+    LAST_SPRITE(-13, -5, SPRITE_8X8, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo4[] = {
+    SPRITE(-7, 1, SPRITE_8X8, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(7, -3, SPRITE_8X8, 403, 0),
+    LAST_SPRITE(-13, -4, SPRITE_8X8, 402 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo5[] = {
+    SPRITE(-7, 1, SPRITE_8X8, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(6, -4, SPRITE_8X8 | SPRITE_FLIP_V, 371, 0),
+    LAST_SPRITE(-13, -2, SPRITE_8X8 | SPRITE_FLIP_V, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo6[] = {
+    SPRITE(-6, -8, SPRITE_16X16 | SPRITE_FLIP_H, 334, 0),
+    LAST_SPRITE(-14, -8, SPRITE_8X16 | SPRITE_FLIP_H, 336, 0)
+};
+
+static GXOamAttr foundBoo7[] = {
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-15, -3, SPRITE_8X8 | SPRITE_FLIP_H, 403, 0),
+    LAST_SPRITE(5, -4, SPRITE_8X8 | SPRITE_FLIP_H, 402 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo8[] = {
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-15, -3, SPRITE_8X8 | SPRITE_FLIP_H, 403, 0),
+    LAST_SPRITE(5, -4, SPRITE_8X8 | SPRITE_FLIP_H, 402 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo9[] = {
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-14, -4, SPRITE_8X8 | SPRITE_FLIP_H | SPRITE_FLIP_V, 371, 0),
+    LAST_SPRITE(5, -2, SPRITE_8X8 | SPRITE_FLIP_H | SPRITE_FLIP_V, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo10[] = {
+    SPRITE(-1, 1, SPRITE_8X8 | SPRITE_FLIP_H, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-14, -4, SPRITE_8X8 | SPRITE_FLIP_H, 371, 0),
+    LAST_SPRITE(5, -5, SPRITE_8X8 | SPRITE_FLIP_H, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo11[] = {
+    SPRITE(-1, 1, SPRITE_8X8 | SPRITE_FLIP_H, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-15, -3, SPRITE_8X8 | SPRITE_FLIP_H, 403, 0),
+    LAST_SPRITE(5, -4, SPRITE_8X8 | SPRITE_FLIP_H, 402 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo12[] = {
+    SPRITE(-1, 1, SPRITE_8X8 | SPRITE_FLIP_H, 400, 0),
+    SPRITE(-8, -8, SPRITE_16X16 | SPRITE_FLIP_H, 337 | SPRITE_PRIORITY(1), 0),
+    SPRITE(-14, -4, SPRITE_8X8 | SPRITE_FLIP_H | SPRITE_FLIP_V, 371, 0),
+    LAST_SPRITE(5, -2, SPRITE_8X8 | SPRITE_FLIP_H | SPRITE_FLIP_V, 401 | SPRITE_PRIORITY(2), 0)
+};
+
+static GXOamAttr foundBoo13[] = {
+    SPRITE(-10, -8, SPRITE_16X16, 334, 0),
+    LAST_SPRITE(6, -8, SPRITE_8X16, 336, 0)
+};
+
+GXOamAttr* VersusHideAndBooSeek::foundBooPictures[14] = {
+    foundBoo0, foundBoo1, foundBoo2, foundBoo3, foundBoo4, foundBoo5, foundBoo6,
+    foundBoo7, foundBoo8, foundBoo9, foundBoo10, foundBoo11, foundBoo12, foundBoo13
+};
+
+}

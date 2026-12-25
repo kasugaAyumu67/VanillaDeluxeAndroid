@@ -1,0 +1,3 @@
+// std::max alone: the rest of <algorithm> needs an operating system.
+#pragma once
+#include <__algorithm/max.h>

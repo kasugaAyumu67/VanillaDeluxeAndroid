@@ -1,0 +1,66 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov087 0217DB60 _ZN11SpinningLogD1Ev  # object 0xE3: its model is maruta (a log in Japanese), and it rolls; its table
+ov087 0217DBEC _ZN11SpinningLogD0Ev
+ov087 0217DC80 _ZN11SpinningLog13loadResourcesEv  # in its profile
+ov087 0217DCA4 _ZN11SpinningLog10updateMainEv  # in its table, as the other virtual ones
+ov087 0217DE10 _ZN11SpinningLog8onRenderEv
+ov087 0217DF08 _ZN11SpinningLog18onCleanupResourcesEv
+ov087 0217DF0C _ZN11SpinningLog9onDestroyEv
+ov087 0217DF30 _ZN11SpinningLog18onPrepareResourcesEv
+ov087 0217DF68 _ZN11SpinningLog8onCreateEv
+ov087 0217DFE8 _ZN11SpinningLog9constructEv
+ov087 0217E030 _ZN11PipeCurrentD1Ev  # objects 0x32 to 0x35: look for a pipe, make bubbles and push players away from it; its table
+ov087 0217E0B0 _ZN11PipeCurrentD0Ev
+ov087 0217E138 _ZN11PipeCurrent6BubbleD1Ev  # of its array
+ov087 0217E14C _ZNK11PipeCurrent6Bubble6renderEv  # the others: what they do
+ov087 0217E244 _ZN11PipeCurrent6Bubble6updateEv
+ov087 0217E390 _ZN11PipeCurrent6Bubble5spawnEllmh
+ov087 0217E420 _ZN11PipeCurrent6BubbleC1Ev
+ov087 0217E43C _ZN11PipeCurrent9onDestroyEv
+ov087 0217E444 _ZN11PipeCurrent18onCleanupResourcesEv
+ov087 0217E448 _ZN11PipeCurrent8onRenderEv
+ov087 0217E47C _ZN11PipeCurrent10updateMainEv
+ov087 0217E578 _ZN11PipeCurrent10pushPlayerEv
+ov087 0217E740 _ZN11PipeCurrent11spawnBubbleEv
+ov087 0217E848 _ZN11PipeCurrent8onCreateEv
+ov087 0217E9E8 _ZN11PipeCurrent13loadResourcesEv  # in the four profiles
+ov087 0217EA04 _ZN15PipeCurrentLeft9constructEv  # in the object's profile, like the next three
+ov087 0217EA6C _ZN16PipeCurrentRight9constructEv
+ov087 0217EAD4 _ZN15PipeCurrentDown9constructEv
+ov087 0217EB3C _ZN13PipeCurrentUp9constructEv
+ov087 0217EBA4 _ZN9Whirlpool9growStateEPv  # the states: what they do
+ov087 0217EC48 _ZN9Whirlpool9restStateEPv
+ov087 0217ED44 _ZN9Whirlpool9spinStateEPv
+ov087 0217EE2C _ZNK9Whirlpool11playSpinSFXEv
+ov087 0217EE78 _ZN9Whirlpool11updateStateEPv
+ov087 0217EEE0 _ZN9Whirlpool11switchStateEMS_FbPvES0_
+ov087 0217EFD4 _ZN9Whirlpool10updateMainEv
+ov087 0217F018 _ZN9Whirlpool8onRenderEv
+ov087 0217F0AC _ZN9Whirlpool8onCreateEv
+ov087 0217F18C _ZN9Whirlpool18onPrepareResourcesEv
+ov087 0217F220 _ZN9WhirlpoolD0Ev  # object 0xE2: its files are waterland_uzu* (a whirlpool in Japanese); its table
+ov087 0217F2A0 _ZN9WhirlpoolD1Ev
+ov087 0217F318 _ZN9WhirlpoolC1Ev
+ov087 0217F388 _ZN9Whirlpool14activeCallbackER14ActiveColliderS1_  # in acConfig
+ov087 0217F480 _ZN9Whirlpool13loadResourcesEv  # in its profile
+ov087 0217F4C0 _ZN9Whirlpool9constructEv
+ov087 0217F4EC _ZN11PipeCurrent13wobbleOffsetsE  # the tables: what the functions do with them
+ov087 0217F4F0 _ZN11PipeCurrent17bubbleVelocitiesYE
+ov087 0217F500 _ZN11PipeCurrent10pushAccelsE
+ov087 0217F510 _ZN11PipeCurrent10pipeStepsXE
+ov087 0217F520 _ZN11PipeCurrent10pipeStepsYE
+ov087 0217F530 _ZN11PipeCurrent17bubbleVelocitiesXE
+ov087 0217F540 _ZN11PipeCurrent13bubbleOffsetsE
+ov087 0217F560 _ZN11PipeCurrent9acConfigsE
+ov087 0217F5D0 _ZN9Whirlpool10visibleBoxE
+ov087 0217F5E0 _ZN9Whirlpool8acConfigE
+ov087 0217F600 _ZN11SpinningLog7profileE
+ov087 0217F60C _ZN11SpinningLog12platformInfoE
+ov087 0217F624 _ZTV11SpinningLog
+ov087 0217F738 _ZN15PipeCurrentDown7profileE
+ov087 0217F744 _ZN15PipeCurrentLeft7profileE
+ov087 0217F750 _ZN16PipeCurrentRight7profileE
+ov087 0217F75C _ZN13PipeCurrentUp7profileE
+ov087 0217F768 _ZTV11PipeCurrent
+ov087 0217F89C _ZN9Whirlpool7profileE
+ov087 0217F8A8 _ZTV9Whirlpool

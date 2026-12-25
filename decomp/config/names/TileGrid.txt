@@ -1,0 +1,2 @@
+ov010 0212701C _ZTV17StageTileRenderer
+ov010 0212A86C _ZL14sourceTextures

@@ -1,0 +1,78 @@
+// ov052
+#include "Graphics/SpriteList.hpp"
+#include "VS/VSConnectScene.hpp"
+
+GXOamAttr VSConnectScene::dotPicture[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 152, 0)
+};
+
+GXOamAttr VSConnectScene::backPicture[] = {
+    LAST_SPRITE(-16, -16, SPRITE_32X32, 0, 0)
+};
+
+GXOamAttr VSConnectScene::noPicture[] = {
+    SPRITE(-28, -8, SPRITE_32X16, 116, 0),
+    SPRITE(4, -8, SPRITE_16X16, 124, 0),
+    SPRITE(-27, -7, SPRITE_32X16, 116, 0),
+    SPRITE(5, -7, SPRITE_16X16, 124, 0),
+    SPRITE(20, -16, SPRITE_32X32, 36, 0),
+    SPRITE(-4, -16, SPRITE_32X32, 52, 0),
+    SPRITE(-28, -16, SPRITE_32X32, 52, 0),
+    LAST_SPRITE(-52, -16, SPRITE_32X32, 68, 0)
+};
+
+GXOamAttr VSConnectScene::yesPicture[] = {
+    SPRITE(-28, -8, SPRITE_32X16, 104, 0),
+    SPRITE(4, -8, SPRITE_16X16, 112, 0),
+    SPRITE(-27, -7, SPRITE_32X16, 104, 0),
+    SPRITE(5, -7, SPRITE_16X16, 112, 0),
+    SPRITE(20, -16, SPRITE_32X32, 36, 0),
+    SPRITE(-4, -16, SPRITE_32X32, 52, 0),
+    SPRITE(-28, -16, SPRITE_32X32, 52, 0),
+    LAST_SPRITE(-52, -16, SPRITE_32X32, 68, 0)
+};
+
+GXOamAttr VSConnectScene::marioPicture[] = {
+    SPRITE(-44, -8, SPRITE_32X16, 16, 0),
+    SPRITE(-12, -8, SPRITE_32X16, 24, 0),
+    SPRITE(20, -8, SPRITE_16X16, 32, 0),
+    SPRITE(-43, -7, SPRITE_32X16, 16, 0),
+    SPRITE(-11, -7, SPRITE_32X16, 24, 0),
+    SPRITE(21, -7, SPRITE_16X16, 32, 0),
+    SPRITE(20, -16, SPRITE_32X32, 36, 0),
+    SPRITE(-4, -16, SPRITE_32X32, 52, 0),
+    SPRITE(-28, -16, SPRITE_32X32, 52, 0),
+    LAST_SPRITE(-52, -16, SPRITE_32X32, 68, 0)
+};
+
+GXOamAttr VSConnectScene::luigiPicture[] = {
+    SPRITE(-44, -8, SPRITE_32X16, 84, 0),
+    SPRITE(-12, -8, SPRITE_32X16, 92, 0),
+    SPRITE(20, -8, SPRITE_16X16, 100, 0),
+    SPRITE(-43, -7, SPRITE_32X16, 84, 0),
+    SPRITE(-11, -7, SPRITE_32X16, 92, 0),
+    SPRITE(21, -7, SPRITE_16X16, 100, 0),
+    SPRITE(20, -16, SPRITE_32X32, 36, 0),
+    SPRITE(-4, -16, SPRITE_32X32, 52, 0),
+    SPRITE(-28, -16, SPRITE_32X32, 52, 0),
+    LAST_SPRITE(-52, -16, SPRITE_32X32, 68, 0)
+};
+
+GXOamAttr VSConnectScene::modePicture[] = {
+    SPRITE(92, 4, SPRITE_32X16, 128, 0),
+    SPRITE(92, -20, SPRITE_32X32, 36, 0),
+    SPRITE(68, 4, SPRITE_32X16, 136, 0),
+    SPRITE(68, -20, SPRITE_32X32, 52, 0),
+    SPRITE(36, 4, SPRITE_32X16, 136, 0),
+    SPRITE(36, -20, SPRITE_32X32, 52, 0),
+    SPRITE(4, 4, SPRITE_32X16, 136, 0),
+    SPRITE(4, -20, SPRITE_32X32, 52, 0),
+    SPRITE(-28, 4, SPRITE_32X16, 136, 0),
+    SPRITE(-28, -20, SPRITE_32X32, 52, 0),
+    SPRITE(-60, 4, SPRITE_32X16, 136, 0),
+    SPRITE(-60, -20, SPRITE_32X32, 52, 0),
+    SPRITE(-92, 4, SPRITE_32X16, 136, 0),
+    SPRITE(-92, -20, SPRITE_32X32, 52, 0),
+    SPRITE(-124, 4, SPRITE_32X16, 144, 0),
+    LAST_SPRITE(-124, -20, SPRITE_32X32, 68, 0)
+};

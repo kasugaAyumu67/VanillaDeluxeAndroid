@@ -1,0 +1,2 @@
+# ov036: Snailicorn, object 0x5B. The reference knows its names; the file is /enemy/donketu.
+ov036 02143530 _ZN10Snailicorn9constructEv  # in its profile

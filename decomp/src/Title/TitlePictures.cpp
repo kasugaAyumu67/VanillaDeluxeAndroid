@@ -1,0 +1,384 @@
+// ov009
+#include "Graphics/SpriteList.hpp"
+#include "Title/TitlePictures.hpp"
+
+GXOamAttr TitlePictures::backPicture[] = {
+    SPRITE(-17, -17, SPRITE_32X32, 266, 14),
+    SPRITE(-17, -17, SPRITE_32X32, 282, 14),
+    LAST_SPRITE(-15, -15, SPRITE_32X32, 298, 14)
+};
+
+GXOamAttr TitlePictures::superTiltedPicture[] = {
+    SPRITE(-64, -24, SPRITE_64X32, 0, 3),
+    SPRITE(0, -24, SPRITE_64X32, 8, 3),
+    SPRITE(-64, 8, SPRITE_32X16, 16, 3),
+    SPRITE(-32, 8, SPRITE_32X16, 18, 3),
+    SPRITE(0, 8, SPRITE_32X16, 20, 3),
+    LAST_SPRITE(32, 8, SPRITE_32X16, 22, 3)
+};
+
+GXOamAttr TitlePictures::marioBrosTiltedPicture[] = {
+    SPRITE(-128, -40, SPRITE_64X64, 24, 3),
+    SPRITE(-64, -40, SPRITE_64X64, 40, 3),
+    SPRITE(0, -40, SPRITE_64X64, 56, 3),
+    SPRITE(64, -40, SPRITE_64X64, 72, 3),
+    SPRITE(-128, 24, SPRITE_32X8, 88, 3),
+    SPRITE(-96, 24, SPRITE_32X8, 89, 3),
+    SPRITE(-64, 24, SPRITE_32X8, 90, 3),
+    SPRITE(-32, 24, SPRITE_32X8, 91, 3),
+    SPRITE(0, 24, SPRITE_32X8, 92, 3),
+    SPRITE(32, 24, SPRITE_32X8, 93, 3),
+    SPRITE(64, 24, SPRITE_32X8, 94, 3),
+    LAST_SPRITE(96, 24, SPRITE_32X8, 95, 3)
+};
+
+GXOamAttr TitlePictures::selectGamePicture[] = {
+    SPRITE(-80, -8, SPRITE_32X16, 192, 1),
+    SPRITE(-48, -8, SPRITE_32X16, 196, 1),
+    SPRITE(-16, -8, SPRITE_32X16, 200, 1),
+    SPRITE(16, -8, SPRITE_32X16, 204, 1),
+    SPRITE(48, -8, SPRITE_32X16, 208, 1),
+    SPRITE(64, -16, SPRITE_64X32, 6, 1),
+    SPRITE(0, -16, SPRITE_64X32, 6, 1),
+    SPRITE(-64, -16, SPRITE_64X32, 6, 1),
+    LAST_SPRITE(-128, -16, SPRITE_64X32, 6, 1)
+};
+
+GXOamAttr TitlePictures::minigamesPicture[] = {
+    SPRITE(-84, -8, SPRITE_32X16, 128, 1),
+    SPRITE(-52, -8, SPRITE_32X16, 132, 1),
+    SPRITE(-20, -8, SPRITE_32X16, 136, 1),
+    SPRITE(-83, -7, SPRITE_32X16, 128, 1),
+    SPRITE(-51, -7, SPRITE_32X16, 132, 1),
+    SPRITE(-19, -7, SPRITE_32X16, 136, 1),
+    SPRITE(96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(0, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-128, -16, SPRITE_32X32, 0, 1),
+    SPRITE(96, 15, SPRITE_32X8, 156, 1),
+    SPRITE(64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(0, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-96, 15, SPRITE_32X8, 156, 1),
+    LAST_SPRITE(-128, 15, SPRITE_32X8, 154, 1)
+};
+
+GXOamAttr TitlePictures::optionsPicture[] = {
+    SPRITE(-84, -8, SPRITE_32X16, 140, 4),
+    SPRITE(-52, -8, SPRITE_32X16, 144, 4),
+    SPRITE(-20, -8, SPRITE_32X16, 148, 4),
+    SPRITE(-83, -7, SPRITE_32X16, 140, 4),
+    SPRITE(-51, -7, SPRITE_32X16, 144, 4),
+    SPRITE(-19, -7, SPRITE_32X16, 148, 4),
+    SPRITE(96, -16, SPRITE_32X32, 2, 4),
+    SPRITE(64, -16, SPRITE_32X32, 2, 4),
+    SPRITE(32, -16, SPRITE_32X32, 2, 4),
+    SPRITE(0, -16, SPRITE_32X32, 2, 4),
+    SPRITE(-32, -16, SPRITE_32X32, 2, 4),
+    SPRITE(-64, -16, SPRITE_32X32, 2, 4),
+    SPRITE(-96, -16, SPRITE_32X32, 2, 4),
+    SPRITE(-128, -16, SPRITE_32X32, 0, 4),
+    SPRITE(96, 15, SPRITE_32X8, 156, 4),
+    SPRITE(64, 15, SPRITE_32X8, 156, 4),
+    SPRITE(32, 15, SPRITE_32X8, 156, 4),
+    SPRITE(0, 15, SPRITE_32X8, 156, 4),
+    SPRITE(-32, 15, SPRITE_32X8, 156, 4),
+    SPRITE(-64, 15, SPRITE_32X8, 156, 4),
+    SPRITE(-96, 15, SPRITE_32X8, 156, 4),
+    LAST_SPRITE(-128, 15, SPRITE_32X8, 154, 4)
+};
+
+GXOamAttr TitlePictures::marioGamePicture[] = {
+    SPRITE(-84, -8, SPRITE_32X16, 14, 1),
+    SPRITE(-52, -8, SPRITE_32X16, 18, 1),
+    SPRITE(-20, -8, SPRITE_32X16, 22, 1),
+    SPRITE(12, -8, SPRITE_32X16, 26, 1),
+    SPRITE(-83, -7, SPRITE_32X16, 14, 1),
+    SPRITE(-51, -7, SPRITE_32X16, 18, 1),
+    SPRITE(-19, -7, SPRITE_32X16, 22, 1),
+    SPRITE(13, -7, SPRITE_32X16, 26, 1),
+    SPRITE(96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(0, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-128, -16, SPRITE_32X32, 0, 1),
+    SPRITE(96, 15, SPRITE_32X8, 156, 1),
+    SPRITE(64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(0, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-96, 15, SPRITE_32X8, 156, 1),
+    LAST_SPRITE(-128, 15, SPRITE_32X8, 154, 1)
+};
+
+GXOamAttr TitlePictures::marioVsLuigiPicture[] = {
+    SPRITE(-84, -8, SPRITE_32X16, 78, 1),
+    SPRITE(-52, -8, SPRITE_32X16, 82, 1),
+    SPRITE(-20, -8, SPRITE_32X16, 86, 1),
+    SPRITE(12, -8, SPRITE_32X16, 90, 1),
+    SPRITE(44, -8, SPRITE_16X16, 94, 1),
+    SPRITE(-83, -7, SPRITE_32X16, 78, 1),
+    SPRITE(-51, -7, SPRITE_32X16, 82, 1),
+    SPRITE(-19, -7, SPRITE_32X16, 86, 1),
+    SPRITE(13, -7, SPRITE_32X16, 90, 1),
+    SPRITE(45, -7, SPRITE_16X16, 94, 1),
+    SPRITE(-108, -8, SPRITE_16X16, 30, 1),
+    SPRITE(96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(0, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-32, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-64, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-96, -16, SPRITE_32X32, 2, 1),
+    SPRITE(-128, -16, SPRITE_32X32, 0, 1),
+    SPRITE(96, 15, SPRITE_32X8, 156, 1),
+    SPRITE(64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(0, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-32, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-64, 15, SPRITE_32X8, 156, 1),
+    SPRITE(-96, 15, SPRITE_32X8, 156, 1),
+    LAST_SPRITE(-128, 15, SPRITE_32X8, 154, 1)
+};
+
+GXOamAttr TitlePictures::buttonAPicture[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 0, 0)
+};
+
+GXOamAttr TitlePictures::arrowDownPicture[] = {
+    LAST_SPRITE(-16, -16, SPRITE_32X32, 250, 0)
+};
+
+GXOamAttr TitlePictures::star1Picture[] = {
+    LAST_SPRITE(-8, -8, SPRITE_16X16, 182, 2)
+};
+
+GXOamAttr TitlePictures::world2Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 6, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 6, 0)
+};
+
+GXOamAttr TitlePictures::world5Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 12, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 12, 0)
+};
+
+GXOamAttr TitlePictures::world6Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 14, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 14, 0)
+};
+
+GXOamAttr TitlePictures::world4Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 10, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 10, 0)
+};
+
+GXOamAttr TitlePictures::star2Picture[] = {
+    SPRITE(-1, -8, SPRITE_16X16, 182, 2),
+    LAST_SPRITE(-15, -8, SPRITE_16X16, 182, 2)
+};
+
+GXOamAttr TitlePictures::world3Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 8, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 8, 0)
+};
+
+GXOamAttr TitlePictures::world8Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 18, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 18, 0)
+};
+
+GXOamAttr TitlePictures::world1Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 4, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 4, 0)
+};
+
+GXOamAttr TitlePictures::world7Picture[] = {
+    SPRITE(0, 0, SPRITE_8X16, 16, 0),
+    LAST_SPRITE(1, 1, SPRITE_8X16, 16, 0)
+};
+
+GXOamAttr TitlePictures::star3Picture[] = {
+    SPRITE(-1, -1, SPRITE_16X16, 182, 2),
+    SPRITE(-15, -1, SPRITE_16X16, 182, 2),
+    LAST_SPRITE(-8, -15, SPRITE_16X16, 182, 2)
+};
+
+GXOamAttr TitlePictures::worldPicture[] = {
+    SPRITE(0, 0, SPRITE_32X16, 135, 0),
+    SPRITE(32, 0, SPRITE_16X16, 143, 0),
+    SPRITE(1, 1, SPRITE_32X16, 135, 0),
+    LAST_SPRITE(33, 1, SPRITE_16X16, 143, 0)
+};
+
+GXOamAttr TitlePictures::messageBarPicture[] = {
+    SPRITE(64, -16, SPRITE_64X32, 218, 0),
+    SPRITE(0, -16, SPRITE_64X32, 218, 0),
+    SPRITE(-64, -16, SPRITE_64X32, 218, 0),
+    LAST_SPRITE(-128, -16, SPRITE_64X32, 218, 0)
+};
+
+GXOamAttr TitlePictures::newFilePicture[] = {
+    SPRITE(0, 0, SPRITE_32X16, 119, 0),
+    SPRITE(32, 0, SPRITE_32X16, 127, 0),
+    SPRITE(1, 1, SPRITE_32X16, 119, 0),
+    LAST_SPRITE(33, 1, SPRITE_32X16, 127, 0)
+};
+
+GXOamAttr TitlePictures::file1Picture[] = {
+    SPRITE(55, 0, SPRITE_8X16, 93, 0),
+    SPRITE(56, 1, SPRITE_8X16, 93, 0),
+    SPRITE(0, 0, SPRITE_32X16, 95, 0),
+    SPRITE(32, 0, SPRITE_32X16, 103, 0),
+    SPRITE(1, 1, SPRITE_32X16, 95, 0),
+    LAST_SPRITE(33, 1, SPRITE_32X16, 103, 0)
+};
+
+GXOamAttr TitlePictures::file2Picture[] = {
+    SPRITE(52, 0, SPRITE_16X16, 111, 0),
+    SPRITE(53, 1, SPRITE_16X16, 111, 0),
+    SPRITE(0, 0, SPRITE_32X16, 95, 0),
+    SPRITE(32, 0, SPRITE_32X16, 103, 0),
+    SPRITE(1, 1, SPRITE_32X16, 95, 0),
+    LAST_SPRITE(33, 1, SPRITE_32X16, 103, 0)
+};
+
+GXOamAttr TitlePictures::file3Picture[] = {
+    SPRITE(52, 0, SPRITE_16X16, 115, 0),
+    SPRITE(53, 1, SPRITE_16X16, 115, 0),
+    SPRITE(0, 0, SPRITE_32X16, 95, 0),
+    SPRITE(32, 0, SPRITE_32X16, 103, 0),
+    SPRITE(1, 1, SPRITE_32X16, 95, 0),
+    LAST_SPRITE(33, 1, SPRITE_32X16, 103, 0)
+};
+
+GXOamAttr TitlePictures::yesPicture[] = {
+    SPRITE(16, 8, SPRITE_32X16, 147, 4),
+    SPRITE(48, 8, SPRITE_16X16, 155, 4),
+    SPRITE(17, 9, SPRITE_32X16, 147, 4),
+    SPRITE(49, 9, SPRITE_16X16, 155, 4),
+    SPRITE(64, 0, SPRITE_16X32, 159, 4),
+    SPRITE(32, 0, SPRITE_32X32, 49, 4),
+    SPRITE(0, 0, SPRITE_32X32, 65, 4),
+    SPRITE(74, 4, SPRITE_8X16, 81, 4),
+    SPRITE(74, 20, SPRITE_8X8, 167, 4),
+    SPRITE(66, 24, SPRITE_16X8, 168, 4),
+    SPRITE(34, 24, SPRITE_32X8, 85, 4),
+    LAST_SPRITE(2, 24, SPRITE_32X8, 89, 4)
+};
+
+GXOamAttr TitlePictures::erasePicture[] = {
+    SPRITE(8, 8, SPRITE_32X16, 202, 4),
+    SPRITE(40, 8, SPRITE_32X16, 210, 4),
+    SPRITE(9, 9, SPRITE_32X16, 202, 4),
+    SPRITE(41, 9, SPRITE_32X16, 210, 4),
+    SPRITE(64, 0, SPRITE_16X32, 159, 4),
+    SPRITE(32, 0, SPRITE_32X32, 49, 4),
+    SPRITE(0, 0, SPRITE_32X32, 65, 4),
+    SPRITE(74, 4, SPRITE_8X16, 81, 4),
+    SPRITE(74, 20, SPRITE_8X8, 167, 4),
+    SPRITE(66, 24, SPRITE_16X8, 168, 4),
+    SPRITE(34, 24, SPRITE_32X8, 85, 4),
+    LAST_SPRITE(2, 24, SPRITE_32X8, 89, 4)
+};
+
+GXOamAttr TitlePictures::noPicture[] = {
+    SPRITE(16, 8, SPRITE_32X16, 170, 4),
+    SPRITE(48, 8, SPRITE_16X16, 178, 4),
+    SPRITE(17, 9, SPRITE_32X16, 170, 4),
+    SPRITE(49, 9, SPRITE_16X16, 178, 4),
+    SPRITE(64, 0, SPRITE_16X32, 159, 4),
+    SPRITE(32, 0, SPRITE_32X32, 49, 4),
+    SPRITE(0, 0, SPRITE_32X32, 65, 4),
+    SPRITE(74, 4, SPRITE_8X16, 81, 4),
+    SPRITE(74, 20, SPRITE_8X8, 167, 4),
+    SPRITE(66, 24, SPRITE_16X8, 168, 4),
+    SPRITE(34, 24, SPRITE_32X8, 85, 4),
+    LAST_SPRITE(2, 24, SPRITE_32X8, 89, 4)
+};
+
+GXOamAttr TitlePictures::copyPicture[] = {
+    SPRITE(8, 8, SPRITE_32X16, 186, 8),
+    SPRITE(40, 8, SPRITE_32X16, 194, 8),
+    SPRITE(9, 9, SPRITE_32X16, 186, 8),
+    SPRITE(41, 9, SPRITE_32X16, 194, 8),
+    SPRITE(64, 0, SPRITE_16X32, 159, 8),
+    SPRITE(32, 0, SPRITE_32X32, 49, 8),
+    SPRITE(0, 0, SPRITE_32X32, 65, 8),
+    SPRITE(74, 4, SPRITE_8X16, 81, 8),
+    SPRITE(74, 20, SPRITE_8X8, 167, 8),
+    SPRITE(66, 24, SPRITE_16X8, 168, 8),
+    SPRITE(34, 24, SPRITE_32X8, 85, 8),
+    LAST_SPRITE(2, 24, SPRITE_32X8, 89, 8)
+};
+
+GXOamAttr TitlePictures::filePanelPicture[] = {
+    SPRITE(3, -16, SPRITE_16X32, 21, 0),
+    SPRITE(-21, -16, SPRITE_16X32, 21, 0),
+    SPRITE(-5, -16, SPRITE_8X32, 29, 0),
+    SPRITE(51, -16, SPRITE_32X32, 33, 0),
+    SPRITE(19, -16, SPRITE_32X32, 49, 0),
+    SPRITE(-53, -16, SPRITE_32X32, 49, 0),
+    SPRITE(-85, -16, SPRITE_32X32, 65, 0),
+    SPRITE(77, -12, SPRITE_8X16, 81, 0),
+    SPRITE(77, 0, SPRITE_8X16, 83, 0),
+    SPRITE(45, 8, SPRITE_32X8, 85, 0),
+    SPRITE(13, 8, SPRITE_32X8, 85, 0),
+    SPRITE(-19, 8, SPRITE_32X8, 85, 0),
+    SPRITE(-51, 8, SPRITE_32X8, 85, 0),
+    LAST_SPRITE(-83, 8, SPRITE_32X8, 89, 0)
+};
+
+GXOamAttr TitlePictures::emptyPicture[] = {
+    LAST_SPRITE(-8, -8, SPRITE_8X8, 97, 0)
+};
+
+GXOamAttr TitlePictures::newPicture[] = {
+    SPRITE(-36, -32, SPRITE_64X64, 0, 1),
+    SPRITE(28, -32, SPRITE_8X32, 16, 1),
+    LAST_SPRITE(28, 0, SPRITE_8X32, 17, 1)
+};
+
+GXOamAttr TitlePictures::superPicture[] = {
+    SPRITE(-48, -16, SPRITE_64X32, 18, 0),
+    SPRITE(16, -16, SPRITE_32X32, 26, 0),
+    LAST_SPRITE(48, -16, SPRITE_8X32, 30, 0)
+};
+
+GXOamAttr TitlePictures::marioBrosPicture[] = {
+    SPRITE(-96, -32, SPRITE_64X64, 31, 0),
+    SPRITE(-32, -32, SPRITE_64X64, 47, 0),
+    SPRITE(32, -32, SPRITE_64X64, 63, 0),
+    LAST_SPRITE(96, -32, SPRITE_32X64, 79, 0)
+};
+
+GXOamAttr TitlePictures::copyrightPicture[] = {
+    SPRITE(-80, -8, SPRITE_32X16, 87, 0),
+    SPRITE(-48, -8, SPRITE_32X16, 89, 0),
+    SPRITE(-16, -8, SPRITE_32X16, 91, 0),
+    SPRITE(16, -8, SPRITE_32X16, 93, 0),
+    LAST_SPRITE(48, -8, SPRITE_32X16, 95, 0)
+};
+
+GXOamAttr TitlePictures::logoPicture[] = {
+    SPRITE(92, 16, SPRITE_32X32, 98, 2),
+    SPRITE(-124, -48, SPRITE_64X64, 102, 2),
+    SPRITE(-60, -48, SPRITE_64X64, 118, 2),
+    SPRITE(4, -48, SPRITE_64X64, 134, 2),
+    SPRITE(68, -16, SPRITE_16X32, 150, 2),
+    SPRITE(-124, 16, SPRITE_64X32, 152, 2),
+    SPRITE(-60, 16, SPRITE_64X32, 160, 2),
+    SPRITE(4, 16, SPRITE_64X32, 168, 2),
+    SPRITE(68, 16, SPRITE_16X32, 176, 2),
+    LAST_SPRITE(84, 16, SPRITE_8X32, 178, 2)
+};

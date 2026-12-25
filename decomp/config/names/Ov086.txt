@@ -1,0 +1,43 @@
+# A wheel with three lifts (lift/kuruma3 in the files) and the sand tornado: MODULE ADDRESS NAME  # how it is known
+ov086 0217DB60 _ZN15TripleWheelLiftD1Ev
+ov086 0217DC14 _ZN15TripleWheelLiftD0Ev
+ov086 0217DCD0 _ZN15TripleWheelLift9onDestroyEv  # by its place in the table, like all virtual functions here
+ov086 0217DCE8 _ZN15TripleWheelLift8onRenderEv
+ov086 0217DE00 _ZN15TripleWheelLift10updateMainEv
+ov086 0217DE50 _ZN15TripleWheelLift8onCreateEv
+ov086 0217DF4C _ZN15TripleWheelLift19throwOffSunkPlayersEv
+ov086 0217E020 _ZN15TripleWheelLift13linkPlatformsEv
+ov086 0217E054 _ZN15TripleWheelLift14placePlatformsEv
+ov086 0217E0DC _ZN15TripleWheelLift11renderLiftsEv
+ov086 0217E1A4 _ZN15TripleWheelLift15updatePlatformsEv
+ov086 0217E1E0 _ZN15TripleWheelLift15removePlatformsEv
+ov086 0217E214 _ZN15TripleWheelLift13initPlatformsEl
+ov086 0217E288 _ZN15TripleWheelLift18onPrepareResourcesEv
+ov086 0217E2E4 _ZN15TripleWheelLift13loadResourcesEv  # in the profile
+ov086 0217E324 _ZN15TripleWheelLift9constructEv
+ov086 0217EB14 _ZN15TripleWheelLift5radiiE
+ov086 0217EB18 _ZN15TripleWheelLift10turnSpeedsE
+ov086 0217EB20 _ZN15TripleWheelLift10modelFilesE
+ov086 0217EB28 _ZN15TripleWheelLift18platformHalfWidthsE
+ov086 0217EB30 _ZN15TripleWheelLift15pictureOffsetsXE
+ov086 0217EB38 _ZN15TripleWheelLift6widthsE
+ov086 0217EB60 _ZN15TripleWheelLift7profileE
+ov086 0217EB6C _ZTV15TripleWheelLift
+ov086 0217EDC0 _ZGVZN15TripleWheelLift8onRenderEvE8fullSize
+ov086 0217EDD0 _ZZN15TripleWheelLift8onRenderEvE8fullSize  # filled at the first call
+ov086 0217E3C4 _ZN11SandTornado10standStateEPv
+ov086 0217E3E0 _ZN11SandTornado11updateStateEPv
+ov086 0217E448 _ZN11SandTornado11switchStateEMS_FbPvES0_
+ov086 0217E53C _ZN11SandTornado10updateMainEv
+ov086 0217E5C4 _ZN11SandTornado8onRenderEv
+ov086 0217E658 _ZN11SandTornado8onCreateEv
+ov086 0217E734 _ZN11SandTornado18onPrepareResourcesEv
+ov086 0217E7CC _ZN11SandTornadoD0Ev
+ov086 0217E84C _ZN11SandTornadoD1Ev
+ov086 0217E8C4 _ZN11SandTornadoC1Ev
+ov086 0217E8FC _ZN11SandTornado13touchCallbackER14ActiveColliderS1_  # in acConfig
+ov086 0217EAA4 _ZN11SandTornado13loadResourcesEv
+ov086 0217EAE8 _ZN11SandTornado9constructEv
+ov086 0217EB40 _ZN11SandTornado8acConfigE
+ov086 0217EC88 _ZN11SandTornado7profileE
+ov086 0217EC94 _ZTV11SandTornado

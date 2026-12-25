@@ -1,0 +1,170 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+ov025 0213BF00 _ZN17CheepCheepSpawnerD1Ev  # object 0x3C: no name was known; it loads and makes Cheep Cheeps
+ov025 0213BF64 _ZN17CheepCheepSpawnerD0Ev
+ov025 0213BFD0 _ZN17CheepCheepSpawner8onUpdateEv  # in its table, as onCreate
+ov025 0213BFEC _ZN17CheepCheepSpawner16destroyOutOfViewEv
+ov025 0213C084 _ZN17CheepCheepSpawner8onCreateEv
+ov025 0213C13C _ZN17CheepCheepSpawner10groupStateEv  # the states are in tables that updateFunction points to
+ov025 0213C544 _ZN17CheepCheepSpawner14updateDistanceEv
+ov025 0213C628 _ZN17CheepCheepSpawner14spawnForPlayerER6PlayerS1_h
+ov025 0213C7EC _ZN17CheepCheepSpawner9spawnFishER6Player
+ov025 0213CB90 _ZN17CheepCheepSpawner9pairStateEv
+ov025 0213CC3C _ZN17CheepCheepSpawner12findFreeSlotEv
+ov025 0213CC8C _ZN17CheepCheepSpawner13spawnPairFishER6Playerl
+ov025 0213CDEC _ZNK17CheepCheepSpawner8isInZoneERK6Player
+ov025 0213CE5C _ZN17CheepCheepSpawner11updateStateEv
+ov025 0213CEA4 _ZN17CheepCheepSpawner11switchStateERKMS_FbvE
+ov025 0213CF30 _ZN17CheepCheepSpawner13loadResourcesEv  # in its profile
+ov025 0213CF48 _ZN17CheepCheepSpawner9constructEv
+ov025 021413D4 _ZN17CheepCheepSpawner9fishTypesE
+ov025 021413D8 _ZN17CheepCheepSpawner10groupTimesE
+ov025 021413E0 _ZN17CheepCheepSpawner14numberOffsetsYE
+ov025 02141E20 _ZN17CheepCheepSpawner12pairFunctionE  # filled at the start, as groupFunction
+ov025 02141E28 _ZN17CheepCheepSpawner13groupFunctionE
+ov025 021416B0 _ZN17CheepCheepSpawner7profileE
+ov025 021416BC _ZTV17CheepCheepSpawner
+ov025 0213ED3C _ZN10CheepCheep13loadResourcesEv
+ov025 0213CF84 _ZN10CheepCheepD1Ev  # objects 0x1C and 0x1E: no name was known (Boo's are in ov071); their files are pukupuku
+ov025 0213CFB0 _ZN10CheepCheepD0Ev
+ov025 0213CFE4 _ZN10CheepCheep9onDestroyEv
+ov025 0213CFEC _ZN10CheepCheep18onCleanupResourcesEv
+ov025 0213CFF0 _ZN10CheepCheep11preRender3DEv
+ov025 0213D034 _ZN10CheepCheep8onRenderEv
+ov025 0213D1BC _ZN10CheepCheep10updateMainEv
+ov025 0213D280 _ZN10CheepCheep12destroyCoinsEv
+ov025 0213D2C4 _ZN10CheepCheep11updateCoinsEv
+ov025 0213D45C _ZN10CheepCheep8onCreateEv
+ov025 0213D934 _ZN10CheepCheep18onPrepareResourcesEv
+ov025 0213D98C _ZN10CheepCheep9fleeStateEv  # the states are in tables that updateFunction points to
+ov025 0213DB80 _ZN10CheepCheep9waitStateEv
+ov025 0213DC38 _ZN10CheepCheep9jumpStateEv
+ov025 0213DDF0 _ZN10CheepCheep10crawlStateEv
+ov025 0213DF5C _ZN10CheepCheep10chaseStateEv
+ov025 0213E398 _ZN10CheepCheep9swimStateEv
+ov025 0213E604 _ZN10CheepCheep17updateMusicEventsEv
+ov025 0213E62C _ZN10CheepCheep18updateTurnRotationEv
+ov025 0213E670 _ZN10CheepCheep20updateAnimationSpeedEv
+ov025 0213E69C _ZN10CheepCheep14updateDefeatedEv
+ov025 0213E72C _ZN10CheepCheep13onFireballHitEv
+ov025 0213E84C _ZN10CheepCheep11onEntityHitEv
+ov025 0213E904 _ZN10CheepCheep12onStarmanHitEv
+ov025 0213E970 _ZN10CheepCheep10onBlockHitEv
+ov025 0213E9EC _ZN10CheepCheep9onStompedEv
+ov025 0213E9FC _ZN10CheepCheep12damagePlayerER14ActiveColliderR6Player
+ov025 0213EBA8 _ZN10CheepCheep15entityCollisionER14ActiveColliderR10StageActor
+ov025 0213EBC4 _ZN10CheepCheep12releaseCoinsEv
+ov025 0213EC24 _ZN10CheepCheep16stayBelowSurfaceEv
+ov025 0213EC68 _ZN10CheepCheep11updateStateEv
+ov025 0213ECB0 _ZN10CheepCheep11switchStateERKMS_FbvE
+ov025 0213EDB4 _ZN14CoinCheepCheep9constructEv
+ov025 0213EDF8 _ZN10CheepCheep9constructEv
+ov025 0213EE30 _ZN14CoinCheepCheepD1Ev
+ov025 0213EE68 _ZN14CoinCheepCheepD0Ev
+ov025 021413F0 _ZN10CheepCheep17surfaceDirectionsE
+ov025 021413F4 _ZN10CheepCheep10rotationsYE
+ov025 021413F8 _ZN10CheepCheep14paletteOffsetsE
+ov025 021413FC _ZN10CheepCheep14rotationSpeedsE
+ov025 02141400 _ZN10CheepCheep10swingStepsE
+ov025 02141408 _ZN10CheepCheep15slowVelocitiesXE
+ov025 02141410 _ZN10CheepCheep13redSwingStepsE
+ov025 02141418 _ZN10CheepCheep11chaseRangesE
+ov025 02141420 _ZN10CheepCheep11swingLimitsE
+ov025 02141428 _ZN10CheepCheep15jumpVelocitiesXE
+ov025 02141430 _ZN10CheepCheep15fleeVelocitiesXE
+ov025 02141438 _ZN10CheepCheep14slowSwingStepsE
+ov025 02141440 _ZN10CheepCheep11velocitiesXE
+ov025 02141448 _ZN10CheepCheep15slowSwingLimitsE
+ov025 02141450 _ZN10CheepCheep14redSwingLimitsE
+ov025 02141458 _ZN10CheepCheep17defaultCoinDelaysE
+ov025 02141464 _ZN10CheepCheep6depthsE
+ov025 02141470 _ZN10CheepCheep13crawlOffsetsYE
+ov025 02141480 _ZN10CheepCheep6sensorE
+ov025 02141490 _ZN10CheepCheep13crawlOffsetsXE
+ov025 021414A0 _ZN10CheepCheep8acConfigE
+ov025 02141800 _ZN10CheepCheep7profileE
+ov025 0214180C _ZN14CoinCheepCheep7profileE
+ov025 02141818 _ZTV10CheepCheep
+ov025 02141934 _ZTV14CoinCheepCheep
+ov025 02141E30 _ZN10CheepCheep11paletteBaseE  # set by loadResources()
+ov025 02141E34 _ZN10CheepCheep12jumpFunctionE  # filled at the start, as the next five
+ov025 02141E3C _ZN10CheepCheep12waitFunctionE
+ov025 02141E44 _ZN10CheepCheep13chaseFunctionE
+ov025 02141E4C _ZN10CheepCheep13crawlFunctionE
+ov025 02141E54 _ZN10CheepCheep12swimFunctionE
+ov025 02141E5C _ZN10CheepCheep12fleeFunctionE
+ov025 0213EEA8 _ZN7SeaweedD1Ev  # object 0x12D: no name was known; its files are obj_wakame
+ov025 0213EEC8 _ZN7SeaweedD0Ev
+ov025 0213EEF0 _ZN7Seaweed10updateMainEv
+ov025 0213EF1C _ZN7Seaweed8onCreateEv
+ov025 0213EFB4 _ZN7Seaweed18onPrepareResourcesEv
+ov025 0213F010 _ZN7Seaweed13loadResourcesEv
+ov025 0213F044 _ZN7Seaweed9constructEv
+ov025 02141A50 _ZN7Seaweed7profileE
+ov025 02141A5C _ZTV7Seaweed
+ov025 0213F074 _ZN7BlooperD1Ev  # objects 0x8F to 0x91: no name was known; their files are gesso
+ov025 0213F138 _ZN7BlooperD0Ev
+ov025 0213F204 _ZN7Blooper10onBlockHitEv
+ov025 0213F208 _ZN7Blooper14updateDefeatedEv
+ov025 0213F248 _ZN7Blooper12onMegaKickedEv
+ov025 0213F2C4 _ZN7Blooper9onMegaHitEv
+ov025 0213F340 _ZN7Blooper13onFireballHitEv
+ov025 0213F430 _ZN7Blooper12onStarmanHitEv
+ov025 0213F4AC _ZN7Blooper11onEntityHitEv
+ov025 0213F528 _ZN7Blooper10defeatMegaElll
+ov025 0213F55C _ZN7Blooper6defeatElllh
+ov025 0213F5FC _ZN7Blooper14activeCallbackER14ActiveColliderS1_  # in defaultAcConfig
+ov025 0213F79C _ZN7Blooper9onDestroyEv
+ov025 0213F7DC _ZN7Blooper18onCleanupResourcesEv
+ov025 0213F7E0 _ZN7Blooper8onRenderEv
+ov025 0213F9C0 _ZN7Blooper10updateMainEv
+ov025 0213FC84 _ZN7Blooper12updateBodiesEv
+ov025 0213FCD0 _ZN7Blooper10moveBodiesEv
+ov025 0213FE40 _ZN7Blooper14advanceIndicesEv
+ov025 0213FEF4 _ZN7Blooper8onCreateEv
+ov025 02140004 _ZN7Blooper10initBodiesEv
+ov025 021401B4 _ZN7Blooper13initCollidersEv
+ov025 021402FC _ZN7Blooper9swimStateEPv
+ov025 021404C0 _ZN7Blooper9sinkStateEPv
+ov025 02140728 _ZN7Blooper11appearStateEPv
+ov025 021408A4 _ZN7Blooper11updateStateEPv
+ov025 021408E0 _ZN7Blooper11switchStateEMS_FbPvES0_
+ov025 021409CC _ZN7Blooper18onPrepareResourcesEv
+ov025 02140A60 _ZN7Blooper13loadResourcesEv
+ov025 02140A94 _ZN7Blooper17approachVelocityYEv  # its table's last entry: StageEntity's has none there
+ov025 02140AD8 _ZN7Blooper24constructScatteringNannyEv  # object 0x91's
+ov025 02140BA4 _ZN7Blooper14constructNannyEv  # object 0x90's
+ov025 02140C70 _ZN7Blooper9constructEv
+ov025 021414BC _ZN7Blooper9topSensorE
+ov025 021414C8 _ZN7Blooper12bottomSensorE
+ov025 021414D4 _ZN7Blooper10sideSensorE
+ov025 021414E0 _ZN7Blooper11halfHeightsE
+ov025 021414F4 _ZN7Blooper10halfWidthsE
+ov025 02141508 _ZN7Blooper15defaultAcConfigE
+ov025 02141BA0 _ZN7Blooper12nannyProfileE
+ov025 02141BAC _ZN7Blooper22scatteringNannyProfileE
+ov025 02141BB8 _ZN7Blooper7profileE
+ov025 02141BC4 _ZTV7Blooper
+ov025 02140D3C _ZN11BabyBlooperD1Ev  # object 0x92: no name was known; only Blooper makes it, with its files
+ov025 02140DA4 _ZN11BabyBlooperD0Ev
+ov025 02140E14 _ZN11BabyBlooper10onBlockHitEv
+ov025 02140E18 _ZN11BabyBlooper6defeatElllh
+ov025 02140E30 _ZN11BabyBlooper9onDestroyEv
+ov025 02140E4C _ZN11BabyBlooper18onCleanupResourcesEv
+ov025 02140E50 _ZN11BabyBlooper8onRenderEv
+ov025 02140F70 _ZN11BabyBlooper10updateMainEv
+ov025 02140FB0 _ZN11BabyBlooper8onCreateEv
+ov025 021410A4 _ZN11BabyBlooper9swimStateEv
+ov025 02141238 _ZN11BabyBlooper11updateStateEv
+ov025 02141274 _ZN11BabyBlooper11switchStateEMS_FbvE
+ov025 02141344 _ZN11BabyBlooper18onPrepareResourcesEv
+ov025 0214139C _ZN11BabyBlooper9constructEv
+ov025 02141524 _ZN11BabyBlooper10swingStepsE
+ov025 02141528 _ZN11BabyBlooper17startSwingCountsYE
+ov025 0214152C _ZN11BabyBlooper17startSwingCountsXE
+ov025 02141530 _ZN11BabyBlooper16startVelocitiesYE
+ov025 02141534 _ZN11BabyBlooper16startVelocitiesXE
+ov025 02141538 _ZN11BabyBlooper11swingLimitsE
+ov025 02141540 _ZN11BabyBlooper11bobOffsetsYE
+ov025 02141550 _ZN11BabyBlooper8acConfigE
+ov025 02141CE4 _ZN11BabyBlooper7profileE
+ov025 02141CF0 _ZTV11BabyBlooper

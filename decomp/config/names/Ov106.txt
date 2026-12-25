@@ -1,0 +1,33 @@
+# The balance that two lifts hang from: MODULE ADDRESS NAME  # how it is known
+ov106 021899E0 _ZN18BalanceLinePicture6renderERK4Vec3lt
+ov106 02189AE0 _ZN18BalanceLinePicture4loadEv
+ov106 02189B10 _ZN18BalanceLinePicture8loadFileEv
+ov106 02189B28 _ZN11LiftBalanceD1Ev
+ov106 02189BB4 _ZN11LiftBalanceD0Ev
+ov106 02189C48 _ZN11LiftBalance9onDestroyEv  # by its place in the table, like all virtual functions here
+ov106 02189C60 _ZN11LiftBalance8onRenderEv
+ov106 02189CA0 _ZN11LiftBalance10updateMainEv
+ov106 02189D1C _ZN11LiftBalance8onCreateEv
+ov106 02189E60 _ZN11LiftBalance11fallenStateEPv
+ov106 02189EEC _ZN11LiftBalance10breakStateEPv
+ov106 02189FE4 _ZN11LiftBalance9moveStateEPv
+ov106 0218A2C4 _ZN11LiftBalance10weighStateEPv
+ov106 0218A3C0 _ZN11LiftBalance9restStateEPv
+ov106 0218A4E4 _ZN11LiftBalance11hiddenStateEPv
+ov106 0218A590 _ZNK11LiftBalance13getLiftsInUseEv
+ov106 0218A5D4 _ZN11LiftBalance9dropLiftsEv
+ov106 0218A614 _ZN11LiftBalance10swingLiftsEv
+ov106 0218A654 _ZN11LiftBalance10placeLiftsEv
+ov106 0218A6A8 _ZN11LiftBalance12destroyLiftsEv
+ov106 0218A6E8 _ZN11LiftBalance10spawnLiftsEv
+ov106 0218A7D0 _ZN11LiftBalance10clearLiftsEv
+ov106 0218A80C _ZN11LiftBalance11updateStateEPv
+ov106 0218A848 _ZN11LiftBalance11switchStateEMS_FbPvES0_
+ov106 0218A92C _ZN11LiftBalance6renderEv
+ov106 0218AAD4 _ZN11LiftBalance13renderNothingEv
+ov106 0218AAD8 _ZN11LiftBalance13renderPulleysEv
+ov106 0218ABF0 _ZN11LiftBalance18onPrepareResourcesEv
+ov106 0218AC38 _ZN11LiftBalance13loadResourcesEv  # in the profile
+ov106 0218AC64 _ZN11LiftBalance9constructEv
+ov106 0218AD60 _ZN11LiftBalance7profileE
+ov106 0218AD6C _ZTV11LiftBalance

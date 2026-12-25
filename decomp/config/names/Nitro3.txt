@@ -1,0 +1,155 @@
+# The SDK's library code, arm9b 0205D1E8-02060D77 and 020642E4-0206C0C3: MODULE ADDRESS NAME  # how it is known
+# The names are ours where the reference has none; NNSi_, SNDi_, FSi_ and so on for what only the library itself uses.
+
+# NITRO-System: sound
+arm9b 0206CAA4 PM_DeletePreSleepCallback              # the stream's end gives it what PM_PrependPreSleepCallback had
+arm9b 0206CA8C PM_DeletePostSleepCallback
+- 02092BBC NNSi_SndUnusedLimit                      # my name, like the next one's
+- 02092BC0 NNSi_SndUnusedFlag
+- 02092BC4 NNSi_SndIsInitialized
+- 02092BC8 NNSi_SndPreSleepInfo
+- 02092BD4 NNSi_SndPostSleepInfo
+- 02092BE0 NNSi_SndLockedCaptures
+- 02092BE4 NNSi_SndLockedAlarms
+- 02092BE8 NNSi_SndLockedChannels
+- 02092BEC NNSi_SndFreeSequences                      # NNSi_SndPlayerInit puts all in it
+- 02092BF8 NNSi_SndPlayingSequences
+- 02092C04 NNSi_SndSequences
+- 02093044 NNSi_SndPlayers
+- 020934C4 NNSi_SndStrms
+- 020934D0 NNSi_SndStrmChannels
+- 02093550 NNSi_SndCaptureQueue
+- 02093570 NNSi_SndCaptureQueueMessages
+- 02093590 NNSi_SndCapture
+- 020935E4 NNSi_SndCaptureBlocks
+- 027E038C NNSi_SndHasCaptureThread
+- 027E0390 NNSi_SndNextCaptureBlock
+- 027E0434 NNSi_SndCaptureStack                       # NNS_SndCaptureCreateThread gives its end
+- 02093748 NNSi_SndWaveArcHead                        # NNSi_SndArcLoadWaveTableFile reads into it
+- 02093784 NNSi_SndPrepareThread
+- 02093788 NNSi_SndFreeStrmCommands
+- 02093794 NNSi_SndStrmThread
+- 02093C80 NNSi_SndStrmPlayers
+- 02085638 NNSi_SndOutputEffect
+- 02084478 SNDi_DecibelTable                          # what volumes are added by
+- 02084578 SNDi_ChannelVolumeTable                    # SND_CalcChannelVolume
+arm9b 0205D400 NNSi_SndPlayerSetPriority
+arm9b 0205D460 NNSi_SndPlayerDisposeHeap              # NNS_SndPlayerCreateHeap gives it to NNS_SndHeapAlloc
+arm9b 0205D4B0 NNSi_SndPlayerShutdown
+arm9b 0205D53C NNSi_SndPlayerTakeSequence
+arm9b 0205D5B0 NNSi_SndPlayerForceStop
+arm9b 0205D5E8 NNSi_SndPlayerInsertPlaying
+arm9b 0205D644 NNSi_SndPlayerInsertInPlayer
+arm9b 0205D69C NNSi_SndPlayerInitSequence
+arm9b 0205DF74 NNSi_SndStrmFree
+arm9b 0205DFA4 NNSi_SndStrmForceStop
+arm9b 0205E108 NNS_SndStrmFreeChannel
+arm9b 0205E130 NNSi_SndCaptureThreadProc
+arm9b 0205E19C NNSi_SndCaptureOnBlock                 # the alarm's function
+arm9b 0205E9F8 NNSi_SndArcDisposeSymbols              # these: the callbacks for what NNS_SndHeapAlloc gave
+arm9b 0205EA04 NNSi_SndArcDisposeFat
+arm9b 0205EA10 NNSi_SndArcDisposeInfo
+arm9b 0205F13C NNSi_SndHeapWaitForCommands
+arm9b 0205F15C NNSi_SndHeapNewSection
+arm9b 0205F1A4 NNSi_SndHeapInit
+arm9b 0205F1E0 NNSi_SndHeapInitSection
+arm9b 0205F4E4 NNSi_SndArcLoadWavesOfBank
+arm9b 0205F5A8 NNSi_SndArcLoadWave
+arm9b 0205F688 NNSi_SndArcDisposeWave
+arm9b 0205F6D8 NNSi_SndArcDisposeWaveTable
+arm9b 0205F6F8 NNSi_SndArcDisposeWaveArc
+arm9b 0205F730 NNSi_SndArcDisposeBank
+arm9b 0205F768 NNSi_SndArcDisposeSeq
+arm9b 0205F798 NNSi_SndArcForgetFile
+arm9b 0205F7FC NNSi_SndArcLoadWaveTableFile
+arm9b 0205F91C NNSi_SndArcLoadWaveArcFile
+arm9b 0205F994 NNSi_SndArcLoadBankFile
+arm9b 0205FA0C NNSi_SndArcLoadSeqArcFile
+arm9b 0205FA84 NNSi_SndArcLoadSeqFile
+arm9b 0205FFFC NNSi_SndArcPlayerStartSeqArc
+arm9b 020600C0 NNSi_SndArcPlayerStartSeq
+arm9b 02060660 NNSi_SndEffectMono                     # these by the type in NNS_SndCaptureChangeOutputEffect
+arm9b 020606A8 NNSi_SndEffectHeadphone
+arm9b 020608A0 NNSi_SndEffectSurround
+arm9b 02060A40 NNSi_SndEffectNormal
+arm9b 02060A44 NNSi_SndDoOutputEffect
+
+# The sound library under it. The reference has the names of these four, but for others.
+arm9b 02067798 SND_SetTrackMute                       # its command mutes; NNS_SndPlayerSetTrackMute calls it
+arm9b 02067934 SND_SetTrackPan
+arm9b 02067A3C SND_SetPlayerTempoRatio
+arm9b 02067A54 SND_PauseSeq                           # NNSi_SndPlayerPause calls it
+
+# The operating system: text
+arm9b 02064CE4 OSi_PutString                          # OS_VSNPrintf's three helpers
+arm9b 02064D44 OSi_PutChars
+arm9b 02064DAC OSi_PutChar
+
+# The operating system: threads, arenas, the console
+- 0209429C OSi_DestructorStack                        # OSi_ExitThread_ArgSpecified gives it to OS_InitContext
+- 020942A4 OSi_LastThreadId
+- 020942B0 OSi_IsThreadInitialized
+- 020942C4 OSi_IdleThread
+- 02094444 OSi_IdleThreadStack
+- 0209450C OSi_IsArenaInitialized
+- 02085718 OSi_ConsoleType
+- 02094514 OSi_UserExceptionHandler                   # OS_SetUserExceptionHandler
+- 02094518 OSi_UserExceptionHandlerArg
+- 0209451C OSi_DebuggerHandler
+- 02094520 OSi_ExContext                              # OSi_SetExContext fills it in
+- 020945A0 OSi_ReservedTimers
+- 020945A8 OSi_NeedsTickReset
+- 020945C0 OSi_UseVAlarm
+- 020945C4 OSi_PreviousVCount
+- 020945C8 OSi_VFrameCount
+- 020945CC OSi_VAlarmQueue
+- 020945DC OSi_LockedVramBanks
+- 020945E0 OSi_VramBankOwners
+
+# The sound driver
+arm9b 02067B0C SNDi_UnlockMutex
+arm9b 02067B20 SNDi_LockMutex
+arm9b 02067B80 SNDi_HasSoundProcessor                # an emulator's register says so
+arm9b 02067BC8 SNDi_TakeFreeCommand
+arm9b 02067C20 SNDi_NotifyProcessor                  # a message without a command
+arm9b 02067C54 SNDi_InitPXI                          # its callback for the sound's messages
+- 020945F4 SNDi_IsInitialized
+- 020945F8 SNDi_Mutex
+- 02094610 SNDi_FreeHead                              # the commands' lists: SND_CountFreeCommand, SND_CountReservedCommand
+- 02094614 SNDi_FinishedTag                           # SND_IsFinishedCommandTag
+- 02094618 SNDi_ReservedHead
+- 0209461C SNDi_ReservedTail
+- 02094620 SNDi_FreeTail
+- 02094624 SNDi_WaitingFirst                          # SND_RecvCommandReply takes from there, SND_FlushCommand puts at the end
+- 02094628 SNDi_WaitingEnd
+- 0209462C SNDi_WaitingCount
+- 02094630 SNDi_CurrentTag                            # SND_GetCurrentCommandTag
+- 02094634 SNDi_WaitingLists
+- 02094660 SNDi_SharedWorkBuffer
+- 020948E0 SNDi_Commands
+- 020960E0 SNDi_SharedWork
+- 02094298 OSi_IsLockInitialized
+- 020960E4 PXIi_IsInitialized
+
+# The file system
+- 0208484C FSi_Commands                               # by FSCommand
+- 020960E8 FSi_ArchiveList                            # FS_RegisterArchiveName
+- 020960EC FSi_CurrentDir                             # FS_ChangeDir
+- 020960F8 FSi_IsInitialized
+- 020960FC FSi_CardLockID                             # FSi_RomArchiveProc
+- 02096100 FSi_RomDmaChannel                          # FSi_ReadRomCallback
+- 02096104 FSi_OverlayTableARM9                       # FS_AttachOverlayTable
+- 0209610C FSi_OverlayTableARM7
+- 02096114 FSi_RomArchive                             # to 0209616F
+- 02042928 FSi_OverlayTableDigest                     # FS_AttachOverlayTable
+- 0204293C FSi_OverlayDigests                         # FS_StartOverlay
+- 02085724 FSi_DigestKey                              # FSi_CompareDigest gives both to DGT_Hash2CalcHmac
+- 02085728 FSi_DigestKeySize
+
+# Digests
+arm9b 0206B80C DGTi_Hash2ProcessBlocks                # SHA-1 of whole blocks
+- 0208572C DGTi_ProcessFunction                       # DGT_SetOverlayTableMode
+- 02096170 DGTi_OverlayTableMode
+- 020945D4 OSi_IsResetInitialized
+arm9b 02084870 FSi_DefaultDigestKey
+arm9b 0208576C _ZL11programName

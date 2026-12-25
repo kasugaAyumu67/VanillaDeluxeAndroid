@@ -1,0 +1,1 @@
+ov005 020CCCF0 _ZN18CorruptedSaveScene9constructEv  # the one that config/symbols.txt doesn't have

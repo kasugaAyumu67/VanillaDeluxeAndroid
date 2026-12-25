@@ -1,0 +1,347 @@
+# Names given here, and corrections to the reference's: MODULE ADDRESS NAME  # how it is known
+main 020225FC _ZN8Particle7Handler18createBigRockSmokeElll   # the volcano's big rocks; the reference has a wrong address
+main 0200419C _ZN2UI7drawSubElPK9GXOamAttrN3OAM5FlagsEhhPK4Vec2sPKsNS3_8SettingsEll   # callers pass negative offsets
+main 0200421C _ZN2UI4drawElPK9GXOamAttrN3OAM5FlagsEhhPK4Vec2sPKsNS3_8SettingsEll
+main 0200429C _ZN2UI17getObjectPositionEPsl
+main 020042D8 _ZN2UI10drawObjectEPN4BNCL6ObjectES2_bPK4Vec2sllhN3OAM5FlagsE
+main 02021F7C _ZN8Particle7Handler29runEmitterInitialVelocityAxisEmmRK4Vec3PK7VecFx16PKlPKsSA_PNS_14ControllerBaseE  # compares them with NULL
+main 02021EDC _ZN8Particle10ControllerC2Ev                 # the base's of ControllerLiquid; C1 is a copy of it
+main 0201427C _ZN7TextBox16loadDialogOptionEPvRKmmP9GXOamAttr   # callers pass the address of a temporary: const u32&, up to BMGReader::reset
+main 02014300 _ZN7TextBox21loadRightDialogOptionEPvRKmm
+main 02014368 _ZN7TextBox20loadLeftDialogOptionEPvRKmm
+main 020146D0 _ZN7TextBox8loadTextEPvRKm
+main 020146E4 _ZN7TextBox8loadTextEPvRKmm
+main 020158A0 _ZN12FontRenderer25loadAndRenderGenericCacheEmPvRKm
+main 0201596C _ZN12FontRenderer14setupAndRenderEPhmmPvRKm
+main 020161E4 _ZN9BMGReader13renderClearedEP9FontCachePvRKm
+main 02016F68 _ZN9BMGReader5resetEPvRKm
+main 02016FD4 _ZN9BMGReader6renderEP9FontCachePvRKm
+ov011 0212EA00 arrowLeftOAM                                  # drawn on the left of a text to choose
+ov011 0212E700 arrowRightOAM
+ov011 0212E9E8 aButtonOAM
+ov011 0212F54C opaqueBoxOAM
+- 02089524 _ZN4Font6systemE                                  # mainFont, loadingFont, bmgReader and fontRenderer are made and destroyed as one object
+main 02017254 _ZN4Font6SystemD1Ev
+main 02015CF4 _ZN10FontBounds17getCharacterWidthEm         # the caller passes the whole word, the function cuts it
+main 02021F30 _ZN8Particle7Handler25resetPolygonAttributeBossEv       # takes nothing
+main 02022D68 _ZN8Particle7Handler21getBossParticleFileIDEv           # takes nothing: always the loaded area's
+- 02026C74 _ZN8Particle7fileIDsE                                      # indexed by init's parameter
+- 02026C80 _ZN8Particle9bossFilesE
+
+# text in the tiles of a background, without Font: the minigames, the multiboot screens
+main 02018220 _ZN8TileText19drawNicknameSpritesEPKN3Net11ConsoleInfoElllh
+main 0201832C _ZN8TileText12drawNicknameEtlllh
+main 020183C0 _ZN8TileText12drawNicknameEPKN3Net11ConsoleInfoEPhllh
+main 0201846C _ZN8TileText11drawMessageEsttlh                        # 26 callers pass a message number of file 0xCA05
+main 020185C0 _ZN8TileText13drawCharacterEth
+main 020186F0 _ZN8TileText10drawEscapeEPKt
+main 0201877C _ZN8TileText8drawLineEh
+main 020187D0 _ZN8TileText14getEscapeWidthEPKt
+main 0201883C _ZN8TileText12getLineWidthEPKt
+main 02018884 _ZN8TileText9beginLineEh
+main 020188D0 _ZN8TileText15convertNicknameEPKN3Net11ConsoleInfoEPNS_8NicknameE
+main 02018974 _ZN8TileText19getUnknownCharacterEv
+main 02018978 _ZN8TileText9clearAreaEPthh
+main 020189A8 _ZN8TileText7setAreaEPtthh
+main 020189D8 _ZN8TileText8setTilesEPht
+main 02018A14 _ZN8TileText5setupEPhthPtthh
+main 02018A3C _ZN8TileText11setupScreenEPhthPtthh
+main 02018A88 _ZN8TileText11setFontFileEPv
+main 02018AA4 _ZN8TileText14setMessageFileEPv
+main 02018AC0 _ZN8TileText10initializeEv
+main 02018B1C _ZN4Game21unmountVSLevelArchiveEv
+main 02018B40 _ZN4Game19mountVSLevelArchiveEv
+- 020267C4 _ZN8TileText16buttonCharactersE
+- 020267CC _ZN8TileText10colorMasksE
+- 020267D4 _ZN8TileText19nicknameSpriteTilesE
+- 020267DC _ZN8TileText14characterCodesE
+- 0203C310 _ZN8TileText6widthsE
+- 0203C30C _ZN8TileText9messageIDE
+- 0208AE08 _ZN8TileText6darkerE
+- 0208AE0C _ZN8TileText11nicknameAidE
+- 0208AE10 _ZN8TileText9areaWidthE
+- 0208AE14 _ZN8TileText10areaHeightE
+- 0208AE18 _ZN8TileText6pixelXE
+- 0208AE1C _ZN8TileText9firstTileE
+- 0208AE20 _ZN8TileText9blankTileE
+- 0208AE24 _ZN8TileText11paletteBitsE
+- 0208AE28 _ZN8TileText9usedTilesE
+- 0208AE2C _ZN8TileText7lineRowE
+- 0208AE30 _ZN8TileText15characterWidthsE
+- 0208AE34 _ZN8TileText10lowerTilesE
+- 0208AE38 _ZN8TileText13screenEntriesE
+- 0208AE3C _ZN8TileText11areaEntriesE
+- 0208AE40 _ZN8TileText13nextCharacterE
+- 0208AE44 _ZN8TileText5tilesE
+- 0208AE48 _ZN8TileText11messageFileE
+- 0208AE4C _ZN8TileText9fontTilesE
+- 0208AE50 _ZN8TileText10upperTilesE
+- 02026AE4 _ZN4Game15vsLevelArchivesE
+
+# the minigames: a program of its own, which App::reset starts
+main 020017A4 _ZN8Minigame11onLidOpenedEv                       # set in App by load(), only plays a sound
+main 020017B0 _ZN8Minigame11onLidClosedEv
+main 020045CC _ZN3App4haltEv
+main 020232BC _ZN8Minigame15allocatePaletteEmb                  # the callbacks for the particles' textures
+main 020232C8 _ZN8Minigame15allocateTextureEmb
+main 020232E8 _ZN8Minigame19getGameParticleFileEv
+main 020232F8 _ZN8Minigame19setGameParticleFileEP9SPLArcHdr
+main 02023308 _ZN8Minigame15getParticleFileEv
+main 02023318 _ZN8Minigame15setParticleFileEP9SPLArcHdr
+main 02023328 _ZN8Minigame14isPuzzleObjectEm
+main 0202334C _ZN8Minigame14isActionObjectEm
+main 02023370 _ZN8Minigame8isLoadedEv
+main 0202337C _ZN8Minigame4loadEPv
+main 02023434 _ZN8Minigame3runEv                                # in App::mainTable
+main 02023460 _ZN8Minigame8mainLoopEv
+main 02023544 _ZN8Minigame4initEv
+main 02023630 _ZN8Minigame10updateTaskEv
+main 0202364C _ZN8Minigame13postLidOpenedEv
+main 02023664 _ZN8Minigame20onLidOpenedMultiBootEv
+main 02023670 _ZN8Minigame20onLidClosedMultiBootEv
+main 0202367C _ZN8Minigame10playLidSFXEml
+main 020236A4 _ZN8Minigame12preLidClosedEv
+main 020236BC _ZN8Minigame12onFrameBegunEv
+main 020236C0 _ZN8Minigame20onDisplayInitializedEv
+main 020236C4 _ZN8Minigame12beginFrame3DEv
+main 02023700 _ZN8Minigame6init3DEv
+main 0202375C _ZN8Minigame7setup3DEl
+main 02023868 _ZN8Minigame15setOutputEffectE29NNSSndCaptureOutputEffectType
+main 02023898 _ZN8Minigame10ColorFader6updateEv
+main 020238F0 _ZN8Minigame10ColorFaderD2Ev
+main 02023904 _ZN8Minigame10ColorFaderD0Ev
+main 02023920 _ZN8Minigame10ColorFaderD1Ev
+main 02023934 _ZN8Minigame10BlackFader7advanceEv
+main 02023954 _ZN8Minigame10BlackFader10setFadedInEv
+main 0202395C _ZN8Minigame10BlackFader11setFadedOutEv
+main 02023968 _ZN8Minigame10BlackFader8isFadingEv
+main 0202398C _ZN8Minigame10BlackFader10isFadedOutEv
+main 020239A0 _ZN8Minigame10BlackFader9isFadedInEv
+main 020239B0 _ZN8Minigame10BlackFader7fadeOutEll
+main 020239D8 _ZN8Minigame10BlackFader6fadeInEll
+main 02023A00 _ZN8Minigame10BlackFader6updateEv
+main 02023A5C _ZN8Minigame10BlackFaderD2Ev
+main 02023A70 _ZN8Minigame10BlackFaderD0Ev
+main 02023A8C _ZN8Minigame10BlackFaderD1Ev
+main 02023AA0 _ZN8Minigame9FaderBaseD2Ev
+main 02023AAC _ZN8Minigame9FaderBaseD0Ev
+main 02023AC0 _ZN8Minigame9FaderBaseD1Ev
+main 02023ACC _ZN8Minigame9FrameHook8onVBlankEv
+main 02023AD0 _ZN8Minigame9FrameHook11commitFrameEv
+main 02023AD4 _ZN8Minigame9FrameHook8endFrameEv
+main 02023AD8 _ZN8Minigame9FrameHook10beginFrameEv
+main 02023ADC _ZN8Minigame16updateResetFaderEv
+main 02023AF8 _ZN8Minigame16updateExtraFaderEv
+main 02023B14 _ZN8Minigame16updateSceneFaderEv
+main 02023B30 _ZN8Minigame15setSubBG3OffsetEll
+main 02023B44 _ZN8Minigame15setSubBG2OffsetEll
+main 02023B58 _ZN8Minigame15setSubBG1OffsetEll
+main 02023B6C _ZN8Minigame15setSubBG0OffsetEll
+main 02023B80 _ZN8Minigame12setBG3OffsetEll
+main 02023B94 _ZN8Minigame12setBG2OffsetEll
+main 02023BA8 _ZN8Minigame12setBG1OffsetEll
+main 02023BBC _ZN8Minigame12setBG0OffsetEll
+main 02023BD0 _ZN8Minigame9disable3DEv
+main 02023BFC _ZN8Minigame8enable3DEv
+main 02023C28 _ZN8Minigame10endFrame3DEv
+main 02023C54 _ZN8Minigame8onVBlankEv
+main 02023C78 _ZN8Minigame11commitFrameEv
+main 02023E00 _ZN8Minigame10beginFrameEv
+main 02023E50 _ZN8Minigame8endFrameEv
+main 02023E6C _ZN8Minigame11initDisplayEv
+main 02023F04 _ZN8Minigame12setSoundModeEm
+main 02023F5C _ZN8Minigame10seedRandomEv
+main 02023F80 _ZN8Minigame15stopWithMessageEslb
+main 0202411C _ZN8Minigame17onConnectionErrorEv
+main 02024190 _ZN8Minigame21updateConnectionErrorEv
+main 02024244 _ZN8Minigame11showMessageEsl
+main 02024564 _ZN8Minigame21loadMessageBackgroundEv
+main 02024620 _ZN8Minigame15onPacketPollingEv
+main 02024650 _ZN8Minigame22onRenderSignalStrengthEmm
+main 02024684 _ZN8Minigame14startFakeChildEv
+main 020246A8 _ZN8Minigame20startMultiBootParentEv
+main 020246D0 _ZN8Minigame14startChildScanEv
+main 020246F4 _ZN8Minigame14setNetHandlersEv
+main 02024718 _ZN8Minigame11getGameInfoEv
+main 02024760 _ZN8Minigame7getGgidEv
+main 020247A8 _ZN8Minigame15getSpriteHeightEll
+main 020247B8 _ZN8Minigame14getSpriteWidthEll
+main 020247C8 _ZN8Minigame10drawSpriteElllllml
+main 0202486C _ZN8Minigame12clearSpritesEv
+main 020248DC _ZN8Minigame12flushSpritesEv
+main 02024904 _ZN8Minigame11loadSpritesEv
+main 0202499C _ZN8Minigame11initSpritesEv
+main 020249DC _ZN8Minigame5SceneD1Ev
+main 02024A08 _ZN8Minigame5SceneD0Ev
+main 02024A3C _ZN8Minigame17SoftResetListener7onResetEv
+main 02024A74 _ZN8Minigame17SoftResetListenerD0Ev
+main 02024A90 _ZN8Minigame17SoftResetListenerD1Ev
+main 02024AA4 _ZN8Minigame17SoftResetListenerC1Ev
+main 02024AB8 _ZN8Minigame5Scene15setDefaultFaderEv
+main 02024AD0 _ZN8Minigame5Scene8setFaderEPNS_9FaderBaseE
+main 02024B18 _ZN8Minigame5Scene14tryChangeSceneEv
+main 02024B7C _ZN8Minigame5Scene17prepareFirstSceneEv
+main 02024BEC _ZN8Minigame5Scene11switchSceneElmt
+main 02024C04 _ZN8Minigame5Scene12setNextSceneElm
+main 02024C24 _ZN8Minigame5Scene10postRenderE15BaseReturnState
+main 02024C2C _ZN8Minigame5Scene9preRenderEv
+main 02024C4C _ZN8Minigame5Scene10postUpdateE15BaseReturnState
+main 02024C54 _ZN8Minigame5Scene9preUpdateEv
+main 02024D90 _ZN8Minigame5Scene11postDestroyE15BaseReturnState
+main 02024DDC _ZN8Minigame5Scene10preDestroyEv
+main 02024E0C _ZN8Minigame5Scene10postCreateE15BaseReturnState
+main 02024E2C _ZN8Minigame5Scene9preCreateEv
+main 02024E50 _ZN8Minigame5Scene14preCreateSceneEv
+main 02024E94 _ZN8Minigame5Scene12resetDisplayEv
+main 02024EE0 _ZN8Minigame5Scene16disableVRAMBanksEv
+main 02024EE8 _ZN8Minigame5Scene12initGraphicsEv
+main 02024EF0 _ZN8Minigame5SceneC2Ev
+main 02024F1C _ZN8Minigame18resetArchiveScenesEv
+main 02024F40 _ZN8Minigame14MultiBootSceneD1Ev
+main 02024F78 _ZN8Minigame14MultiBootSceneD0Ev
+main 02024FB8 _ZN8Minigame14MultiBootScene9onDestroyEv
+main 02025000 _ZN8Minigame14MultiBootScene8onRenderEv
+main 0202509C _ZN8Minigame14MultiBootScene8onUpdateEv
+main 020253E8 _ZN8Minigame14MultiBootScene8onCreateEv
+main 020257E0 _ZN8Minigame13loadMultiBootEPv
+main 02025808 _ZN8Minigame21loadMultiBootOverlaysEPv
+main 0202584C _ZN8Minigame20createMultiBootSceneEv
+arm9b 020689F0 PXI_Init                                         # calls PXI_InitFifo and nothing else
+ov127 02098994 _ZN8Minigame21allocateTextureMemoryEPmm
+ov130 02122770 _ZN8Minigame14loadMenuSoundsEPv
+ov130 021229D4 _ZN8Minigame6unloadEv
+ov130 02122DB8 _ZN8Minigame5Sound10resetMusicEv
+ov130 02122E5C _ZN8Minigame5Sound6unmuteEv                      # how many sequences each player may play
+ov130 02122E94 _ZN8Minigame5Sound7stopAllEv
+ov130 02122EF4 _ZN8Minigame5Sound4muteEv
+ov130 02122F74 _ZN8Minigame5Sound9loadGroupEl
+ov130 02122F84 _ZN8Minigame5Sound9loadGroupElb
+ov130 021232BC _ZN8Minigame5Sound7playSFXEm
+ov130 02123688 _ZN8Minigame5Sound9stopMusicEl
+ov130 02123768 _ZN8Minigame5Sound6updateEv
+ov130 02123904 _ZN8Minigame5Sound5setupEb
+ov130 02123C98 _ZN8Minigame10PlayerIcon4joinEv
+ov130 02123D8C _ZN8Minigame10PlayerIcon5setupEl
+ov130 02123DB0 _ZN8Minigame10PlayerIconD0Ev
+ov130 02123DD8 _ZN8Minigame10PlayerIconD1Ev
+ov130 02123DF8 _ZN8Minigame10PlayerIconC1Ev
+ov130 021244E8 _ZN8Minigame13SlidingSprite7slideToERK4Vec2l
+- 02137DE4 _ZN8Minigame10lobbySceneE
+- 02139638 _ZN8Minigame5Sound5mutedE
+- 02139700 _ZN8Minigame5Sound12effectPlayerE
+- 02026CC8 _ZN8Minigame12spriteWidthsE
+- 02026CD4 _ZN8Minigame13spriteHeightsE
+- 0203CFE4 _ZN8Minigame15backupSignatureE
+main 0203CFEC _ZTVN8Minigame10ColorFaderE
+main 0203D01C _ZTVN8Minigame10BlackFaderE
+main 0203D04C _ZTVN8Minigame9FaderBaseE
+- 0203D07C _ZN8Minigame9enabled3DE
+main 0203D080 _ZTVN8Minigame9FrameHookE
+- 0203D098 _ZN8Minigame12iconCharPathE
+- 0203D0B4 _ZN8Minigame15iconPalettePathE
+- 0203D0D0 _ZN8Minigame10gameNameJPE
+- 0203D0F4 _ZN8Minigame10gameInfoEUE
+- 0203D130 _ZN8Minigame10gameInfoJPE
+- 0203D16C _ZN8Minigame10gameInfoUSE
+- 0203D1A8 _ZN8Minigame8gameNameE
+- 0203D1E8 _ZN8Minigame18gameIntroductionJPE
+- 0203D230 _ZN8Minigame16gameIntroductionE
+- 0203D2AC _ZN8Minigame5Scene13isSceneActiveE
+- 0203D2B0 _ZN8Minigame5Scene11nextSceneIDE
+main 0203D2B4 _ZTVN8Minigame17SoftResetListenerE
+main 0203D2C8 _ZTVN8Minigame5SceneE
+- 0203D318 _ZN8Minigame12archiveSceneE
+- 0203D31C _ZN8Minigame19mountedArchiveSceneE
+- 0203D320 _ZN8Minigame21multiBootSceneProfileE
+main 0203D328 _ZTVN8Minigame14MultiBootSceneE
+- 0208B528 _ZN8Minigame6loadedE
+- 0208B52C _ZN8Minigame9keyLogEndE
+- 0208B530 _ZN8Minigame8heldKeysE
+- 0208B534 _ZN8Minigame8loopStepE
+- 0208B538 _ZN8Minigame6keyLogE
+- 0208B578 _ZN8Minigame5Sound5readyE
+- 0208B57C _ZN8Minigame5Sound12outputEffectE
+- 0208B580 _ZN8Minigame13blackBackdropE
+- 0208B584 _ZN8Minigame11swapPendingE
+- 0208B590 _ZN8Minigame16visiblePlanesSubE
+- 0208B594 _ZN8Minigame13visiblePlanesE
+- 0208B598 _ZN8Minigame7subBG0YE
+- 0208B59C _ZN8Minigame7subBG1XE
+- 0208B5A0 _ZN8Minigame7subBG1YE
+- 0208B5A4 _ZN8Minigame7subBG2XE
+- 0208B5A8 _ZN8Minigame4bg1YE
+- 0208B5AC _ZN8Minigame7subBG2YE
+- 0208B5B0 _ZN8Minigame7subBG3XE
+- 0208B5B4 _ZN8Minigame7subBG0XE
+- 0208B5B8 _ZN8Minigame4bg3XE
+- 0208B5BC _ZN8Minigame4bg3YE
+- 0208B5C0 _ZN8Minigame4bg2YE
+- 0208B5C4 _ZN8Minigame4bg2XE
+- 0208B5C8 _ZN8Minigame7subBG3YE
+- 0208B5CC _ZN8Minigame4bg1XE
+- 0208B5D0 _ZN8Minigame4bg0YE
+- 0208B5D4 _ZN8Minigame4bg0XE
+- 0208B5D8 _ZN8Minigame10sceneFaderE
+- 0208B5DC _ZN8Minigame10extraFaderE
+- 0208B5E0 _ZN8Minigame10resetFaderE
+- 0208B5E4 _ZN8Minigame9frameHookE
+- 0208B5E8 _ZN8Minigame6randomE
+- 0208B5F8 _ZN8Minigame15mainSpritesOnlyE
+- 0208B600 _ZN8Minigame17bottomSpriteCountE
+- 0208B604 _ZN8Minigame13bottomSpritesE
+- 0208B608 _ZN8Minigame10topSpritesE
+- 0208B610 _ZN8Minigame14topSpriteCountE
+- 0208B614 _ZN8Minigame5Scene12currentFaderE
+- 0208B618 _ZN8Minigame5Scene17nextSceneSettingsE
+- 0208B61C _ZN8Minigame5Scene12currentSceneE
+- 0208B620 _ZN8Minigame17softResetListenerE
+- 0208B640 _ZN8Minigame5Scene14softResetFaderE
+- 0208B658 _ZN8Minigame5Scene12defaultFaderE
+
+# the texts of the Mario vs. Luigi menus and the file select, and the screen after a connection error
+main 02017274 _ZN10StopScreen6updateEv                          # App::updateTask
+main 02017314 _ZN10StopScreen15drawFirstFramesEv
+main 0201739C _ZN10StopScreen5setupEv
+main 02017510 _ZN10StopScreen4showEv
+main 02017560 _ZN10StopScreen19showConnectionErrorEv            # Net::setDefaultHandlers
+main 020175C0 _ZN8MenuText20loadSubOAMAttributesEP8FontTilelP9GXOamAttrtth
+main 02017740 _ZN8MenuText10getYOffsetElll
+main 02017768 _ZN8MenuText12clearSpritesEv
+main 020177C0 _ZN8MenuText15drawLoadingIconEv
+main 0201780C _ZN8MenuText18drawSelectFileTextEv                # set by the function that ov009 calls
+main 0201784C _ZN8MenuText15drawResultTextsEv
+main 020178C8 _ZN8MenuText13drawModeTextsEv
+main 0201795C _ZN8MenuText8drawTextEv
+main 020179A0 _ZN8MenuText7setTextERKmll
+main 02017A80 _ZN8MenuText15hideLoadingIconEv
+main 02017A90 _ZN8MenuText17updateLoadingIconEv
+main 02017B94 _ZN8MenuText15showLoadingIconEv
+main 02017BB0 _ZN8MenuText12setErrorTextERKm
+main 02017BC4 _ZN8MenuText17setSelectFileTextERKmll             # Font::selectFileTiles
+main 02017C90 _ZN8MenuText14setResultTextsEllll                 # Font::mvslResultScreenTiles
+main 02017E14 _ZN8MenuText14setConnectTextERKm
+main 02017E2C _ZN8MenuText12setModeTextsEii                     # Font::mvslModeMenuTiles
+main 02017FF8 _ZN8MenuText13setPlayerTextERKm
+main 0201803C _ZN8MenuText5clearEv
+main 02018060 _ZN8MenuText4drawEv
+main 020180A4 _ZN8MenuText10unloadFileEv
+main 020180C0 _ZN8MenuText8loadFileEm
+main 020180E4 _ZN8MenuTextD0Ev
+main 02018104 _ZN8MenuTextD1Ev
+main 02018114 _ZN8MenuTextC1Ev
+main 02018160 _ZN14CharacterCache11getCachePtrEv
+main 02018168 _ZN14CharacterCache12getCacheSizeEv
+main 02018170 _ZN14CharacterCache12setCharacterEm
+main 020181B8 _ZN14CharacterCacheD0Ev
+main 020181E0 _ZN14CharacterCacheD1Ev
+main 02018200 _ZN14CharacterCacheC1Ev
+main 0203C2D4 _ZTV8MenuText
+main 0203C2E4 _ZTV14CharacterCache
+- 02026684 noSprite
+- 0208ADBC _ZN10StopScreen4textE
+- 0208ADCC otherPlayerName
+
+# Stage::events, next to Entrance's functions
+main 0201DD5C _ZN5Stage14endEventTimersEv
+main 0201DE54 _ZN5Stage13restartEventsEb                        # only ov052 and ov054 call it
+main 020167C8 _ZN9FontCacheC2Ev                                 # the class is abstract: only its subclasses' constructors call it
