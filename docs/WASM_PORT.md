@@ -23,9 +23,22 @@ solo compila y enlaza para ver qué falta.
 | libm | 3 | `sin`, `cos`, `atan2` | El host |
 | Datos de la ROM | 76 | Tiles, paletas, pantallas, binarios comunes, tabla de seno (`FX_SinCosTable_`) y `Math::atan2Table` (de `decomp/config/assets.txt`) | El host los carga desde la ROM en sus direcciones de DS |
 
-## Siguiente paso
+## Enlace y wasm2c (probe)
 
-1. Definir la API `PCH_*` como imports del módulo wasm y comprobar que el enlace no pide nada más.
-2. Generar `PC_modules` en el build wasm.
-3. Cargar los datos de la ROM en la memoria lineal en las direcciones de `assets.txt`.
-4. Convertir a C con wasm2c y comprobar que el módulo se carga.
+- `tools/wasm/build_decomp.sh OUT` compila, enlaza y, si `WASM2C` apunta a un binario, convierte a C.
+- `tools/wasm/gen_rom_slots.py` crea un símbolo vacío por cada entrada de `decomp/config/assets.txt` (77 con la tabla
+  de módulos). El host copia ahí los bytes de la ROM. Los símbolos llevan el nombre de enlace (`asm label`), así que no
+  hace falta conocer las direcciones de DS.
+- `decomp.wasm` (9,3 MB) enlaza sin símbolos pendientes. Sus imports de host son `PCH_copySome`, `PCH_fillSome`,
+  `PCH_read16`, `PCH_sendSome`, `PCH_stop`, `PCH_wait`, `PCH_write16`, `OS_SaveContext`, `OS_LoadContext`,
+  `PC_startThread` (y `instance`, de wasm2c). Otros de la lista de 17 `PCH_*` quedan sin usar en este enlace.
+- `wasm2c` genera `decomp.c` (62 MB), que compila como C para x86-64 (`clang -O0 -c`). Sin ejecutar.
+
+## Pendiente
+
+1. Implementar los imports como `w2c_env_*` en el host (Android o un arnés de prueba en x86).
+2. Decidir la memoria lineal: el juego usa direcciones de DS y pilas en 0x0C000000 y superiores. El probe usa 50 MB, que
+   no cubre eso. Hay que fijar el mapa como lo hace `tools/link_wasm.py` de Twinsanity.
+3. Generar `PC_modules` de verdad en el build (el probe deja una tabla vacía).
+4. Fibras con pthreads en lugar de `Context.S` (como `runner/te_fiber_android.c`).
+5. Probar la carga: instanciar el módulo y ejecutar el arranque hasta el primer frame.
