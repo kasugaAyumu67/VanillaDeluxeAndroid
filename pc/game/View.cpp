@@ -2,6 +2,17 @@
 
 // What the wide screen needs to work out.
 
+#ifdef __wasm__
+// wasm has no x87: sin, cos and atan2 are the host's (libm imports), sqrt is an instruction.
+extern "C" double sin(double);
+extern "C" double cos(double);
+extern "C" double atan2(double, double);
+static inline double sine(double x) { return sin(x); }
+static inline double cosine(double x) { return cos(x); }
+static inline double root(double x) { return __builtin_sqrt(x); }
+
+static inline double angleOf(double y, double x) { return atan2(y, x); }
+#else
 static inline double sine(double x) { asm("fsin" : "+t"(x)); return x; }
 static inline double cosine(double x) { asm("fcos" : "+t"(x)); return x; }
 static inline double root(double x) { asm("fsqrt" : "+t"(x)); return x; }
@@ -12,6 +23,7 @@ static inline double angleOf(double y, double x)
     asm("fpatan" : "=t"(result) : "0"(x), "u"(y) : "st(1)");
     return result;
 }
+#endif
 
 // How much further than on the DS the world map's camera sees to each side, at the farthest ground that is on the screen: its
 // upper edge.

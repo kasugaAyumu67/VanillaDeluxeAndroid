@@ -240,12 +240,28 @@ s32 __read_console(u32, char*, u32* size, void*)
     return 0;
 }
 
+#ifdef __wasm__
+// No rep movsb on wasm: a byte loop. optnone keeps the optimiser from turning it back into a call of memcpy.
+__attribute__((optnone, noinline)) static void copyBytes(void* to, const void* from, u32 size)
+{
+    u8* d = (u8*)to;
+    const u8* s = (const u8*)from;
+    while (size--)
+        *d++ = *s++;
+}
+void* memcpy(void* to, const void* from, u32 size)
+{
+    copyBytes(to, from, size);
+    return to;
+}
+#else
 void* memcpy(void* to, const void* from, u32 size)
 {
     void* start = to;
     asm volatile("rep movsb" : "+D"(to), "+S"(from), "+c"(size) : : "memory");
     return start;
 }
+#endif
 
 void* memmove(void* to, const void* from, u32 size)
 {

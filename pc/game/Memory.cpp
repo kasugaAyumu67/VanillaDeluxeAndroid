@@ -97,7 +97,12 @@ void MI_CpuFill8(void* to, u8 value, u32 size)
 {
     u32 address = (u32)to;
     if (!PC_isHardware(address)) {
+#ifdef __wasm__
+        for (u8* d = (u8*)to; size != 0; size--)   // no rep stosb on wasm
+            *d++ = value;
+#else
         asm volatile("rep stosb" : "+D"(to), "+c"(size) : "a"(value) : "memory");
+#endif
         return;
     }
     if (size != 0 && (address & 1)) {
@@ -122,10 +127,18 @@ void MI_CpuFill8(void* to, u8 value, u32 size)
     PC_poll();
 }
 
+#ifdef __wasm__
+extern "C" void* memcpy(void* to, const void* from, u32 size);   // System.cpp
+#endif
+
 void MI_CpuCopy8(const void* from, void* to, u32 size)
 {
     if (!isHardware(from, to)) {
+#ifdef __wasm__
+        memcpy(to, from, size);
+#else
         asm volatile("rep movsb" : "+D"(to), "+S"(from), "+c"(size) : : "memory");
+#endif
         return;
     }
     u32 source = (u32)from;

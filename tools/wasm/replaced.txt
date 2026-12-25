@@ -1,0 +1,11 @@
+decomp/src/Nitro/Init.cpp
+decomp/src/Nitro/OsCache.cpp
+decomp/src/Nitro/OsException.cpp
+decomp/src/Nitro/OsProtection.cpp
+decomp/src/Nitro/OsReset.cpp
+decomp/src/Nitro/OsSystem.cpp
+decomp/src/Nitro/Svc.cpp
+decomp/src/Nitro/MiCpuCopy.cpp
+decomp/src/Nitro/FsOverlay.cpp
+decomp/src/Runtime/Console.cpp
+decomp/src/Runtime/Division.cpp
