@@ -51,22 +51,26 @@ jobs:
             -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 \
             -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
 
+      - name: Prepare CI copy of the project
+        run: |
+          # La extensión nativa solo existe para Windows (NVIDIA). En Android se aparta en la copia de CI.
+          mv scripts/core/gfx/nsmb_gfx.gdextension scripts/core/gfx/nsmb_gfx.gdextension.off
+          # Keystore de depuración dentro del preset de Android.
+          sed -i "s|^keystore/debug=\"\"|keystore/debug=\"$HOME/debug.keystore\"|" export_presets.cfg
+          sed -i 's|^keystore/debug_user=""|keystore/debug_user="androiddebugkey"|' export_presets.cfg
+          sed -i 's|^keystore/debug_password=""|keystore/debug_password="android"|' export_presets.cfg
+          grep -n '^keystore/debug' export_presets.cfg
+
       - name: Import project
         env:
           GODOT_ANDROID_SDK_PATH: ${{ env.ANDROID_HOME }}
           GODOT_JAVA_SDK_PATH: ${{ env.JAVA_HOME }}
-          GODOT_ANDROID_KEYSTORE_DEBUG_PATH: ${{ env.HOME }}/debug.keystore
-          GODOT_ANDROID_KEYSTORE_DEBUG_USER: androiddebugkey
-          GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
         run: godot --headless --path . --import || true
 
       - name: Export APK
         env:
           GODOT_ANDROID_SDK_PATH: ${{ env.ANDROID_HOME }}
           GODOT_JAVA_SDK_PATH: ${{ env.JAVA_HOME }}
-          GODOT_ANDROID_KEYSTORE_DEBUG_PATH: ${{ env.HOME }}/debug.keystore
-          GODOT_ANDROID_KEYSTORE_DEBUG_USER: androiddebugkey
-          GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD: android
         run: |
           mkdir -p build/android
           godot --headless --path . --export-debug "Android" build/android/VanillaDeluxe.apk
