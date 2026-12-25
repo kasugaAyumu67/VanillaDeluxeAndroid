@@ -16,10 +16,10 @@ const DEFAULTS := {
 	"pause": {"pos": [0.93, 0.04], "size": 1.0, "opacity": 0.6},
 }
 const TEXTURES := {
-	"dpad": preload("res://assets/touch/cruceta.png"),
-	"run": preload("res://assets/touch/boton_y.png"),
-	"jump": preload("res://assets/touch/boton_a.png"),
-	"pause": preload("res://assets/touch/pausa.png"),
+	"dpad": "res://assets/touch/cruceta.png",
+	"run": "res://assets/touch/boton_y.png",
+	"jump": "res://assets/touch/boton_a.png",
+	"pause": "res://assets/touch/pausa.png",
 }
 const NAMES := {"dpad": "Cruceta", "run": "Y (correr)", "jump": "A (saltar)", "pause": "Pausa"}
 const ACTIONS := {"run": "run", "jump": "jump", "pause": "pause"}
@@ -143,7 +143,7 @@ func _ready() -> void:
 	_load()
 	for id in DEFAULTS.keys():
 		var p := Pad.new()
-		p.setup(id, ACTIONS.get(id, ""), TEXTURES[id], self)
+		p.setup(id, ACTIONS.get(id, ""), load(TEXTURES[id]), self)
 		_root.add_child(p)
 		_pads[id] = p
 	_build_editor()
@@ -200,7 +200,7 @@ func _place() -> void:
 	for id in _pads:
 		var p: Pad = _pads[id]
 		var cfg: Dictionary = _layout[id]
-		var s := vs.y * SIZE[id] * clampf(float(cfg.size), 0.5, 2.0)
+		var s: float = vs.y * float(SIZE[id]) * clampf(float(cfg.size), 0.5, 2.0)
 		p.size = Vector2(s, s)
 		p.opacity = clampf(float(cfg.opacity), 0.1, 1.0)
 		var at := Vector2(float(cfg.pos[0]), float(cfg.pos[1])) * vs
