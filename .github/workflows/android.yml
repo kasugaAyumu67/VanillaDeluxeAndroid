@@ -23,12 +23,13 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - uses: android-actions/setup-android@v3
-
       - name: Android SDK build tools
         run: |
-          yes | sdkmanager --licenses > /dev/null
-          sdkmanager "platform-tools" "build-tools;35.0.0" "platforms;android-35"
+          # El runner ya trae el SDK de Android en ANDROID_HOME; solo faltan build-tools y plataforma.
+          SDKM="$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin | head -1)/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null
+          "$SDKM" "platform-tools" "build-tools;35.0.0" "platforms;android-35"
+          echo "ANDROID_HOME=$ANDROID_HOME" >> "$GITHUB_ENV"
 
       - name: Godot editor and export templates
         run: |
