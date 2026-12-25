@@ -4,7 +4,7 @@ Port Android de [VanillaDeluxeGodot](https://github.com/seiiimy/VanillaDeluxeGod
 
 ## Qué cambia en Android
 - **Ultrawide sin estirar:** en el móvil el mundo se abre a lo ancho (aspecto *expand*) en vez de dejar bandas negras o estirar la imagen.
-- **Controles táctiles:** cruceta, A (saltar), Y (correr) y pausa. Botón **Diseño** (arriba a la izquierda) para moverlos, cambiar su tamaño y su opacidad. Se guardan en el propio teléfono.
+- **Controles táctiles:** cruceta, A (saltar), Y (correr) y pausa, con las imágenes de `assets/touch/`. Botón **Diseño** (arriba al centro) para moverlos, cambiar su tamaño y su opacidad. Se guardan en el propio teléfono.
 - **Icono:** el bloque de Mario, en `branding/`.
 - **Pantalla en horizontal** fija.
 

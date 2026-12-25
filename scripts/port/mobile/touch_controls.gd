@@ -1,20 +1,26 @@
 class_name TouchControls
 extends CanvasLayer
-## Controles táctiles en pantalla. Solo los crea mobile_shell.gd, en Android e iOS.
-## Cada botón mantiene pulsada su acción de InputMap, así que el juego los lee igual que a un mando.
-## «Diseño» abre el editor: arrastrar para mover, tocar un botón para elegirlo, deslizadores para tamaño
-## y opacidad. La disposición se guarda en user://touch_layout.json. Posiciones en fracciones de la pantalla.
+## Controles táctiles en pantalla, con las imágenes de la referencia (assets/touch/).
+## Solo los crea mobile_shell.gd, en Android e iOS. Cada botón mantiene pulsada su acción de InputMap,
+## así que el juego los lee igual que a un mando.
+## «Diseño» (arriba al centro) abre el editor: arrastrar para mover, tocar un botón para elegirlo,
+## deslizadores para tamaño y opacidad. Se guarda en user://touch_layout.json.
+## Posiciones: fracción de la pantalla (x sobre el ancho, y sobre la altura). Tamaños: fracción de la altura.
 
 const SAVE_PATH := "user://touch_layout.json"
-const BASE := 150.0
-const DPAD_SCALE := 1.6
+const SIZE := {"dpad": 0.30, "run": 0.15, "jump": 0.15, "pause": 0.09}
 const DEFAULTS := {
-	"dpad": {"pos": [0.03, 0.62], "size": 1.0, "opacity": 0.55},
-	"run": {"pos": [0.74, 0.70], "size": 0.9, "opacity": 0.55},
-	"jump": {"pos": [0.87, 0.58], "size": 1.0, "opacity": 0.55},
-	"pause": {"pos": [0.93, 0.03], "size": 0.6, "opacity": 0.55},
+	"dpad": {"pos": [0.05, 0.60], "size": 1.0, "opacity": 0.6},
+	"run": {"pos": [0.81, 0.60], "size": 1.0, "opacity": 0.6},
+	"jump": {"pos": [0.87, 0.74], "size": 1.0, "opacity": 0.6},
+	"pause": {"pos": [0.93, 0.04], "size": 1.0, "opacity": 0.6},
 }
-const LABELS := {"dpad": "", "run": "Y", "jump": "A", "pause": "II"}
+const TEXTURES := {
+	"dpad": preload("res://assets/touch/cruceta.png"),
+	"run": preload("res://assets/touch/boton_y.png"),
+	"jump": preload("res://assets/touch/boton_a.png"),
+	"pause": preload("res://assets/touch/pausa.png"),
+}
 const NAMES := {"dpad": "Cruceta", "run": "Y (correr)", "jump": "A (saltar)", "pause": "Pausa"}
 const ACTIONS := {"run": "run", "jump": "jump", "pause": "pause"}
 
@@ -33,29 +39,26 @@ var _opacity_slider: HSlider
 ## Un botón o la cruceta. Pulsar la pantalla mantiene su acción; en el editor se arrastra.
 class Pad extends Control:
 	var id := ""
-	var label := ""
 	var action := ""
-	var opacity := 0.55
+	var texture: Texture2D
+	var opacity := 0.6
 	var selected := false
 	var editor: TouchControls
 	var _touch := -1
 	var _held := {}
 
-	func setup(p_id: String, p_label: String, p_action: String, p_editor: TouchControls) -> void:
+	func setup(p_id: String, p_action: String, p_texture: Texture2D, p_editor: TouchControls) -> void:
 		id = p_id
-		label = p_label
 		action = p_action
+		texture = p_texture
 		editor = p_editor
 		mouse_filter = Control.MOUSE_FILTER_STOP
 
 	func _draw() -> void:
-		var a := opacity
+		draw_texture_rect(texture, Rect2(Vector2.ZERO, size), false, Color(1, 1, 1, opacity))
 		if id == "dpad":
 			var t := size.x / 3.0
-			var body := Color(0.10, 0.11, 0.14, a)
-			var lit := Color(0.85, 0.87, 0.95, minf(1.0, a + 0.25))
-			draw_rect(Rect2(t, 0, t, size.y), body)
-			draw_rect(Rect2(0, t, size.x, t), body)
+			var lit := Color(1, 1, 1, 0.35)
 			if _held.has("move_up"):
 				draw_rect(Rect2(t, 0, t, t), lit)
 			if _held.has("move_down"):
@@ -64,16 +67,8 @@ class Pad extends Control:
 				draw_rect(Rect2(0, t, t, t), lit)
 			if _held.has("move_right"):
 				draw_rect(Rect2(2.0 * t, t, t, t), lit)
-		else:
-			var c := size * 0.5
-			var r := minf(size.x, size.y) * 0.5
-			var fill := a * 0.9 if not _held.is_empty() else a * 0.45
-			draw_circle(c, r, Color(0.92, 0.92, 0.92, fill))
-			var font := ThemeDB.fallback_font
-			var fs := int(r * 0.9)
-			var tw := font.get_string_size(label, HORIZONTAL_ALIGNMENT_LEFT, -1, fs)
-			draw_string(font, Vector2(c.x - tw.x * 0.5, c.y + fs * 0.35), label,
-				HORIZONTAL_ALIGNMENT_LEFT, -1, fs, Color(1, 1, 1, minf(1.0, a + 0.3)))
+		elif not _held.is_empty():
+			draw_circle(size * 0.5, size.x * 0.5, Color(1, 1, 1, 0.3))
 		if selected:
 			draw_rect(Rect2(Vector2.ZERO, size), Color(1.0, 0.9, 0.2, 0.9), false, 3.0)
 
@@ -148,7 +143,7 @@ func _ready() -> void:
 	_load()
 	for id in DEFAULTS.keys():
 		var p := Pad.new()
-		p.setup(id, LABELS[id], ACTIONS.get(id, ""), self)
+		p.setup(id, ACTIONS.get(id, ""), TEXTURES[id], self)
 		_root.add_child(p)
 		_pads[id] = p
 	_build_editor()
@@ -171,11 +166,9 @@ func toggle_edit() -> void:
 	release_all()
 	_panel.visible = editing
 	_toggle.text = "Listo" if editing else "Diseño"
+	select(null)
 	if not editing:
-		select(null)
 		_save()
-	else:
-		select(null)
 
 
 func select(p: Pad) -> void:
@@ -207,27 +200,28 @@ func _place() -> void:
 	for id in _pads:
 		var p: Pad = _pads[id]
 		var cfg: Dictionary = _layout[id]
-		var s := BASE * (DPAD_SCALE if id == "dpad" else 1.0) * clampf(float(cfg.size), 0.5, 2.0)
+		var s := vs.y * SIZE[id] * clampf(float(cfg.size), 0.5, 2.0)
 		p.size = Vector2(s, s)
 		p.opacity = clampf(float(cfg.opacity), 0.1, 1.0)
 		var at := Vector2(float(cfg.pos[0]), float(cfg.pos[1])) * vs
 		p.position = at.clamp(Vector2.ZERO, vs - p.size)
 		p.queue_redraw()
+	if _panel:
+		_panel.position = Vector2((vs.x - _panel.size.x) * 0.5, vs.y - _panel.size.y - 8.0)
 
 
 func _build_editor() -> void:
 	_toggle = Button.new()
 	_toggle.text = "Diseño"
-	_toggle.position = Vector2(12, 12)
-	_toggle.modulate = Color(1, 1, 1, 0.8)
+	_toggle.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
+	_toggle.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	_toggle.offset_top = 6.0
+	_toggle.modulate = Color(1, 1, 1, 0.85)
 	_toggle.pressed.connect(toggle_edit)
 	_root.add_child(_toggle)
 
 	_panel = PanelContainer.new()
 	_panel.visible = false
-	_panel.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
-	_panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
-	_panel.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	_root.add_child(_panel)
 	var box := VBoxContainer.new()
 	_panel.add_child(box)
