@@ -34,11 +34,22 @@ solo compila y enlaza para ver qué falta.
   `PC_startThread` (y `instance`, de wasm2c). Otros de la lista de 17 `PCH_*` quedan sin usar en este enlace.
 - `wasm2c` genera `decomp.c` (62 MB), que compila como C para x86-64 (`clang -O0 -c`). Sin ejecutar.
 
+## Arranque en el arnés (x86, probe)
+
+- `tools/wasm/compile_units.py` compila con las mismas reescrituras de volatile y aritmética que `tools/pc/build.py`
+  (importa sus funciones). Sin ellas el juego leía registros de hardware como memoria normal y se quedaba en bucle.
+- `tools/wasm/run_harness.sh OUT SEGUNDOS` compila `decomp.c` con `harness.c` y los imports de `gen_stubs.py`, y
+  ejecuta `PC_start`. Un watchdog corta el arranque y muestra las llamadas al host.
+- Resultado: `PC_start` pasa `OS_Init`, `PXI_Init` (el handshake de sincronización PXI con un ARM7 falso que cuenta
+  lecturas) y llega a `CTRDG_Init`, que espera el bit de `PXI_CALLBACKS_READY` que el ARM7 debe activar. Ahí se para.
+- La memoria lineal es de 210 MB: cubre el mapa de DS hasta el área de vigilancia (0x0C880000). Con 50 MB el
+  juego escribía fuera de rango.
+
 ## Pendiente
 
-1. Implementar los imports como `w2c_env_*` en el host (Android o un arnés de prueba en x86).
-2. Decidir la memoria lineal: el juego usa direcciones de DS y pilas en 0x0C000000 y superiores. El probe usa 50 MB, que
-   no cubre eso. Hay que fijar el mapa como lo hace `tools/link_wasm.py` de Twinsanity.
+1. Modelar el ARM7 (las respuestas PXI por etiqueta, y lo que `CTRDG_Init` y el cargador de archivos esperan). En el
+   host real esto lo hace melonDS; el arnés solo tiene un contador.
+2. Implementar los imports de host reales (`PCH_*`, `OS_*Context`, `PC_startThread`) en el host Android.
 3. Generar `PC_modules` de verdad en el build (el probe deja una tabla vacía).
 4. Fibras con pthreads en lugar de `Context.S` (como `runner/te_fiber_android.c`).
-5. Probar la carga: instanciar el módulo y ejecutar el arranque hasta el primer frame.
+5. Ejecutar hasta el primer frame y comparar con la versión x86.
